@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/wangcai-dog.png">
+<title>AI 行业简报 · 2026-12-02</title>
+<style>
+  :root{color-scheme:light;--ink:#1a1a1a;--muted:#5c5c5c;--line:#ece8e1;--bg:#f4f1ea;--bg-top:#fbf8f2;--soft:#f8f3ea;--card:#fffaf4;--shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 16px rgba(40,30,10,.05)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,#fbf8f2 0%,#f4f1ea 42%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+  a{color:#0b57d0} a:hover{color:#0842a0}
+  .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:28px 0 80px}
+  .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 18px}
+  .date{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  h1{margin:0 0 10px;font-size:clamp(26px,4.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+  .meta{margin:0 0 24px;color:var(--muted);font-size:14px}
+  article h2{margin:32px 0 10px;font-size:20px;padding-top:14px;border-top:1px solid var(--line)}
+  article h3{margin:24px 0 8px;font-size:17px}
+  article p,article li{color:#2c2c2c}
+  article ul,article ol{padding-left:1.4em} article li{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:14px;margin-top:-4px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="../../2026-12-02.html">← 返回当天详情</a><a href="../../index.html">全部日期</a></nav>
+    <header>
+      <p class="date">2026-12-02</p>
+      <h1>AI 行业简报 · 2026-12-02</h1>
+      <p class="meta">AI 行业早间简报｜12月2日 周三（北京时间）　原文照录，仅整理排版。</p>
+    </header>
+    <article>
+<p>今天的主线是黄仁勋到国会就出口管制和芯片流向作证，同一天亚马逊开发者大会把开源模型和自研推理芯片一起推了出来。</p>
+<ol start="1">
+<li>黄仁勋向国会提交书面声明：否认芯片转运中国，也否认向 Alice Huang 泄露机密</li>
+</ol>
+<p>当地时间 12 月 1 日，黄仁勋在众议院外交委员会和对华特别委员会的闭门问询前，发布了五页书面声明。他说，英伟达遵守了出口管制，没有把受限芯片卖给它认为会转运到中国的客户；就他所知，Megaspeed 没有把芯片转运到中国；他不认为自己向 Alice Huang 提供过英伟达的敏感或机密信息，交往期间也不认为她是中国间谍，而且美国政府从未就此向他做过防御性情报通报。他也承认对家庭不忠，给公司和家人带来了伤害。特朗普当晚说这份声明听起来“非常真实”，并表示如果没问题就该让他回去做事；他还提到黄仁勋希望在 Blackwell 显得更旧之后把这款芯片卖给中国，自己对这种观点表示理解。黄仁勋周四还要出席参议院银行委员会的公开听证。<a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html" target="_blank" rel="noopener noreferrer">CNBC</a></p>
+<ol start="2">
+<li>亚马逊发布开源模型 Ergo，并推出更快的推理组合 Trainium3SR</li>
+</ol>
+<p>在 re:Invent 上，亚马逊推出面向软件工程和 Agent 工作的开源权重模型 Ergo，已在 Amazon Bedrock 上线。官方定价是每百万 token 输入 1 美元、输出 3 美元，标准速度超过每秒 400 个输出 token；配上新的 Trainium3SR（Trainium3 负责预填充，另加一块 SRAM 芯片负责解码）后，速度可以到每秒 2200 个输出 token，目前是有限预览。在亚马逊自己的软件工程留出测试里，Ergo 得 65.4 分，高于 Kimi K3.1 Pro 的 58.6 分，低于 Opus 5.5 的 85.3 分和 GPT-6 Astra 的 80.8 分。官方称，在他们报告的七项编程评测里，Ergo 是美国开源权重模型里分数最高的。<a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/" target="_blank" rel="noopener noreferrer">AWS 官方博客</a> ｜ <a href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener noreferrer">Ergo 介绍</a></p>
+<ol start="3">
+<li>OpenAI 把 GPT-6 Cyber 放到 AWS Bedrock，并拿出最多 2500 万美元云积分</li>
+</ol>
+<p>企业现在可以通过 Daybreak，在 Bedrock 上用 GPT-6 Cyber 做授权安全测试，GPT-6.2 Cyber 也将很快在 OpenAI 和 Bedrock 同步上线。OpenAI 还拿出最多 2500 万美元的 AWS 积分，给符合条件的关键行业客户，每家最多 5 万美元，有效期到 2027 年 3 月 31 日。两边会把 AWS Continuum 发现的漏洞和 Daybreak、Codex 接上，并派出联合工程团队协助客户落地。<a href="https://openai.com/index/openai-aws-reinvent-2026/" target="_blank" rel="noopener noreferrer">OpenAI 官方博客</a></p>
+<ol start="4">
+<li>DeepMind 开源 CellGemma，实验室里验证了它挑出的药物组合</li>
+</ol>
+<p>这是一个预测人体细胞对药物和基因干预如何反应的开源模型，按 Apache 2.0 协议发布，基于 Gemma 4 E4B，可以在单张工作站 GPU 上运行。它在超过 5.64 亿个细胞状态上训练。和学术合作方一起，研究团队用它对近 2 万个人类基因和 1.5 万种小分子药物做了超过 100 万次虚拟筛选，寻找能提高肿瘤细胞表面抗原 GPNMB 的药物。随后在甲状腺癌细胞系里做了实验：几种模型优先推荐的药物确实提高了 GPNMB 表达；用药预处理后再加入靶向 GPNMB 的 CAR-T 细胞，肿瘤细胞被清除，单用 CAR-T 则清不掉。这还只是实验室里的概念验证。<a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/" target="_blank" rel="noopener noreferrer">Google DeepMind 博客</a></p>
+<ol start="5">
+<li>百度开源约 0.5B 的文心 Unlimited SVG，把图重绘成可编辑矢量稿</li>
+</ol>
+<p>12 月 1 日发布的这个模型，按临摹的方式一笔一笔画原图，输出可分层编辑的 SVG。据介绍，它能理解物体、轮廓和遮挡关系，一张 2048×2048 的图会先压成 1024 个视觉 token，解码时每个 token 只激活约 0.5B 参数，可以实时生成超过 1 万 token 的复杂矢量内容。这类把复杂图像转成结构化 SVG 的能力，以前多见于 GPT-6.2 Astra、Claude Fable 5.2 这类大模型。权重已放到 Hugging Face 和 GitHub。<a href="https://news.sciencenet.cn/htmlnews/2026/12/575642.shtm" target="_blank" rel="noopener noreferrer">中国科学报</a> ｜ <a href="https://huggingface.co/baidu/Unlimited-SVG" target="_blank" rel="noopener noreferrer">Hugging Face</a></p>
+<ol start="6">
+<li>阶跃星辰正式发布旗舰模型 Step 5</li>
+</ol>
+<p>这是 9 月 Step 5 Preview 的正式版，面向编程和知识工作等 Agent 场景，官方文档写明有 100 万 token 上下文，原生支持文本、图片和视频。在 Artificial Analysis 综合智能指数上，分数从 Preview 的 29 分提到 40 分；完成整套评测的输出 token 减少约 38%，单任务加权平均输出 token 减少 53%，单任务平均 API 成本降低 36%。当天已在阶跃开放平台以及阿里云百炼、OpenRouter 等渠道上线，权重还没有放出来。<a href="https://platform.stepfun.com/docs/zh/guides/models/step-5" target="_blank" rel="noopener noreferrer">阶跃星辰文档</a> ｜ <a href="https://www.ithome.com/1/034/836.htm" target="_blank" rel="noopener noreferrer">IT之家</a></p>
+<ol start="7">
+<li>奔驰和 Meta 合作，把 AI 眼镜接进车机</li>
+</ol>
+<p>奔驰 12 月 1 日宣布，导航提示、虚拟助手对话、短信和电话可以转到 Meta 的 AI 眼镜里听，车内音响继续放音乐或广播。功能做在 MB.OS 车型上，计划明年年初先上一部分车型，再做更大范围的全球推送。<a href="https://media.mercedes-benz.com/en/article/ee21d51e-2ba4-455c-8134-8b23efe93000" target="_blank" rel="noopener noreferrer">奔驰官网</a></p>
+    </article>
+    <footer><a href="../../2026-12-02.html">返回 2026-12-02 详情</a> · <a href="../../index.html">全部日期</a></footer>
+  </div>
+</body>
+</html>
