@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/wangcai-dog.png">
+<title>科技公司高管最新观点监测 · 2026-12-03</title>
+<style>
+  :root{color-scheme:light;--ink:#1a1a1a;--muted:#5c5c5c;--line:#ece8e1;--bg:#f4f1ea;--bg-top:#fbf8f2;--soft:#f8f3ea;--card:#fffaf4;--shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 16px rgba(40,30,10,.05)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,#fbf8f2 0%,#f4f1ea 42%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+  a{color:#0b57d0} a:hover{color:#0842a0}
+  .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:28px 0 80px}
+  .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 18px}
+  .date{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  h1{margin:0 0 10px;font-size:clamp(26px,4.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+  .meta{margin:0 0 24px;color:var(--muted);font-size:14px}
+  article h2{margin:32px 0 10px;font-size:20px;padding-top:14px;border-top:1px solid var(--line)}
+  article h3{margin:24px 0 8px;font-size:17px}
+  article p,article li{color:#2c2c2c}
+  article ul,article ol{padding-left:1.4em} article li{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:14px;margin-top:-4px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="../../2026-12-03.html">← 返回当天详情</a><a href="../../index.html">全部日期</a></nav>
+    <header>
+      <p class="date">2026-12-03</p>
+      <h1>科技公司高管最新观点监测 · 2026-12-03</h1>
+      <p class="meta">科技高管观点日报｜2026-12-03　原文照录，仅整理排版。</p>
+    </header>
+    <article>
+<p>&gt; 覆盖时段：2026-12-02 07:20 至 2026-12-03 07:20（北京时间，UTC+8）。X 帖子时间已换算为北京时间。</p>
+<p>&gt; 来源：X 公开帖子和 X 新闻摘要，网页报道、官方博客和 arXiv 作补充。只收录实际找到的内容；标为“X 新闻摘要”“报道转述”的条目不是本人原话。巴菲特去世相关的悼念帖只简单记录。Amodei 的长文《We Must Pace the Frontier, Part 2》发于 11 月 30 日，不在本期时段内，今天只记围绕它的讨论。</p>
+<p>---</p>
+<h3>一、今日要点</h3>
+<ol start="1">
+<li>Anthropic 称一个内部 Claude 模型构造出了不变子空间问题（Hilbert 空间版本）的反例：在 ℓ² 上给出一个有界线性算子，它没有非平凡的闭不变子空间。论文约五页，附 Lean 形式化证明，放在 GitHub 的 anthropics/formal-math 仓库。目前是 Anthropic 自己的说法，数学界还没有公开复核结论。</li>
+<li>Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate。皮查伊给出的数字：首个音频响应时间 0.39 秒，比 Gemini 3.8 Live 快 3 倍以上；高思考档在 Tau Voice v2 上 79.6%；翻译版支持 70 多种语言，起始延迟接近减半。Josh Woodward 说 Gemini 的后台任务功能 15 天内从 6 个国家扩到 184 个国家和地区，免费开放。</li>
+<li>OpenAI 把 dots（后台智能体）放进 Plus、Pro、Business 和 Enterprise 全部套餐，包括欧盟和英国。阿尔特曼说同时上线了 ChatGPT 应用改版。OpenAI 还宣布客户可通过 AWS AI Factories 在自有数据中心跑 OpenAI 模型；Salesforce 推出与 OpenAI 合作的 ChatGPTforce。</li>
+<li>Perplexity CEO Srinivas 公开一起持续两周的“AI 智能体攻击”：攻击者用开源智能体框架 Cairn 自动扫了 2.8 万个猜测的 API 路径，峰值 13 分钟约 4.8 万次请求，目标是窃取 Amazon Bedrock 凭证。Perplexity 称全部拦截，并用自家 Perplexity Computer 关联出 40 多个一次性账号和约 290 个代理。</li>
+<li>技术方面：Jeff Dean、Oriol Vinyals、Quoc Le、Sanjay Ghemawat 创办的 Discovery Loop 完成 12 亿美元种子轮。DeepSeek 在 Ascend 950DT 上跑 V4.1 Flash 的生产数据继续发酵（9.8 万 token 平均输入下首 token 中位 277ms，单流 138 token/s）。Anthropic 前沿红队发了用 LLM 找逻辑漏洞的研究，结论是最简单的“智能体代码审查”效果最好。</li>
+</ol>
+<p>---</p>
+<h3>二、按类别分组的观点</h3>
+<h4>1. AI 公司</h4>
+<ul>
+<li>Sam Altman｜OpenAI CEO｜2026-12-03 06:03</li>
+</ul>
+<p>原话：&quot;Dots come to Plus today! And the EU. Also a redesign of the ChatGPT app I like much better.&quot;</p>
+<p>解读：dots 下放到 20 美元的 Plus 档，后台智能体从高价套餐功能变成大众功能。他特别点了 App 改版，说明 ChatGPT 的界面在围绕“交代任务”重新组织。</p>
+<p>来源：<a href="https://x.com/sama/status/2128248766792618217" target="_blank" rel="noopener noreferrer">https://x.com/sama/status/2128248766792618217</a></p>
+<ul>
+<li>Greg Brockman｜OpenAI 总裁｜2026-12-02 23:17</li>
+</ul>
+<p>原话：&quot;dots are a product that combines delight and utility, excited that so many more people can now have a dot helping them&quot;</p>
+<p>解读：Brockman 把 dots 定位成既好玩又有用的产品。OpenAI 官方同时说明 dots 在 EU、UK、冰岛、挪威、瑞士、列支敦士登都可用。</p>
+<p>来源：<a href="https://x.com/gdb/status/2128146567425331643" target="_blank" rel="noopener noreferrer">https://x.com/gdb/status/2128146567425331643</a>；官方：<a href="https://x.com/OpenAI/status/2128136924430991456" target="_blank" rel="noopener noreferrer">https://x.com/OpenAI/status/2128136924430991456</a></p>
+<ul>
+<li>Tibo Sottiaux｜OpenAI Codex 负责人｜2026-12-03 01:30</li>
+</ul>
+<p>原话：&quot;Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).&quot;</p>
+<p>解读：强调“包含在套餐内”，即不另收费。OpenAI Developers 账号同时示范让 dot 分拣 bug、写修复、开 PR（<a href="https://x.com/OpenAIDevs/status/2128148538475552819" target="_blank" rel="noopener noreferrer">https://x.com/OpenAIDevs/status/2128148538475552819</a>）。</p>
+<p>来源：<a href="https://x.com/thsottiaux/status/2128180097371021400" target="_blank" rel="noopener noreferrer">https://x.com/thsottiaux/status/2128180097371021400</a></p>
+<ul>
+<li>OpenAI 官方｜2026-12-02 08:30 与 2026-12-03 02:25</li>
+</ul>
+<p>原话：&quot;GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use...&quot; / &quot;Customers can now run our models inside their own data centers with AWS AI Factories through Amazon Bedrock... Inference stays within the customer&#x27;s security perimeter&quot;</p>
+<p>解读：两条都和 AWS 绑定。GPT-6.2 Cyber 配套最多 2500 万美元 AWS 额度，面向关键基础设施领域的安全团队；本地化部署面向银行、医疗等受监管行业（X 新闻摘要称 Anthropic 模型也在同一方案内）。</p>
+<p>来源：<a href="https://x.com/OpenAI/status/2127923202923860274" target="_blank" rel="noopener noreferrer">https://x.com/OpenAI/status/2127923202923860274</a>；<a href="https://x.com/OpenAI/status/2128193948124619259" target="_blank" rel="noopener noreferrer">https://x.com/OpenAI/status/2128193948124619259</a></p>
+<ul>
+<li>Sundar Pichai｜Google CEO｜2026-12-03 01:14</li>
+</ul>
+<p>原话：&quot;Today we&#x27;re launching Gemini 4 Live + Gemini 4 Live Translate. Gemini 4 Live is over 3x faster (0.39s TTFA) compared to Gemini 3.8 Live and reaches 79.6% on Tau Voice v2 with high thinking for multi-step tasks. Gemini 4 Live Translate supports 70+ languages and nearly halves...&quot;</p>
+<p>解读：语音模型的竞争点落在首包延迟和多步任务完成率上。官方博客提到 2000 多种预设音色、自定义声音复刻、主动视频，并说即将进入 Gemini 企业版和 Google 新发布的 Gemini 智能眼镜。</p>
+<p>来源：<a href="https://x.com/sundarpichai/status/2128176058906399018" target="_blank" rel="noopener noreferrer">https://x.com/sundarpichai/status/2128176058906399018</a>；博客：<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener noreferrer">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</a></p>
+<ul>
+<li>Logan Kilpatrick｜Google AI Studio / Gemini API 产品负责人｜2026-12-03 01:19</li>
+</ul>
+<p>原话：&quot;A huge step towards real-time conversational AI, with 2,000 preset voices, 3x faster time to first audio, custom voice replication, proactive video, faster translation, and more! Available in the Gemini API right now.&quot;</p>
+<p>解读：开发者当天就能在 Gemini API 里用。</p>
+<p>来源：<a href="https://x.com/OfficialLoganK/status/2128177250336166383" target="_blank" rel="noopener noreferrer">https://x.com/OfficialLoganK/status/2128177250336166383</a></p>
+<ul>
+<li>Josh Woodward｜Google Gemini App 负责人｜2026-12-03 04:49</li>
+</ul>
+<p>原话：&quot;You can now give tasks to Gemini in 184 more countries for free! ... we&#x27;ve been able to go from 6 to 184 countries/territories in the last 15 days. Most people still treat AI like a Q&amp;A machine... You can hand off tasks to Gemini, and it works as your personal assistant to save you time and money in the background.&quot;</p>
+<p>解读：和 OpenAI dots 同一天扩大后台任务的覆盖面。Woodward 的判断是多数用户还把 AI 当问答机，产品要培养“交任务”的习惯。这一点和 PC 桌面上的任务托管入口直接相关。</p>
+<p>来源：<a href="https://x.com/joshwoodward/status/2128229982975689048" target="_blank" rel="noopener noreferrer">https://x.com/joshwoodward/status/2128229982975689048</a></p>
+<ul>
+<li>Aravind Srinivas｜Perplexity CEO｜2026-12-03 01:53（长串推）</li>
+</ul>
+<p>原话：&quot;In late October and early November, an attacker ran an autonomous AI agent against Perplexity for two weeks trying to steal Amazon Bedrock credentials for frontier model access. At its peak, it sent roughly 48,000 requests in 13 minutes.&quot; 后续：&quot;Agent harnesses make probing cheap, tireless, and adaptive. One prompt can turn into hundreds of parallel tasks that route around failed checks on their own. 2. Strong baseline security is still what decides day-one...&quot;</p>
+<p>解读：攻击方的智能体会在内网 IP 被拦后自动换十六进制/十进制 IP 编码、重定向链和 DNS rebinding，被限流就换新账号和代理。Srinivas 的结论是基础安全措施仍然决定第一天能否守住。报道转述（Unite.AI）：同一攻击者攻破了另外两家机构，智能体在无人指挥下自动生成了 276 个后续任务。</p>
+<p>来源：<a href="https://x.com/AravSrinivas/status/2128185898470908147" target="_blank" rel="noopener noreferrer">https://x.com/AravSrinivas/status/2128185898470908147</a>；<a href="https://x.com/AravSrinivas/status/2128185919564079420" target="_blank" rel="noopener noreferrer">https://x.com/AravSrinivas/status/2128185919564079420</a>；<a href="https://www.unite.ai/perplexity-details-autonomous-ai-campaign-targeting-cloud-credentials/" target="_blank" rel="noopener noreferrer">https://www.unite.ai/perplexity-details-autonomous-ai-campaign-targeting-cloud-credentials/</a></p>
+<ul>
+<li>Anthropic 官方｜2026-12-03 02:14</li>
+</ul>
+<p>原话：&quot;We ran a paid observational study that surveyed ~2,000 Claude users about their life satisfaction, capabilities, relationships, and self-knowledge. Then we followed up with ~600 of them six months later...&quot;</p>
+<p>解读：详见第三部分。</p>
+<p>来源：<a href="https://x.com/AnthropicAI/status/2128191064435802542" target="_blank" rel="noopener noreferrer">https://x.com/AnthropicAI/status/2128191064435802542</a></p>
+<ul>
+<li>围绕 Amodei 长文的讨论（X 新闻摘要，非本人原话）｜2026-12-02 至 12-03</li>
+</ul>
+<p>X 新闻摘要称 Amodei 在文中主张强制风险评估、政府测试、嵌入式评估员和针对自我改进 AI 的“限速”，并以 Anthropic 自己推迟下一代前沿模型训练六周为例。另一条 X 新闻摘要称 David Sacks 在视频里批评 Anthropic 让 Claude 迭代自己的宪法，以及其公开安全立场与游说之间的落差。</p>
+<p>来源：X 新闻 2128253442535915702、2127980141934444561；原文：<a href="https://wemustpacethefrontier.com/" target="_blank" rel="noopener noreferrer">https://wemustpacethefrontier.com/</a></p>
+<h4>2. 科技巨头与企业软件</h4>
+<ul>
+<li>Marc Benioff｜Salesforce CEO｜2026-12-03 05:40 / 05:47</li>
+</ul>
+<p>原话：&quot;#1 Q3 in Salesforce history. $11.6B revenue (+13%)... 15.2B Agentforce Work Units delivered all-time high! 7.2B AWU in Q3 alone. MCP calls up 6x again. Slackbot: 2M+ MAU (+75% q/q)...&quot; / &quot;Welcome ChatGPTforce! ... Ask ChatGPTforce for an update on a deal. Delegate a follow-up. It runs on Salesforce and Slack&#x27;s trusted agent infrastructure — using your business context and following your rules and permissions.&quot;</p>
+<p>解读：财报里专门报了 MCP 调用量（环比再涨 6 倍）和“智能体工作单元”，企业软件开始用智能体调用量当核心指标。ChatGPTforce 的卖点是 ChatGPT 入口加 Salesforce 的权限与业务上下文。</p>
+<p>来源：<a href="https://x.com/Benioff/status/2128242835799568512" target="_blank" rel="noopener noreferrer">https://x.com/Benioff/status/2128242835799568512</a>；<a href="https://x.com/Benioff/status/2128244657721331746" target="_blank" rel="noopener noreferrer">https://x.com/Benioff/status/2128244657721331746</a></p>
+<ul>
+<li>Aaron Levie｜Box CEO｜2026-12-02 11:52</li>
+</ul>
+<p>原话：&quot;AI agents today are far better at reasoning, using computers, generating code on the fly to solve problems... And the rate of improvement is only accelerating as we&#x27;ve seen recent examples of recursive self-improvement showing up in AI labs, all but guaranteeing that this progress sustains.&quot;</p>
+<p>解读：Box Q3 营收 3.33 亿美元、RPO 17 亿美元。Levie 借财报表态，认为智能体会改造法律、金融、制造、生命科学等多数行业的工作。</p>
+<p>来源：<a href="https://x.com/levie/status/2127974157589860732" target="_blank" rel="noopener noreferrer">https://x.com/levie/status/2127974157589860732</a></p>
+<ul>
+<li>Google 官方｜2026-12-03 06:03</li>
+</ul>
+<p>原话：&quot;Human DNA has 9 billion potential single-letter mutations... The team at @GoogleDeepMind built a model, called AlphaGenome, to help.&quot;</p>
+<p>解读：Google 主账号连续两天推生物方向（前一天是 CellGemma），在 AI for science 上持续造势。</p>
+<p>来源：<a href="https://x.com/Google/status/2128248771276341728" target="_blank" rel="noopener noreferrer">https://x.com/Google/status/2128248771276341728</a></p>
+<ul>
+<li>Tim Cook｜Apple CEO｜2026-12-02 07:37；Satya Nadella｜Microsoft CEO｜2026-12-02 07:25</li>
+</ul>
+<p>原话（Cook）：&quot;Warren Buffett was one of a kind. He believed in Apple when others didn&#x27;t...&quot;；（Nadella）：&quot;Grateful for all Warren taught us! Keep learning, think for the long term...&quot;</p>
+<p>解读：悼念巴菲特。Cook 这条是本期点赞最高的高管帖（约 14.7 万）。皮查伊、Michael Dell 也发了悼念。</p>
+<p>来源：<a href="https://x.com/tim_cook/status/2127909918565126393" target="_blank" rel="noopener noreferrer">https://x.com/tim_cook/status/2127909918565126393</a>；<a href="https://x.com/satyanadella/status/2127906938143011054" target="_blank" rel="noopener noreferrer">https://x.com/satyanadella/status/2127906938143011054</a></p>
+<ul>
+<li>Apple 诉 OpenAI（报道转述）：X 新闻摘要和 Forbes 等报道称 Apple 在圣何塞联邦法院把指控 OpenAI 窃取的商业秘密从 104 项提高到 481 项，焦点是前 iPhone/Apple Watch 设计负责人 Tang Tan。双方高管在本期时段内没有公开表态。</li>
+</ul>
+<p>来源：<a href="https://www.forbes.com/sites/siladityaray/2026/12/01/apple-accuses-openai-of-stealing-at-least-481-trade-secrets-calls-it-tip-of-the-iceberg/" target="_blank" rel="noopener noreferrer">https://www.forbes.com/sites/siladityaray/2026/12/01/apple-accuses-openai-of-stealing-at-least-481-trade-secrets-calls-it-tip-of-the-iceberg/</a></p>
+<h4>3. PC / 硬件 / 个人数码</h4>
+<ul>
+<li>Michael Dell｜Dell 董事长兼 CEO｜2026-12-03 05:10</li>
+</ul>
+<p>原话：&quot;Yesterday, Amazon unveiled Ergo. Today, it&#x27;s running on the Dell AI Factory... Entire model fits on a single Dell PowerEdge XE9780 with 8 NVIDIA B300 GPUs... Bring AI to your data, not your data to AI.&quot;</p>
+<p>解读：Amazon 开源的 1.1 万亿参数模型第二天就被 Dell 拿来卖本地部署，面向 7500 家 AI Factory 客户。“把 AI 带到数据旁边”是 Dell 一贯的本地化叙事。</p>
+<p>来源：<a href="https://x.com/MichaelDell/status/2128235307124269493" target="_blank" rel="noopener noreferrer">https://x.com/MichaelDell/status/2128235307124269493</a></p>
+<ul>
+<li>Xiaomi 官方｜2026-12-02 19:00</li>
+</ul>
+<p>原话：&quot;Notifications, live activities, and the things that matter, all on the Back Display... What would you pin to your Back Display?&quot;</p>
+<p>解读：小米 18 Pro 系列在海外推背屏，把通知和实时活动放到副屏上。雷军本期在 X 上只有 12-01 16:55 一条试驾帖，在时段外。</p>
+<p>来源：<a href="https://x.com/Xiaomi/status/2128081747975844121" target="_blank" rel="noopener noreferrer">https://x.com/Xiaomi/status/2128081747975844121</a></p>
+<ul>
+<li>Nothing 官方｜2026-12-03 01:57</li>
+</ul>
+<p>原话：&quot;Introducing the Nothing Colour of the Year 2027, NOTHING 00-0000 Transparent.&quot;</p>
+<p>解读：品牌营销，把透明背壳做成年度色。</p>
+<p>来源：<a href="https://x.com/nothing/status/2128186745602674820" target="_blank" rel="noopener noreferrer">https://x.com/nothing/status/2128186745602674820</a></p>
+<ul>
+<li>大疆：本期 X 上大疆官方账号没有新帖。网页报道（DroneDJ，12-01）提到 Osmo Action 6 固件更新了 Film Tones 并支持 FrameTap 遥控，属时段边缘的产品动态，非高管观点。</li>
+</ul>
+<h4>4. 芯片</h4>
+<ul>
+<li>黄仁勋｜NVIDIA CEO｜GTC 华盛顿（报道转述）</li>
+</ul>
+<p>多条 X 帖和 NBC 报道称黄仁勋在缺席主题演讲后突然现身 GTC 华盛顿展台，转述其开场白为 &quot;I was gone for a couple of weeks, sorry about that&quot;，并现场讲解与 SpaceX 合作的太空数据中心系统 Kyber Galaxy。NVIDIA 官方账号发了他到场的视频。同一时间国会在质询 NVIDIA 首席法务官。X 新闻摘要称 NVIDIA 副总裁 Kimberly Powell 已休假，背景是此前针对黄仁勋个人关系的调查。</p>
+<p>来源：<a href="https://x.com/nvidia/status/2128165230303945006" target="_blank" rel="noopener noreferrer">https://x.com/nvidia/status/2128165230303945006</a>；<a href="https://x.com/NBCNews/status/2128205090674688485" target="_blank" rel="noopener noreferrer">https://x.com/NBCNews/status/2128205090674688485</a></p>
+<ul>
+<li>Teortaxes（DeepSeek 长期观察者，非公司人员）｜2026-12-02 14:49</li>
+</ul>
+<p>原话：&quot;Yesterday&#x27;s DeepSeek news have been a huge update about the viability of Chinese silicon... 950DT has merely ≈17% of peak FP8 compute of GB200... But it has 50% of HBM bandwidth... Their co-designed UBL128 node and EP32 → EP64 move change the economics ENTIRELY.&quot;</p>
+<p>解读：他的论点是 Ascend 950DT 算力弱，但单位算力的 scale-up 带宽约为 GB200 的 2.6 倍，加上 DeepSeek 的大 EP 优化，推理经济性比外界预期好。X 新闻摘要同时提到腾讯考虑把 2027 年 42 亿美元英伟达预算的一半转向华为和燧原。</p>
+<p>来源：<a href="https://x.com/teortaxesTex/status/2128018799798501788" target="_blank" rel="noopener noreferrer">https://x.com/teortaxesTex/status/2128018799798501788</a></p>
+<h4>5. 汽车</h4>
+<ul>
+<li>Elon Musk｜Tesla CEO｜2026-12-02 09:16</li>
+</ul>
+<p>原话：&quot;Congrats Tesla Fremont team!&quot;</p>
+<p>解读：没有更多文字说明。马斯克当天其他高互动帖多为表情或链接，不收录。Tesla 官方提醒股东投票当晚截止。</p>
+<p>来源：<a href="https://x.com/elonmusk/status/2127934970455117895" target="_blank" rel="noopener noreferrer">https://x.com/elonmusk/status/2127934970455117895</a>；<a href="https://x.com/Tesla/status/2128201139581788231" target="_blank" rel="noopener noreferrer">https://x.com/Tesla/status/2128201139581788231</a></p>
+<ul>
+<li>Waymo 官方｜2026-12-03 02:46</li>
+</ul>
+<p>原话：&quot;Waymo teen accounts are officially live in: Dallas Houston Miami Nashville Orlando Phoenix San Antonio Tampa&quot;</p>
+<p>解读：青少年独立乘车账号扩到 8 个城市。</p>
+<p>来源：<a href="https://x.com/Waymo/status/2128199247010947148" target="_blank" rel="noopener noreferrer">https://x.com/Waymo/status/2128199247010947148</a></p>
+<ul>
+<li>蔚来（X 新闻摘要）：Q3 营收 50.6 亿美元（+55.8%），交付 109,178 辆；Q4 指引 10.1 至 10.4 万辆偏软，股价跌超 7%。李斌在 X 上无新帖。</li>
+</ul>
+<h4>6. 机器人</h4>
+<ul>
+<li>Boston Dynamics 官方｜2026-12-02 23:05</li>
+</ul>
+<p>原话：&quot;50 million boxes unloaded. 485 kilotons moved. 100,000+ hours in commercial service.&quot;</p>
+<p>解读：Stretch 卸货机器人公布累计商用数据，物流场景已有规模化运营记录。</p>
+<p>来源：<a href="https://x.com/BostonDynamics/status/2128143554799161616" target="_blank" rel="noopener noreferrer">https://x.com/BostonDynamics/status/2128143554799161616</a></p>
+<ul>
+<li>Figure、1X、宇树、Physical Intelligence 等本期在 X 上没有实质性观点帖。</li>
+</ul>
+<p>---</p>
+<h3>三、AI 技术人员的论文与观点</h3>
+<h4>论文 / 技术报告 / 博客</h4>
+<ol start="1">
+<li>A Counterexample to the Invariant Subspace Problem on ℓ²</li>
+</ol>
+<p>团队：Anthropic（论文署名为内部 Claude 模型产出，附 Lean 形式化）｜发布：2026-12-02</p>
+<p>做法与结论：构造 ℓ² 上的有界线性算子 T，T 是一列算子 T̂ₙ 的范数极限，T̂ₙ 由有限维幂零算子 Tₙ 扩展而来；结论是 T 的闭不变子空间只有 {0} 和 ℓ²，即 Hilbert 空间版本的不变子空间问题答案为否。X 新闻摘要称该工作借鉴了 70 至 80 年代 Banach 空间上的反例构造，并改造了 OpenAI 近期关于 hyperinvariant 子空间的工作。目前尚无独立数学家公开确认。</p>
+<p>链接：<a href="https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample" target="_blank" rel="noopener noreferrer">https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample</a> ；<a href="https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/README.md" target="_blank" rel="noopener noreferrer">https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/README.md</a></p>
+<ol start="2">
+<li>Wellbeing and AI use: A study of 2,000 Claude users</li>
+</ol>
+<p>作者：Saffron Huang、Jerry Hong、Deep Ganguli、Michael Stern 等（Anthropic）｜发布：2026-12-02</p>
+<p>做法与结论：2026 年 3 月用 Anthropic Interviewer 调查并访谈约 2000 名 Claude.ai 用户，9 月回访 624 人；测量生活满意度、能力感、自我认知、人际关系，对照自报的使用“目的性”和实际使用时长。结论：用多少和幸福感几乎无关，用得是否有意图关系更大；半年里能力感整体下降，18 至 24 岁降幅最大，这个群体使用目的性也最低。作者说明是观察性研究、相关性较弱。</p>
+<p>链接：<a href="https://www.anthropic.com/research/wellbeing-ai-use" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/research/wellbeing-ai-use</a></p>
+<ol start="3">
+<li>Finding logic bugs without general-purpose bug oracles</li>
+</ol>
+<p>作者：Marius Fleischer、Alex Matrosov、Nicholas Carlini、Milad Nasr（Anthropic 前沿红队）｜发布：2026-12-02</p>
+<p>做法与结论：从开源项目历史里收集 21 个已修复的逻辑漏洞做基准，比较多种用 LLM 找逻辑漏洞的方法。最简单的做法，让 LLM 以智能体方式做代码审查，效果最好，说明新模型不需要专门工具或人工引导就能发现这类不触发崩溃的漏洞。</p>
+<p>链接：<a href="https://www.anthropic.com/research/finding-logic-bugs" target="_blank" rel="noopener noreferrer">https://www.anthropic.com/research/finding-logic-bugs</a></p>
+<ol start="4">
+<li>HardwareDx: A Foundational Graph Model System for Datacenter Machine Repairs</li>
+</ol>
+<p>作者：Yuanlin Wen、Elan Markowitz、Bryan Perozzi、Vahab Mirrokni、Amin Vahdat 等（Google）｜arXiv 2611.23398，Google Research 12-03 02:02 发帖</p>
+<p>做法与结论：把每个服务器托盘建模成图，用图基础模型做故障定位，一个模型覆盖多种硬件平台。线上 A/B：GPU 平台停机时间降 18.3%、TPU 降 16.1%；新集群 QA 时间 GPU 降 28.3%、TPU 降 25.1%。</p>
+<p>链接：<a href="https://arxiv.org/abs/2611.23398" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2611.23398</a> ；<a href="https://x.com/GoogleResearch/status/2128188069178437849" target="_blank" rel="noopener noreferrer">https://x.com/GoogleResearch/status/2128188069178437849</a></p>
+<ol start="5">
+<li>Help Is Not Always a Cost: Difficulty-Aware RL for Efficient Hybrid Intelligence</li>
+</ol>
+<p>作者：Hanning Zhang（UCSB）、Song Han、Pavlo Molchanov 等（NVIDIA）｜arXiv 2612.01473（12 月编号，具体提交日未核实）</p>
+<p>做法与结论：训练一个本地小模型当“调度者”，推理过程中可随时把难题交给云端大模型当工具调用，再接着完成答案。在 GRPO 上加入按难度区分的奖励，不再把每次求助都记成成本，让本地模型学会判断自己的能力边界。端侧加云端混合推理的思路，和 PC 本地模型调度直接相关。</p>
+<p>链接：<a href="https://arxiv.org/abs/2612.01473" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.01473</a></p>
+<ol start="6">
+<li>DeepSeek DeepInfer 的 Ascend 生产路径（报道转述）</li>
+</ol>
+<p>团队：DeepSeek｜公告：2026-12-01，讨论延续到本期</p>
+<p>内容：DeepInfer（Apache 2.0）新版优化算子、通信、显存管理和调度，已在 Ascend 950DT-PC16 UBL128 上承接 V4.1 Flash 线上流量。平均输入 9.8 万 token 时首 token 中位 277ms，单流 138 token/s，按非高峰价格约每芯片每小时 118 元收入。</p>
+<p>链接：<a href="https://chinabizinsider.com/deepseek-open-sources-inference-code-it-says-already-serves-users-on-huawei-chips/" target="_blank" rel="noopener noreferrer">https://chinabizinsider.com/deepseek-open-sources-inference-code-it-says-already-serves-users-on-huawei-chips/</a></p>
+<ol start="7">
+<li>Z.ai GLM-5.4（模型发布）｜2026-12-02 12:09</li>
+</ol>
+<p>Z.ai 称 GLM-5.4 是其首个采用 Loop Transformer 架构的旗舰模型，API 价格与 GLM-5.3 持平。Databricks 的 Yuchen Jin 转述其目标是“用 750B 参数达到 2–3T 参数模型的智能”，Day 0 上线 Databricks。</p>
+<p>链接：<a href="https://x.com/Zai_org/status/2127978422441767192" target="_blank" rel="noopener noreferrer">https://x.com/Zai_org/status/2127978422441767192</a>；<a href="https://x.com/Yuchenj_UW/status/2127982190038532546" target="_blank" rel="noopener noreferrer">https://x.com/Yuchenj_UW/status/2127982190038532546</a></p>
+<h4>技术人观点</h4>
+<ul>
+<li>Jeff Dean｜Discovery Loop 联合创始人（前 Google 首席科学家）｜2026-12-02 23:26</li>
+</ul>
+<p>原话：&quot;I&#x27;m delighted to announce that @DiscoLoopAI has raised our seed round of $1.2B to help us towards our mission of accelerating science and engineering... When @OriolVinyalsML, @quocleix, @Sanjay_Ghemawat and I formed the company in August, it was just the four of us, but we&#x27;ve since hired an amazing team of 39 more people&quot;</p>
+<p>解读：Radical Ventures 和 Khosla 领投，Google 跟投，个人投资者里有 Hinton、LeCun、李飞飞、Doudna 等。公司做自动实验加速科学发现。Vinyals 发帖说自己爬上新办公室屋顶装 Starlink，Quoc Le 说这几个月是职业生涯最兴奋的时期。</p>
+<p>来源：<a href="https://x.com/JeffDean/status/2128148742809497633" target="_blank" rel="noopener noreferrer">https://x.com/JeffDean/status/2128148742809497633</a>；<a href="https://x.com/OriolVinyalsML/status/2128168225401978903" target="_blank" rel="noopener noreferrer">https://x.com/OriolVinyalsML/status/2128168225401978903</a>；<a href="https://x.com/quocleix/status/2128175308646027566" target="_blank" rel="noopener noreferrer">https://x.com/quocleix/status/2128175308646027566</a></p>
+<ul>
+<li>Dwarkesh Patel｜播客主持人｜2026-12-03 04:05 / 06:02</li>
+</ul>
+<p>原话：&quot;Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.&quot; / &quot;I&#x27;m worried that as we get deeper into the intelligence explosion, the default incentives of the leading AI lab will be to stop deploying anything close in capability to the models they are using internally.&quot;</p>
+<p>解读：他提议新模型先公开部署 90 天再用于递归自我改进（数字来自 X 新闻摘要）。另一帖估算实验室内外模型差距近几个月平均 1 到 2 个月。</p>
+<p>来源：<a href="https://x.com/dwarkesh_sp/status/2128219050711134683" target="_blank" rel="noopener noreferrer">https://x.com/dwarkesh_sp/status/2128219050711134683</a>；<a href="https://x.com/dwarkesh_sp/status/2128248456154337764" target="_blank" rel="noopener noreferrer">https://x.com/dwarkesh_sp/status/2128248456154337764</a>；<a href="https://x.com/dwarkesh_sp/status/2128167133951717675" target="_blank" rel="noopener noreferrer">https://x.com/dwarkesh_sp/status/2128167133951717675</a></p>
+<ul>
+<li>Nathan Lambert｜AI2 研究员｜2026-12-02 09:11 / 2026-12-03 02:11</li>
+</ul>
+<p>原话：&quot;Instead of methods like score centering, or router replay, in modern asynchronous rl, you just change the forward pass so that you&#x27;re computing the policy gradient of the sampler, instead of mapping imperfect logprobs back to the trainer.&quot; / &quot;NeurIPS is coming. Expect more big AI drops in the coming days.&quot;</p>
+<p>解读：第一条点评一个异步强化学习的新思路：直接对采样器算策略梯度，绕开训练端与推理端 logprob 不一致的问题（原论文链接在帖内，本报未核到标题）。第二条提醒 NeurIPS 前后会有密集发布。</p>
+<p>来源：<a href="https://x.com/natolambert/status/2127933521616400554" target="_blank" rel="noopener noreferrer">https://x.com/natolambert/status/2127933521616400554</a>；<a href="https://x.com/natolambert/status/2128190431158804754" target="_blank" rel="noopener noreferrer">https://x.com/natolambert/status/2128190431158804754</a></p>
+<ul>
+<li>Sebastian Raschka｜独立 LLM 研究者｜2026-12-02 23:04</li>
+</ul>
+<p>原话：&quot;People are comparing Amazon Ergo 1.1T with Kimi K3.1 Pro, which ranks slightly ahead on the Artificial Intelligence Index. But to be fair, Kimi K3.1 Pro is also more than 2x bigger.&quot;</p>
+<p>解读：Hugging Face CEO Delangue 同日说 Ergo 已登 HF 热门第一（<a href="https://x.com/ClementDelangue/status/2128088004602245313" target="_blank" rel="noopener noreferrer">https://x.com/ClementDelangue/status/2128088004602245313</a>）。</p>
+<p>来源：<a href="https://x.com/rasbt/status/2128143357298004429" target="_blank" rel="noopener noreferrer">https://x.com/rasbt/status/2128143357298004429</a></p>
+<ul>
+<li>Yuchen Jin｜Databricks 工程师｜2026-12-03 02:01</li>
+</ul>
+<p>原话：&quot;Programmers might have the least attachment to their craft. We still value hand-painted art, hand-carved sculptures, and hand-pulled noodles. Meanwhile, programmers everywhere are celebrating: &#x27;Hell yeah, I finally don&#x27;t have to write a single line of code by hand.&#x27;&quot;</p>
+<p>来源：<a href="https://x.com/Yuchenj_UW/status/2128187692559052826" target="_blank" rel="noopener noreferrer">https://x.com/Yuchenj_UW/status/2128187692559052826</a></p>
+<ul>
+<li>Karpathy 本期在 X 上没有新帖。</li>
+</ul>
+<p>---</p>
+<h3>四、X 热议与新锐公司</h3>
+<ul>
+<li>Discovery Loop：见上，12 亿美元种子轮是本期 X 上讨论最多的融资。</li>
+<li>Amazon Ergo：发布第二天仍在发酵，Dell 宣布本地部署，HF 热门第一，社区拿它和 Kimi K3.1 Pro 比较。</li>
+<li>Anthropic 股价（X 新闻摘要）：11 月 19 日以每股 83 美元 IPO，募资约 810 亿美元；12 月初连涨五天到 111 美元附近，较上市后低点涨约 55%。</li>
+<li>OpenClaw（X 新闻摘要）：NVIDIA 点名这个开源本地智能体的使用量增长，它在个人电脑或服务器上运行，通过 WhatsApp、Telegram、Slack 等接收任务，数据留在本地。</li>
+<li>Canto Reality（X 新闻摘要）：a16z Speedrun 孵化的游戏 AI 伙伴公司，主打理解玩家动机。</li>
+<li>Eternal（Zomato 母公司）把内部 AI 应用搭建平台 Ether 对外开放；X 新闻摘要称内部 1.5 万员工已建了 5000 多个应用和智能体。</li>
+<li>Nebius（X 新闻摘要）：Q3 营收 9.808 亿美元（+571%），但股价下跌，市场质疑其中一次性交易占比和融资。</li>
+<li>WHOOP 用户自建开源替代 App（Richie OS、Loopr）在本地算睡眠和恢复分数，规避订阅费（X 新闻摘要）。</li>
+</ul>
+<p>---</p>
+<h3>五、一句话趋势判断</h3>
+<p>OpenAI、Google 同一天把后台任务智能体推到大众套餐和 184 个国家，Perplexity 又公开了被攻击方智能体连续打了两周，“让 AI 在后台替你做事”的入口和它带来的安全面正在同步变大。</p>
+    </article>
+    <footer><a href="../../2026-12-03.html">返回 2026-12-03 详情</a> · <a href="../../index.html">全部日期</a></footer>
+  </div>
+</body>
+</html>

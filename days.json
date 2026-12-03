@@ -1392,5 +1392,87 @@
         "link": "https://github.com/elementalsouls/Claude-BugHunter"
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "topics": [
+      "AI 行业简报",
+      "科技高管观点",
+      "PC 行业动向",
+      "Apple 洞察",
+      "AI 大拿言论",
+      "GitHub 涨星"
+    ],
+    "summary": "黄仁勋在国会闭门问询中承认部分英伟达芯片被转运到中国，北京时间今晚还要出席参议院银行委员会听证；路透称腾讯、阿里、字节正把 2027 年的英伟达预算转向国产芯片，DeepSeek 同时开源了适配昇腾的推理框架 DeepInfer。OpenAI 把主动式 Agent dots 放进 20 美元的 Plus 并在全球上线，谷歌发布 Gemini 4 Live，首音延迟 0.39 秒，AWS 也让客户在自己机房里跑 OpenAI 和 Claude 模型。PC 方面，纳德拉说下一代 Windows 先做好更新、驱动和性能再做本地 AI，AMD 给 AM5 补了 7 款 Zen 4 APU。Apple 这边，iOS 27.3 预计两周内推送，Axios 称 Apple 在招聘智能体购物相关岗位。今天没有 X TOP new idea 的输出。",
+    "reports": [
+      {
+        "name": "AI 行业简报",
+        "href": "reports/2026-12-03/brief.html"
+      },
+      {
+        "name": "科技高管观点",
+        "href": "reports/2026-12-03/exec.html"
+      },
+      {
+        "name": "PC 行业动向",
+        "href": "reports/2026-12-03/pc.html"
+      },
+      {
+        "name": "Apple 洞察",
+        "href": "reports/2026-12-03/apple.html"
+      },
+      {
+        "name": "AI 大拿言论",
+        "href": "reports/2026-12-03/ai-leaders.html"
+      },
+      {
+        "name": "GitHub 涨星",
+        "href": "github-trend/index.html"
+      }
+    ],
+    "lines": [
+      {
+        "topic": "AI 行业简报",
+        "text": "黄仁勋在国会闭门问询中承认部分英伟达芯片被转运到中国，今晚还要出席参议院听证。",
+        "image": "",
+        "image_src": "",
+        "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+      },
+      {
+        "topic": "科技高管观点",
+        "text": "Anthropic 称内部 Claude 模型构造出不变子空间问题的反例，附 Lean 形式化证明，尚无独立确认。",
+        "image": "",
+        "image_src": "",
+        "link": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/README.md"
+      },
+      {
+        "topic": "PC 行业动向",
+        "text": "纳德拉说下一代 Windows 先把更新、驱动和性能做好，再做模型在本机跑的不计费 AI。",
+        "image": "",
+        "image_src": "",
+        "link": "https://www.windowslatest.com/2026/12/02/doing-the-basics-right-satya-nadella-wants-windows-11-to-get-updates-drivers-and-performance-right-first-then-make-the-next-windows-run-ai-on-your-pc-without-burning-through-credits/"
+      },
+      {
+        "topic": "Apple 洞察",
+        "text": "Axios 称 Apple 在招聘“智能体体验”岗位，探索让 AI 代人购买 Apple 硬件。",
+        "image": "",
+        "image_src": "",
+        "link": "https://9to5mac.com/2026/12/02/apple-exploring-ways-to-sell-its-products-through-ai-agents-per-report/"
+      },
+      {
+        "topic": "AI 大拿言论",
+        "text": "OpenAI 宣布 dots 进入 Plus、Pro、Business 和 Enterprise，全球上线，Altman 说 ChatGPT 应用同时改版。",
+        "image": "",
+        "image_src": "",
+        "link": "https://x.com/sama/status/2128248766792618217"
+      },
+      {
+        "topic": "GitHub 涨星",
+        "text": "elementalsouls/Claude-BugHunter 当日 +1,593，总星 33,106，居涨星榜首。",
+        "image": "",
+        "image_src": "",
+        "link": "https://github.com/elementalsouls/Claude-BugHunter"
+      }
+    ]
   }
 ]
