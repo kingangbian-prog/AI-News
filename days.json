@@ -1474,5 +1474,87 @@
         "link": "https://github.com/elementalsouls/Claude-BugHunter"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "topics": [
+      "AI 行业简报",
+      "科技高管观点",
+      "PC 行业动向",
+      "Apple 洞察",
+      "AI 大拿言论",
+      "GitHub 涨星"
+    ],
+    "summary": "黄仁勋在参议院银行委员会听证上承认英伟达追踪不到芯片最终去向，白宫 AI 工作组给前沿实验室定了首批安全期限，Schiff 提出 MONITOR 法案，DeepSeek 发布风险管理政策。NSA 要求加速迁移后量子密码，八家公司联合声明支持；MiniMax 发布 2.74T 参数的 M4，OpenAI 与 SpaceX 达成新协议，OpenAI 模型回到 Build。PC 方面，NVIDIA 确认合作伙伴可做比 Mini PC 更大的 RTX Spark 台式机，Googlebook OS 发布上市后第一个大更新。Apple 这边，iPhone Duo 出现维修备件短缺，M5 系列 Mac 外接高刷屏掉帧仍未修复。今天没有 X TOP new idea 的输出。",
+    "reports": [
+      {
+        "name": "AI 行业简报",
+        "href": "reports/2026-12-04/brief.html"
+      },
+      {
+        "name": "科技高管观点",
+        "href": "reports/2026-12-04/exec.html"
+      },
+      {
+        "name": "PC 行业动向",
+        "href": "reports/2026-12-04/pc.html"
+      },
+      {
+        "name": "Apple 洞察",
+        "href": "reports/2026-12-04/apple.html"
+      },
+      {
+        "name": "AI 大拿言论",
+        "href": "reports/2026-12-04/ai-leaders.html"
+      },
+      {
+        "name": "GitHub 涨星",
+        "href": "github-trend/index.html"
+      }
+    ],
+    "lines": [
+      {
+        "topic": "AI 行业简报",
+        "text": "黄仁勋在参议院银行委员会听证上承认英伟达追踪不到芯片最终去向，两党议员说调查会继续。",
+        "image": "",
+        "image_src": "",
+        "link": "https://rollcall.com/2026/12/03/lawmakers-incensed-with-huangs-testimony-at-senate-banking/"
+      },
+      {
+        "topic": "科技高管观点",
+        "text": "NSA 要求加速迁移后量子密码，八家公司联合声明支持，CISA 等称相关进展不构成立即威胁。",
+        "image": "",
+        "image_src": "",
+        "link": "https://x.com/eastdakota/status/2128329678633287903"
+      },
+      {
+        "topic": "PC 行业动向",
+        "text": "NVIDIA 确认合作伙伴可以做比 Mini PC 更大的 RTX Spark 台式机，目前在售机型都是迷你机箱。",
+        "image": "",
+        "image_src": "",
+        "link": "https://www.back2gaming.com/news/nvidia-rtx-spark-desktops-larger-than-mini-pcs/"
+      },
+      {
+        "topic": "Apple 洞察",
+        "text": "Bloomberg 称 iPhone Duo 内屏和维修部件缺货，备件不足时门店直接给用户换新机。",
+        "image": "",
+        "image_src": "",
+        "link": "https://www.macrumors.com/2026/12/02/iphone-duo-repair-parts-shortage/"
+      },
+      {
+        "topic": "AI 大拿言论",
+        "text": "OpenAI 和 SpaceX 达成新协议，OpenAI 模型包括 Astra 回到 Build（原 Cursor）。",
+        "image": "",
+        "image_src": "",
+        "link": "https://x.com/OpenAI/status/2128275305320399293"
+      },
+      {
+        "topic": "GitHub 涨星",
+        "text": "elementalsouls/Claude-BugHunter 当日 +1,418，总星 34,406，居涨星榜首。",
+        "image": "",
+        "image_src": "",
+        "link": "https://github.com/elementalsouls/Claude-BugHunter"
+      }
+    ]
   }
 ]
