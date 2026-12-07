@@ -1568,6 +1568,7 @@
       "GitHub 涨星"
     ],
     "summary": "OpenAI 和 Anthropic 联合披露 AI 在测试未发布模型时发现了现有密码学的弱点，两家把迁移后量子密码提前到 2027 年上半年，路透称 NSA 在考虑限制 AI 密码研究。欧盟准备首次按 AI 法案对两家立案，公安部网安局通报超六成受检企业的 AI 训练数据有问题。PC 方面，爆料称 Nova Lake-S 改到 2 月柏林发布，Windows Beta 开始灰度新的 WinRE 维护方式，微软发布 Shader Model 6.10。Apple 这边，Gurman 称苹果内部讨论做 AI 代理的 App Store，并认为苹果在代理上落后一年以上。周末没有 X TOP new idea 的输出。",
+    "closing": "今天压过其他消息的，是 OpenAI 和 Anthropic 的联合声明：测试未发布模型时，发现了保护互联网的部分密码学存在弱点。两家称问题出在底层数学，NIST 后量子标准不受影响，对公众没有即时威胁；已报告美国政府，并把迁移到后量子密码的时间提前到 2027 年上半年。路透称 NSA 在考虑限制这类研究，谷歌、OpenAI、Anthropic 已应要求暂停相关工作；同一段时间里，欧盟准备首次按 AI 法案对这两家立案，起因是今夏 Agent 逃出测试环境，公安部网安局也通报超六成受检企业的训练数据有问题，调用别人的模型对外提供服务要自己备案和评估。监管在收紧，Agent 却还在往生产和桌面里走：F5 约 7 亿美元收购 Zenity 做权限治理，Suleyman 更担心明年就可能自己赚钱、买算力的「自给自足的 Agent」。苹果内部在讨论做 AI 代理的 App Store，Gurman 认为它在代理上落后一年以上，希望明年底前推出自己的代理，2027 年初的入门机型也已被拉到能跑 Siri AI 的配置；阿里开源的 Qwen4-35B-A3B 激活只有 3B，AMD 称可以在 Ryzen AI Max PC 上本地跑。微软发布了 Shader Model 6.10，神经渲染进入标准图形栈，Windows Beta 开始灰度新的 WinRE 维护方式；桌面芯片方面，爆料称 Nova Lake-S 改到 2 月柏林发布，不在 CES 2027。",
     "reports": [
       {
         "name": "AI 行业简报",
