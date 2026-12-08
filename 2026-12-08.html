@@ -1,0 +1,1867 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f4f1ea">
+<meta name="description" content="旺财资讯 2026-12-08：各 bot 的当日输出。">
+<link rel="icon" type="image/png" href="assets/wangcai-dog.png">
+<title>旺财资讯 2026-12-08</title>
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #1a1a1a;
+    --muted: #5c5c5c;
+    --faint: #5e5e5e;
+    --line: #ece8e1;
+    --bg: #f4f1ea;
+    --bg-top: #fbf8f2;
+    --soft: #f8f3ea;
+    --card: #fffaf4;
+    --shadow: 0 1px 0 rgba(255,255,255,.8) inset, 0 6px 16px rgba(40,30,10,.05);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    background-image: linear-gradient(180deg, #fbf8f2 0%, #f4f1ea 42%);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: var(--ink);
+    font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: break-word;
+  }
+  a { color: #0b57d0; }
+  a:hover { color: #0842a0; }
+  button, input { font-family: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .wrap {
+    width: min(880px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 32px 0 80px;
+  }
+  .date {
+    margin: 0 0 10px;
+    font-size: 13px;
+    letter-spacing: .08em;
+    color: var(--muted);
+  }
+  h1 {
+    margin: 0 0 14px;
+    font-size: clamp(28px, 5vw, 40px);
+    line-height: 1.22;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .nowrap { white-space: nowrap; }
+  .summary {
+    margin: 0;
+    max-width: 68ch;
+    color: #2c2c2c;
+  }
+  .section-label {
+    margin: 40px 0 12px;
+    font-size: 13px;
+    font-weight: 650;
+    letter-spacing: .12em;
+    color: var(--muted);
+  }
+  .top-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .top-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    min-height: 168px;
+    padding: 16px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    text-align: left;
+    cursor: pointer;
+  }
+  .top-card:hover { border-color: #111; }
+  .rank {
+    font-variant-numeric: tabular-nums;
+    font-size: 12px;
+    letter-spacing: .04em;
+    color: var(--faint);
+  }
+  .top-t { font-size: 16px; font-weight: 680; line-height: 1.4; }
+  .top-s { font-size: 13px; line-height: 1.5; color: var(--muted); }
+  .top-go {
+    margin-top: auto;
+    font-size: 13px;
+    border-bottom: 1px solid #111;
+    line-height: 1.4;
+  }
+  .map-bar {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-top: 40px;
+  }
+  .map-bar .section-label { margin: 0; }
+  .text-btn {
+    border: 0;
+    background: transparent;
+    padding: 8px 0;
+    min-height: 44px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .tree {
+    margin-top: 14px;
+    padding: 4px 0 4px 22px;
+    border-left: 2px solid var(--line);
+  }
+  .root {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 18px -22px;
+    padding: 10px 16px;
+    max-width: calc(100% + 22px);
+    border: 1.5px solid #111;
+    border-radius: 16px;
+    background: var(--card);
+    font-weight: 700;
+  }
+  .root-mark {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #111;
+    flex: none;
+  }
+  .topic { position: relative; margin: 0 0 12px; }
+  .topic::before {
+    content: "";
+    position: absolute;
+    left: -22px;
+    top: 28px;
+    width: 22px;
+    height: 2px;
+    background: var(--branch, #111);
+  }
+  .topic-head { display: flex; align-items: stretch; gap: 8px; }
+  .topic-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 64px;
+    padding: 12px 14px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    cursor: pointer;
+    text-align: left;
+  }
+  .topic-btn:hover,
+  .topic.is-open .topic-btn { border-color: #111; }
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--branch, #111);
+    flex: none;
+  }
+  .topic-copy { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .topic-name { font-size: 17px; font-weight: 700; line-height: 1.35; }
+  .topic-meta { font-size: 13px; color: var(--muted); }
+  .chev {
+    width: 8px;
+    height: 8px;
+    margin-left: auto;
+    border-right: 1.5px solid #111;
+    border-bottom: 1.5px solid #111;
+    transform: rotate(45deg) translateY(-2px);
+    flex: none;
+  }
+  .topic.is-open .topic-btn > .chev { transform: rotate(-135deg) translateY(-2px); }
+  .report {
+    align-self: center;
+    flex: none;
+    font-size: 13px;
+    padding: 8px 2px;
+    white-space: nowrap;
+  }
+  .items, .detail { display: none; }
+  .topic.is-open > .topic-head + .items,
+  .topic.is-open > .items { display: flex; }
+  .item.is-open .detail { display: block; }
+  .items {
+    margin: 8px 0 6px 8px;
+    padding-left: 14px;
+    border-left: 2px solid color-mix(in srgb, var(--branch, #111) 45%, #fff);
+    flex-direction: column;
+    gap: 8px;
+  }
+  .item { scroll-margin: 16px 0 24px; }
+  .item-btn {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    padding: 12px;
+    background: var(--soft);
+    border: 1px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: left;
+  }
+  .item-btn:hover { border-color: #ccc; }
+  .item.is-open .item-btn {
+    background: var(--card);
+    border-color: #111;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+  .item-top { display: flex; width: 100%; align-items: flex-start; gap: 8px; }
+  .idx {
+    font-variant-numeric: tabular-nums;
+    font-size: 12px;
+    color: var(--faint);
+    padding-top: 3px;
+    flex: none;
+  }
+  .item-title { font-weight: 680; font-size: 15.5px; line-height: 1.45; }
+  .item-top .chev { margin-top: 6px; }
+  .item.is-open .item-top .chev { transform: rotate(-135deg) translateY(-2px); }
+  .item-sum { font-size: 13.5px; color: var(--muted); padding-left: 24px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; padding-left: 24px; }
+  .badge {
+    font-size: 11px;
+    color: #333;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 1px 8px;
+  }
+  .detail {
+    padding: 4px 14px 14px;
+    border: 1px solid #111;
+    border-top: 0;
+    border-radius: 0 0 12px 12px;
+    background: var(--card);
+  }
+  .detail p { margin: 8px 0 12px; }
+  figure { margin: 0 0 12px; }
+  figure img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 440px;
+    object-fit: contain;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  figcaption { margin-top: 6px; font-size: 12px; color: var(--faint); }
+  .links {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .links a { font-size: 14px; }
+  .item.flash .item-btn { animation: flash 1.3s ease; }
+  @keyframes flash {
+    0% { background: #fff3cc; }
+    100% { background: var(--card); }
+  }
+  footer {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 13px;
+  }
+  footer p { margin: 0 0 6px; }
+  @media (max-width: 720px) {
+    .wrap { width: min(100% - 28px, 880px); padding-top: 22px; }
+    .top-grid { grid-template-columns: 1fr; }
+    .top-card { min-height: 0; }
+    .topic-head { flex-direction: column; gap: 0; }
+    .report { align-self: flex-start; padding: 6px 2px 2px 4px; white-space: normal; }
+    h1 { letter-spacing: 0; }
+  }
+  @media print {
+    .text-btn, .top-go { display: none; }
+    .items, .detail { display: block !important; }
+    .top-card, .topic-btn, .item-btn { break-inside: avoid; }
+  }
+
+  /* tabs + card thumbs (overrides tree layout) */
+  .map-bar{align-items:flex-end}
+  .tab-list{
+    position:sticky;top:0;z-index:30;
+    display:flex;flex-wrap:nowrap;gap:0;
+    overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;
+    background:var(--bg);
+    border-bottom:1px solid var(--line);
+    margin:0 0 18px;padding:8px 0 0;
+  }
+  .tab{
+    flex:none;font:inherit;font-size:15px;font-weight:650;
+    padding:10px 16px;border:0;border-bottom:2px solid transparent;
+    background:transparent;color:var(--muted);cursor:pointer;white-space:nowrap;
+  }
+  .tab.is-active,.tab[aria-selected="true"]{color:var(--ink);background:var(--card);border-bottom-color:#111;border-radius:10px 10px 0 0}
+  .tab-panel{display:none}
+  .tab-panel.is-active{display:block}
+  .panel-meta{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin:0 0 12px;font-size:14px;color:var(--muted)}
+  .panel-meta a{font-weight:650}
+  a.trend-open{font-weight:700}
+  .items{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;border:0}
+  .item-head{
+    display:flex;align-items:center;gap:10px;
+    padding:12px;background:var(--soft);border:1px solid transparent;border-radius:12px;cursor:pointer;
+  }
+  .item-head:hover{border-color:#ccc}
+  .item.is-open .item-head{background:var(--card);border-color:#111;border-bottom-left-radius:0;border-bottom-right-radius:0}
+  .item-btn{
+    flex:1;min-width:0;width:auto;
+    display:flex;flex-direction:column;align-items:flex-start;gap:4px;
+    padding:0;background:transparent;border:0;cursor:pointer;text-align:left;
+  }
+  .item-top{width:auto}
+  .item-thumb{flex:none;display:block;width:140px;height:86px;border-radius:8px;overflow:hidden;line-height:0}
+  .item-thumb img{display:block;width:140px;height:86px;object-fit:cover;background:#f3efe6;border-radius:8px}
+  .item-head>.chev{margin-left:0;margin-top:0;flex:none}
+  .item.is-open .item-head>.chev{transform:rotate(-135deg) translateY(-2px)}
+  .item{scroll-margin-top:72px}
+  .item.flash .item-head{animation:flash 1.3s ease}
+  .detail{display:none}
+  .item.is-open .detail{display:block}
+  @media (max-width:600px){
+    .item-thumb,.item-thumb img{width:84px;height:54px}
+    .tab{padding:10px 12px;font-size:14px}
+  }
+  @media print{
+    .tab-list{position:static}
+    .tab-panel,.detail,.items{display:block !important}
+  }
+
+
+
+
+  /* ALL tab: restore topic tree, scoped so other tabs stay unchanged */
+  #panel-all .tree{
+    margin-top:6px;padding:4px 0 4px 22px;
+    border-left:2px solid var(--line);
+  }
+  #panel-all .topic{position:relative;margin:0 0 12px}
+  #panel-all .topic::before{
+    content:"";position:absolute;left:-22px;top:28px;width:22px;height:2px;
+    background:var(--branch,#111);
+  }
+  #panel-all .topic-head{display:flex;align-items:stretch;gap:8px}
+  #panel-all .topic-links{
+    align-self:center;flex:none;display:flex;flex-direction:column;gap:4px;
+    padding:8px 2px;font-size:13px;white-space:nowrap;
+  }
+  #panel-all .topic-links a{font-weight:650}
+  #panel-all .items{
+    display:none;
+    margin:8px 0 6px 8px;padding-left:14px;
+    border-left:2px solid color-mix(in srgb, var(--branch,#111) 45%, #fffaf4);
+    flex-direction:column;gap:8px;
+  }
+  #panel-all .topic.is-open > .items{display:flex}
+  @media (max-width:720px){
+    #panel-all .topic-head{flex-direction:column;gap:0}
+    #panel-all .topic-links{align-self:flex-start;padding:6px 2px 2px 4px;white-space:normal}
+  }
+  @media print{
+    #panel-all .items,#panel-all .detail{display:block !important}
+  }
+
+
+  /* tabs + card thumbs (overrides tree layout) */
+  .map-bar{align-items:flex-end}
+  .tab-list{
+    position:sticky;top:0;z-index:30;
+    display:flex;flex-wrap:nowrap;gap:0;
+    overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;
+    background:var(--bg);
+    border-bottom:1px solid var(--line);
+    margin:0 0 18px;padding:8px 0 0;
+  }
+  .tab{
+    flex:none;font:inherit;font-size:15px;font-weight:650;
+    padding:10px 16px;border:0;border-bottom:2px solid transparent;
+    background:transparent;color:var(--muted);cursor:pointer;white-space:nowrap;
+  }
+  .tab.is-active,.tab[aria-selected="true"]{color:var(--ink);background:var(--card);border-bottom-color:#111;border-radius:10px 10px 0 0}
+  .tab-panel{display:none}
+  .tab-panel.is-active{display:block}
+  .panel-meta{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin:0 0 12px;font-size:14px;color:var(--muted)}
+  .panel-meta a{font-weight:650}
+  a.trend-open{font-weight:700}
+  .items{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;border:0}
+  .item-head{
+    display:flex;align-items:center;gap:10px;
+    padding:12px;background:var(--soft);border:1px solid transparent;border-radius:12px;cursor:pointer;
+  }
+  .item-head:hover{border-color:#ccc}
+  .item.is-open .item-head{background:var(--card);border-color:#111;border-bottom-left-radius:0;border-bottom-right-radius:0}
+  .item-btn{
+    flex:1;min-width:0;width:auto;
+    display:flex;flex-direction:column;align-items:flex-start;gap:4px;
+    padding:0;background:transparent;border:0;cursor:pointer;text-align:left;
+  }
+  .item-top{width:auto}
+  .item-thumb{flex:none;display:block;width:140px;height:86px;border-radius:8px;overflow:hidden;line-height:0}
+  .item-thumb img{display:block;width:140px;height:86px;object-fit:cover;background:#f3efe6;border-radius:8px}
+  .item-head>.chev{margin-left:0;margin-top:0;flex:none}
+  .item.is-open .item-head>.chev{transform:rotate(-135deg) translateY(-2px)}
+  .item{scroll-margin-top:72px}
+  .item.flash .item-head{animation:flash 1.3s ease}
+  .detail{display:none}
+  .item.is-open .detail{display:block}
+  @media (max-width:600px){
+    .item-thumb,.item-thumb img{width:84px;height:54px}
+    .tab{padding:10px 12px;font-size:14px}
+  }
+  @media print{
+    .tab-list{position:static}
+    .tab-panel,.detail,.items{display:block !important}
+  }
+/* ALL tab: restore topic tree, scoped so other tabs stay unchanged */
+  #panel-all .tree{
+    margin-top:6px;padding:4px 0 4px 22px;
+    border-left:2px solid var(--line);
+  }
+  #panel-all .topic{position:relative;margin:0 0 12px}
+  #panel-all .topic::before{
+    content:"";position:absolute;left:-22px;top:28px;width:22px;height:2px;
+    background:var(--branch,#111);
+  }
+  #panel-all .topic-head{display:flex;align-items:stretch;gap:8px}
+  #panel-all .topic-links{
+    align-self:center;flex:none;display:flex;flex-direction:column;gap:4px;
+    padding:8px 2px;font-size:13px;white-space:nowrap;
+  }
+  #panel-all .topic-links a{font-weight:650}
+  #panel-all .items{
+    display:none;
+    margin:8px 0 6px 8px;padding-left:14px;
+    border-left:2px solid color-mix(in srgb, var(--branch,#111) 45%, #fffaf4);
+    flex-direction:column;gap:8px;
+  }
+  #panel-all .topic.is-open > .items{display:flex}
+  @media (max-width:720px){
+    #panel-all .topic-head{flex-direction:column;gap:0}
+    #panel-all .topic-links{align-self:flex-start;padding:6px 2px 2px 4px;white-space:normal}
+  }
+  @media print{
+    #panel-all .items,#panel-all .detail{display:block !important}
+  }
+
+
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+<style id="closing-card-css">
+  .closing-card{
+    margin:22px 0 4px;
+    padding:18px 20px 16px;
+    background:var(--card,#fffaf4);
+    border:1px solid var(--line,#ece8e1);
+    border-radius:16px;
+    box-shadow:var(--shadow);
+  }
+  .closing-card h2{
+    margin:0 0 10px;
+    font-size:17px;
+    font-weight:700;
+    line-height:1.35;
+  }
+  .closing-card p{
+    margin:0;
+    color:#2c2c2c;
+    max-width:68ch;
+  }
+</style>
+</head>
+
+
+
+<body>
+  <div class="wrap">
+    <header class="mast">
+      <div class="mast-top">
+      <p class="home-link" style="margin:0;font-size:14px"><a href="./index.html">← 全部日期</a></p>
+      <p class="wc-hits" id="wc-hits" hidden></p>
+      </div>
+      <p class="date">2026-12-08</p>
+      <h1><img class="wc-dog" src="assets/wangcai-dog.png" alt="" aria-hidden="true">旺财资讯 <span class="nowrap">2026-12-08</span></h1>
+    </header>
+
+        <div class="map-bar">
+      <h2 class="section-label">资讯 · 6 条线 · 34 条要点</h2>
+    </div>
+
+    <div class="tabs" id="tabs">
+      <div class="tab-list" role="tablist" aria-label="资讯线">
+        <button type="button" class="tab is-active" role="tab" id="tab-all" aria-selected="true" aria-controls="panel-all" tabindex="0">ALL</button>
+        <button type="button" class="tab" role="tab" id="tab-0" data-topic="0" aria-selected="false" aria-controls="topic-0" tabindex="-1">AI 行业简报</button>
+        <button type="button" class="tab" role="tab" id="tab-1" data-topic="1" aria-selected="false" aria-controls="topic-1" tabindex="-1">科技高管观点</button>
+        <button type="button" class="tab" role="tab" id="tab-2" data-topic="2" aria-selected="false" aria-controls="topic-2" tabindex="-1">PC 行业动向</button>
+        <button type="button" class="tab" role="tab" id="tab-3" data-topic="3" aria-selected="false" aria-controls="topic-3" tabindex="-1">Apple 洞察</button>
+        <button type="button" class="tab" role="tab" id="tab-4" data-topic="4" aria-selected="false" aria-controls="topic-4" tabindex="-1">AI 大拿言论</button>
+        <button type="button" class="tab" role="tab" id="tab-5" data-topic="5" aria-selected="false" aria-controls="topic-5" tabindex="-1">GitHub 涨星</button>
+      </div>
+      <div class="tab-panels">
+      <section class="tab-panel is-active" role="tabpanel" id="panel-all" aria-labelledby="tab-all">
+        <div class="tree" id="tree">
+        <section class="topic is-open" id="all-topic-0" style="--branch:#0f766e">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-0">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
+                <span class="topic-name">AI 行业简报</span>
+                <span class="topic-meta">AI 行业早间简报 · 6 条</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="report" href="reports/2026-12-08/brief.html">查看日报</a></div>
+          </div>
+          <div class="items" id="all-items-0">
+          <article class="item is-open" id="all-t0-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t0-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">OpenAI、微软、英伟达、Notion 联名推动 Agent 上下文互通</span>
+                </span>
+                <span class="item-sum">知识库、技能插件和文档要能在不同 Agent 之间迁移，MCP、AGENTS.md 等列为起点</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t0-i0"><p>四家在 interoperable-context.org 发布公开信，把 MCP、AGENTS.md、Agent Skills、Agent Plugins 列为起点；彭博称这是一个新联盟，欢迎其他公司加入。信里对聊天记录和记忆的共享更保守，目前没有新标准和时间表。用户在一个 Agent 里攒下的上下文能不能带走，会影响桌面和系统级 Agent 的平台格局。</p><ul class="links"><li><a href="https://interoperable-context.org/" rel="noopener noreferrer" target="_blank">公开信原文</a></li><li><a href="https://officechai.com/ai/openai-microsoft-nvidia-notion-call-for-interoperable-context-across-ai-agents/" rel="noopener noreferrer" target="_blank">OfficeChai</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t0-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t0-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">苹果内部讨论做 AI Agent 版 App Store</span>
+                </span>
+                <span class="item-sum">下载 App 时自动附带它的 Agent，类似 iMessage 扩展</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t0-i1"><p>彭博 Gurman 在 Power On 里说，这个方案能保住现有 App Store 商业模式。Gurman 认为这还是「App 网格」的旧思路，并称 Federighi 在内部反对围绕 Agent 重做 iOS。苹果怎么接入第三方 Agent，会被手机和 PC 厂商参考。</p><ul class="links"><li><a href="https://www.macrumors.com/2026/12/07/apple-ai-agent-app-store-considered/" rel="noopener noreferrer" target="_blank">MacRumors</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t0-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t0-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">英伟达季报延期并披露内控重大缺陷</span>
+                </span>
+                <span class="item-sum">股价周一一度跌 9%</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t0-i2"><p>英伟达 12 月 4 日向 SEC 提交 NT 10-Q，原因是财报内控有「重大缺陷」：高管没有按行为准则申报个人关系，内部举报热线收到的针对一名前高管的举报也没有上报。公司说以往财报不需要重述。</p><ul class="links"><li><a href="https://techbytes.africa/nvidia-says-its-top-managers-failed-to-report-relationships-now-its-quarterly-report-is-late/" rel="noopener noreferrer" target="_blank">TechBytes</a></li><li><a href="https://www.livemint.com/market/stock-market-news/nvidia-stock-plunges-9-as-sec-filing-delay-scrutiny-over-huang-mount-what-should-investors-watch-now-11796654663989.html" rel="noopener noreferrer" target="_blank">Mint</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t0-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t0-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">CoreWeave 拿到 Jane Street 30 亿美元股权融资和 43 亿美元贷款</span>
+                </span>
+                <span class="item-sum">公司称已覆盖到 2027 年现有订单所需的母公司层面资金</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t0-i3"><p>以每股 60 美元发行普通股和预融资认股权证，由 Jane Street 买下，另附行权价 95 美元的认股权证；同时定价 43 亿美元延迟提款定期贷款，并预计从一位新客户收到超过 15 亿美元预付款。The Next Web 指出 60 美元远低于 4 月的 109 美元。</p><ul class="links"><li><a href="https://www.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027" rel="noopener noreferrer" target="_blank">CoreWeave 公告</a></li><li><a href="https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan" rel="noopener noreferrer" target="_blank">The Next Web</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t0-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t0-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">加州提出《保持人类控制 AI 法案》</span>
+                </span>
+                <span class="item-sum">要求开发者每月公开安全投入比例，州政府可在失控时限制前沿研发</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t0-i4"><p>州参议员 Josh Becker 和总检察长 Rob Bonta 提出，授权州应急服务办公室在 AI 进展超出开发者管控能力时介入，可以限制前沿研发资源、限制用 AI 自动化研发、推迟新模型上线。主要 AI 公司都在加州，法案若通过会直接影响发布节奏。</p><ul class="links"><li><a href="https://www.cbsnews.com/sanfrancisco/news/ai-artificial-intelligence-california-speed-limits-guardrails/" rel="noopener noreferrer" target="_blank">CBS 旧金山</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t0-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t0-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">Amodei：反对单方面暂停，支持可核查的全球暂停</span>
+                </span>
+                <span class="item-sum">他认为芯片出口管制等手段能给美国多争取至少一两年</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t0-i5"><p>Anthropic CEO 在 X 上回应 Scott Alexander，说 Anthropic 和美国 AI 行业都不应单方面暂停，但如果有真正全球、可核查、包括中国在内的暂停，他会支持。</p><ul class="links"><li><a href="https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition" rel="noopener noreferrer" target="_blank">Fox Business</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        <section class="topic is-open" id="all-topic-1" style="--branch:#b45309">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-1">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
+                <span class="topic-name">科技高管观点</span>
+                <span class="topic-meta">科技公司高管最新观点监测 · 6 条</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="report" href="reports/2026-12-08/exec.html">查看日报</a></div>
+          </div>
+          <div class="items" id="all-items-1">
+          <article class="item is-open" id="all-t1-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t1-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Amodei 长文回应批评，承诺支持五项监管措施</span>
+                </span>
+                <span class="item-sum">承认泄露的联邦法案草稿优先权条款写得太宽，自己没读全文</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t1-i0"><p>回应 Law AI 的 Charlie Bullock：会支持内部风险评估、强制测试与审计、给评估方类似员工的访问权限、用等待期放慢递归自我改进、按安全阻断控制节奏，联邦优先权只做下限。他还认为政府任意叫停发布的权力听上去更严，执行时可能更松。</p><ul class="links"><li><a href="https://x.com/DarioAmodei/status/2129813875638100084" rel="noopener noreferrer" target="_blank">Amodei 原帖</a></li><li><a href="https://x.com/CharlieBull0ck/status/2127408729750421828" rel="noopener noreferrer" target="_blank">Bullock 原帖</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t1-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t1-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">OpenAI 首席科学家 Pachocki：必须设定停止点</span>
+                </span>
+                <span class="item-sum">主张用预训练困惑度做跨实验室统一刻度，给能力设上限</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t1-i1"><p>他接受 MIT Technology Review 采访时说「不要训练我们控制不了的东西」，担心 AI 军备竞赛，认为单个公司放慢只会把控制权交给不放慢的人。Ai2 的 Nathan Lambert 对用预训练 loss 做透明度指标持保留态度。</p><ul class="links"><li><a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/" rel="noopener noreferrer" target="_blank">MIT Technology Review</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t1-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t1-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">Meta Muse 上线欧盟、瑞士并进入 CarPlay</span>
+                </span>
+                <span class="item-sum">扎克伯格发「Shipped」，美国开卖 Muse Charm 挂件</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t1-i2"><p>Alexandr Wang 连发四条上线帖。X 新闻摘要称欧盟版面向 18 岁以上用户，可订行程、管邮件、办退款，重度使用另有付费档（摘要转述）。Meta 在把 Agent 往硬件和车机延伸。</p><ul class="links"><li><a href="https://x.com/alexandr_wang/status/2129997830320509378" rel="noopener noreferrer" target="_blank">Alexandr Wang · CarPlay</a></li><li><a href="https://x.com/finkd/status/2129955877834916227" rel="noopener noreferrer" target="_blank">扎克伯格</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t1-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t1-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">Anthropic 随机对照实验：Claude Code 让研究者多开 14% 项目，发表没变多</span>
+                </span>
+                <span class="item-sum">瓶颈在数据可得性和写作，不在写代码</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t1-i3"><p>给 400 名社会科学研究者两个月免费 Claude Max，追踪六个月：受试组多开了 14% 的实证项目，但投稿和发表数量没有增加，质量评分和对照组持平；免费期结束后 31% 自费续订。</p><ul class="links"><li><a href="https://www.anthropic.com/research/social-science-rct" rel="noopener noreferrer" target="_blank">Anthropic Research</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t1-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t1-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">Mini-Frontier-Lab：Agent 做真实 AI 实验室任务，最好成绩 3.4% 达专家水平</span>
+                </span>
+                <span class="item-sum">Meta FAIR 等发布，29 个任务、464 次试验</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t1-i4"><p>每个任务给 8 张 H100/H200、3 到 14 小时。Claude Code + Fable 5.2 达标率最高也只有 3.4%；Codex + GPT-6.2 Astra 平均缩小差距 43.7%，最高。</p><ul class="links"><li><a href="https://aifrontierpost.com/articles/meta-mini-frontier-lab-ai-agent-benchmark/" rel="noopener noreferrer" target="_blank">AI Frontier Post</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t1-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t1-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">Qwen 发布 MobileWorld-Safety 手机 Agent 安全基准</span>
+                </span>
+                <span class="item-sum">首次把应用规则合规和「何时该向用户确认」纳入评测</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t1-i5"><p>180 个交互式任务覆盖 10 类安全挑战，同时评估任务完成、安全性和自主性。对 PC 端 OS 级 Agent 的权限设计有直接参考价值。</p><ul class="links"><li><a href="https://arxiv.org/abs/2612.07271" rel="noopener noreferrer" target="_blank">arXiv 2612.07271</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        <section class="topic is-open" id="all-topic-2" style="--branch:#1d4ed8">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-2">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
+                <span class="topic-name">PC 行业动向</span>
+                <span class="topic-meta">PC行业动向每日洞察 · 5 条</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="report" href="reports/2026-12-08/pc.html">查看日报</a></div>
+          </div>
+          <div class="items" id="all-items-2">
+          <article class="item is-open" id="all-t2-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t2-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">联想 ThinkBook 14 VertiFlex 资料流出，可旋转屏概念机要量产</span>
+                </span>
+                <span class="item-sum">14 英寸 OLED 触屏可横竖旋转，Core Ultra Series 4，预计 1 月 Tech World 发布</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t2-i0"><p>IFA 2025 的概念机进入量产，宣称 60+ TOPS。屏幕形态还在小步试验，整机形态创新主要是联想和小厂商在推。</p><ul class="links"><li><a href="https://www.windowslatest.com/2026/12/08/exclusive-lenovo-thinkbook-14-vertiflex-with-intel-core-ultra-series-4-brings-the-ifa-concepts-rotating-14-inch-oled-screen-to-a-real-laptop/" rel="noopener noreferrer" target="_blank">Windows Latest</a></li><li><a href="https://videocardz.com/newz/lenovo-thinkbook-14-vertiflex-with-intel-nova-lake-and-rotating-oled-screen-has-been-leaked" rel="noopener noreferrer" target="_blank">VideoCardz</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t2-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t2-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">首批 Nova Lake-H 笔记本在意大利亚马逊提前上架</span>
+                </span>
+                <span class="item-sum">华硕 Zenbook 14 和 Vivobook S16，预计 12 月底到 2027 年 2 月初送达</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t2-i1"><p>Zenbook 14 为 Core Ultra 7、14 英寸 OLED、16GB/512GB、NPU 45 TOPS、约 1.1kg。标价两家媒体写的不一样，Digital Trends 写 1392 欧元，VideoCardz 写 1699 欧元。</p><ul class="links"><li><a href="https://videocardz.com/newz/asus-first-intel-nova-lake-h-laptop-leaks-zenbook-14-listed-for-e1699" rel="noopener noreferrer" target="_blank">VideoCardz</a></li><li><a href="https://www.digitaltrends.com/computing/intel-nova-lake-asus-laptops-amazon-leak/" rel="noopener noreferrer" target="_blank">Digital Trends</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t2-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t2-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">macOS 27.3 RC：App 控制另一个 App 时菜单栏常驻指示</span>
+                </span>
+                <span class="item-sum">新增完全磁盘访问隐私控制，Apple Intelligence 首次对中国大陆 Mac 开放</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t2-i2"><p>这是为应对 AI Agent 操控 Mac 做的系统层改动；Siri AI 新增繁体中文等四种语言，可以管理文件和文件夹；Safari 加入垂直标签页。大桌面做 Agent 操控体验时可以参考常驻指示加细粒度授权。</p><ul class="links"><li><a href="https://9to5mac.com/2026/12/07/apple-releases-macos-27-3-rc-heres-whats-coming/" rel="noopener noreferrer" target="_blank">9to5Mac</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t2-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t2-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">Windows 12 月补丁日在北京时间 12 月 9 日凌晨推送</span>
+                </span>
+                <span class="item-sum">今年最后一次安全更新，家庭版和专业版 24H2 已停止支持</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t2-i3"><p>要升到 25H2 或 26H2 才能继续收到补丁；新版搜索、Windows Hello 暗光补光等功能会随这次更新分批推送。12 月不发可选预览更新。</p><ul class="links"><li><a href="https://selectra.info/telecom/actualites/marche/windows-11-mise-a-jour-8-decembre-2026" rel="noopener noreferrer" target="_blank">Selectra</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t2-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t2-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">Wildcat Lake-R 首个 Linux 补丁提交</span>
+                </span>
+                <span class="item-sum">传闻 4P+4LP-E、18A-P 工艺、L3 翻倍到 12MB，2027 年给入门笔记本</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t2-i4"><p>补丁第二版描述里直接写了「Refresh」，预计进 Linux 7.5，支持 vPro。</p><ul class="links"><li><a href="https://videocardz.com/newz/intel-wildcat-lake-r-appears-in-linux-patches-8-core-refresh-expected-in-2027" rel="noopener noreferrer" target="_blank">VideoCardz</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        <section class="topic is-open" id="all-topic-3" style="--branch:#6d28d9">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-3">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
+                <span class="topic-name">Apple 洞察</span>
+                <span class="topic-meta">Apple 新闻简报 · 6 条</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="report" href="reports/2026-12-08/apple.html">查看日报</a></div>
+          </div>
+          <div class="items" id="all-items-3">
+          <article class="item is-open" id="all-t3-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t3-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">MacBook Pro OLED 屏频闪，苹果开始调查</span>
+                </span>
+                <span class="item-sum">PROLED XDR 用 240Hz PWM 调光，macOS 没有关闭开关</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t3-i0"><p>有用户接到苹果支持人员电话，询问屏幕引起的眼疲劳、头痛和眩晕。iPhone 17 起有关闭 PWM 的开关。笔记本使用时长比手机长，屏幕健康问题在 PC 上会被放大。</p><ul class="links"><li><a href="https://www.macrumors.com/2026/12/07/apple-investigating-macbook-proled-pwm-sensitivity/" rel="noopener noreferrer" target="_blank">MacRumors</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t3-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t3-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">iOS 27.3、iPadOS 27.3、macOS 27.3 发布 RC</span>
+                </span>
+                <span class="item-sum">Siri AI 能操作更多苹果 App，能读整页 Safari 内容</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t3-i1"><p>主要内容还有重新设计的健康 App（Insights、Health Age）和 Safari 自适应深色模式、竖排标签页。MacRumors 预计正式版下周推送。苹果在把系统级 AI 的输入扩到当前屏幕和当前页面。</p><ul class="links"><li><a href="https://9to5mac.com/2026/12/07/apple-releases-ios-27-3-rc-for-iphone/" rel="noopener noreferrer" target="_blank">9to5Mac</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t3-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t3-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">HomeView 将接入 ChatGPT、Claude 等第三方 AI</span>
+                </span>
+                <span class="item-sum">iOS 27.3 RC 打开了 HomeView 的 ConversationalApps 开关</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t3-i2"><p>这个类别在 CarPlay 里对应 ChatGPT、Claude、Gemini 这类语音对话 App。苹果在车机和家居屏上都放进第三方大模型，Siri 不再独占语音入口。</p><ul class="links"><li><a href="https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/" rel="noopener noreferrer" target="_blank">9to5Mac</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t3-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t3-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">iPadOS 27.3：Apple Pencil 双击圈选直接问 Siri</span>
+                </span>
+                <span class="item-sum">任何界面圈出内容做图片搜索或提问，第三方 App 里也能用</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t3-i3"><p>设置里新增 Visual Intelligence 选项，默认开启。屏幕理解下放到一个手势上，对 PC 上圈选即问的交互设计可以直接参考。</p><ul class="links"><li><a href="https://www.macrumors.com/2026/12/07/ipados-27-3-visual-intelligence/" rel="noopener noreferrer" target="_blank">MacRumors</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t3-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t3-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">苹果推出 Managed Financing，漏付分期可锁 App</span>
+                </span>
+                <span class="item-sum">首发南非，放贷方可把 iPhone 切到受限模式</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t3-i4"><p>受限后只剩 App Store、电话、信息、钱包、健康、设置等少数 App；放贷方的管控 App 在合同期内不能删除。系统级远程限制交给放贷方，隐私和滥用质疑会跟着来。</p><ul class="links"><li><a href="https://www.macworld.com/article/3307667/apples-new-finance-plan-cripples-your-iphone-if-you-miss-a-payment.html" rel="noopener noreferrer" target="_blank">Macworld</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t3-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t3-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">新罕布什尔州审查 Apple Watch 常听 AI 功能</span>
+                </span>
+                <span class="item-sum">404 Media 测试中手表录下了陌生人的对话</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t3-i5"><p>州司法部数据隐私部门已就 Live Rewind 和 Siri Recap 联系苹果。端侧处理解决的是数据外泄，解决不了旁人知情同意，PC 端环境感知功能也会碰到同样问题。</p><ul class="links"><li><a href="https://appleinsider.com/articles/26/12/07/nh-scrutinizing-consent-issues-surrounding-always-listening-apple-watch-ai-feature" rel="noopener noreferrer" target="_blank">AppleInsider</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        <section class="topic is-open" id="all-topic-4" style="--branch:#be123c">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-4">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
+                <span class="topic-name">AI 大拿言论</span>
+                <span class="topic-meta">AI大拿 最新言论追踪 · 6 条</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="report" href="reports/2026-12-08/ai-leaders.html">查看日报</a></div>
+          </div>
+          <div class="items" id="all-items-4">
+          <article class="item is-open" id="all-t4-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t4-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Amodei 认错并把监管立场写成五项具体条款</span>
+                </span>
+                <span class="item-sum">说接下来几个月会亲自投入州和联邦层面的立法游说</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t4-i0"><p>回应 Bullock「口头支持强监管、实际只支持过一部松绑法案」的批评，回顾 SB 1047、SB 53 和多州立法，说在伊利诺伊州帮助通过了全美最严的法律；承认泄露的联邦法案优先权条款写得太宽。</p><ul class="links"><li><a href="https://x.com/DarioAmodei/status/2129813875638100084" rel="noopener noreferrer" target="_blank">Amodei 原帖</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t4-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t4-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">Alexandr Wang：Muse 在欧盟和瑞士上线，语音接入 CarPlay</span>
+                </span>
+                <span class="item-sum">Muse Charm 硬件开始在线销售</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t4-i1"><p>8 日凌晨连发四条。Meta 的助手过去在欧盟常因合规延迟上线，这次欧盟和车载入口一起放出。</p><ul class="links"><li><a href="https://x.com/alexandr_wang/status/2129997081553371267" rel="noopener noreferrer" target="_blank">欧盟上线</a></li><li><a href="https://x.com/alexandr_wang/status/2129997501201879448" rel="noopener noreferrer" target="_blank">Muse Charm 开售</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t4-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t4-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">卢伟冰：内存一年涨 400%，手机价格还会继续涨</span>
+                </span>
+                <span class="item-sum">小米 18 定在 12 月 10 日晚 7 点发布</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t4-i2"><p>他把 2026 年称作手机和消费电子行业「数十年未有之大变局」。PC 整机同样受内存成本影响，明年定价和配置规划要把这点算进去。</p><ul class="links"><li><a href="https://finance.sina.cn/tech/2026-12-07/detail-inkchkhw6726652.d.html?vt=4" rel="noopener noreferrer" target="_blank">新浪科技</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t4-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t4-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">Srinivas：Perplexity 日常安全运营几乎全交给 Agent</span>
+                </span>
+                <span class="item-sum">告警分诊、PR 安全审查、渗透测试都由 Agent 做，关键操作仍要人批准</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t4-i3"><p>他还说好的 harness 加代码做模拟进步很快，视频生成模型很快会变得无关紧要，这条是个人判断。</p><ul class="links"><li><a href="https://x.com/AravSrinivas/status/2130061558688653511" rel="noopener noreferrer" target="_blank">安全运营</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t4-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t4-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">英特尔 CFO：给下一代处理器 Iron Rapids 加资源</span>
+                </span>
+                <span class="item-sum">架构团队一部分来自外部，推测 2029 到 2030 年上市</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t4-i4"><p>Zinsner 在瑞银大会上说它有望成为英特尔「迄今最具竞争力的处理器」，报道称会更多体现陈立武的设计思路。英特尔没公布外部团队身份和规格。</p><ul class="links"><li><a href="https://www.orientaldaily.com.my/news/business/2026/12/07/868643" rel="noopener noreferrer" target="_blank">东方日报</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t4-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t4-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">英伟达投资者起诉董事会让黄仁勋复任 CEO</span>
+                </span>
+                <span class="item-sum">黄仁勋本人这一天没有新表态</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t4-i5"><p>Bloomberg 报道，投资者在特拉华州衡平法院起诉，称董事会在他的婚外情曝光后仍让他复任属于失职。英伟达预计 12 月 9 日（美国时间）补交季报。</p><ul class="links"><li><a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs" rel="noopener noreferrer" target="_blank">Bloomberg</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        <section class="topic is-open" id="all-topic-5" style="--branch:#0e7490">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-5">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
+                <span class="topic-name">GitHub 涨星</span>
+                <span class="topic-meta">GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-08）</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div>
+          </div>
+          <div class="items" id="all-items-5">
+          <article class="item is-open" id="all-t5-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t5-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Niko1221/Strata 第 1</span>
+                </span>
+                <span class="item-sum">2026-12-08 数据：当日 +2,847，总星 56,134</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t5-i0"><p>让大模型在消费级硬件上运行，Windows、Linux、Mac 一键安装，支持 Intel、AMD、Nvidia 和苹果硬件，C++。前一期也在榜上。 本期榜首涨幅 +2,847，第 50 名 +121；共 25 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/Niko1221/Strata" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t5-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t5-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">thesysdev/openui 第 2</span>
+                </span>
+                <span class="item-sum">2026-12-08 数据：当日 +1,306，总星 20,529</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t5-i1"><p>生成式 UI 的开放标准，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/thesysdev/openui" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t5-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t5-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">RinDig/icm-architect 第 3</span>
+                </span>
+                <span class="item-sum">2026-12-08 数据：当日 +1,292，总星 8,711</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t5-i2"><p>Agent 技能，把任意流程或想法设计成文件夹结构的 ICM 工作区，也能重构现有文件夹，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/RinDig/icm-architect" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t5-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t5-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">lukasz-madon/awesome-remote-job 第 4</span>
+                </span>
+                <span class="item-sum">2026-12-08 数据：当日 +1,076，总星 54,189</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t5-i3"><p>远程工作岗位和相关资源的精选清单，。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/lukasz-madon/awesome-remote-job" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t5-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t5-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">magnitudedev/magnitude 第 5</span>
+                </span>
+                <span class="item-sum">2026-12-08 数据：当日 +1,026，总星 11,695</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t5-i4"><p>开源推理引擎，把模型分散放到 GPU、内存和 SSD 上，让普通 Mac 和 PC 也能跑大模型，Rust。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/magnitudedev/magnitude" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        </div>
+        <article class="closing-card" id="closing-summary">
+          <h2>今日总结</h2>
+          <p>今天几条线都落在 Agent 的入口和规则上。OpenAI、微软、英伟达和 Notion 推动知识库、技能和插件在不同 Agent 之间迁移，记忆和对话历史仍留在各家平台；苹果在讨论让 Agent 随 App 一起分发，HomeView 也要接入 ChatGPT、Claude 等第三方 AI。macOS 27.3 给 App 控制另一个 App 加了常驻指示和更细的完全磁盘访问控制，Qwen 的 MobileWorld-Safety 把 Agent 何时该向用户确认列进评测，系统级 Agent 的权限和可见性正在成形。监管上，Amodei 列出五项可执行的约束，Pachocki 提议用预训练困惑度给能力设上限，加州法案要给前沿 AI 设限速。对大桌面来说，可迁移的技能与知识库接口、Agent 操控其他应用时的授权和可视提示，是现在就值得定下来的两块；同时内存涨价和 Nova Lake 新机上市会影响明年整机的配置和定价。</p>
+        </article>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-0" aria-labelledby="tab-0">
+        <div class="panel-meta"><p>AI 行业早间简报 · 6 条</p><div><a href="reports/2026-12-08/brief.html">查看日报</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t0-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t0-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">OpenAI、微软、英伟达、Notion 联名推动 Agent 上下文互通</span>
+                </span>
+                <span class="item-sum">知识库、技能插件和文档要能在不同 Agent 之间迁移，MCP、AGENTS.md 等列为起点</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t0-i0"><p>四家在 interoperable-context.org 发布公开信，把 MCP、AGENTS.md、Agent Skills、Agent Plugins 列为起点；彭博称这是一个新联盟，欢迎其他公司加入。信里对聊天记录和记忆的共享更保守，目前没有新标准和时间表。用户在一个 Agent 里攒下的上下文能不能带走，会影响桌面和系统级 Agent 的平台格局。</p><ul class="links"><li><a href="https://interoperable-context.org/" rel="noopener noreferrer" target="_blank">公开信原文</a></li><li><a href="https://officechai.com/ai/openai-microsoft-nvidia-notion-call-for-interoperable-context-across-ai-agents/" rel="noopener noreferrer" target="_blank">OfficeChai</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t0-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t0-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">苹果内部讨论做 AI Agent 版 App Store</span>
+                </span>
+                <span class="item-sum">下载 App 时自动附带它的 Agent，类似 iMessage 扩展</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t0-i1"><p>彭博 Gurman 在 Power On 里说，这个方案能保住现有 App Store 商业模式。Gurman 认为这还是「App 网格」的旧思路，并称 Federighi 在内部反对围绕 Agent 重做 iOS。苹果怎么接入第三方 Agent，会被手机和 PC 厂商参考。</p><ul class="links"><li><a href="https://www.macrumors.com/2026/12/07/apple-ai-agent-app-store-considered/" rel="noopener noreferrer" target="_blank">MacRumors</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t0-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t0-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">英伟达季报延期并披露内控重大缺陷</span>
+                </span>
+                <span class="item-sum">股价周一一度跌 9%</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t0-i2"><p>英伟达 12 月 4 日向 SEC 提交 NT 10-Q，原因是财报内控有「重大缺陷」：高管没有按行为准则申报个人关系，内部举报热线收到的针对一名前高管的举报也没有上报。公司说以往财报不需要重述。</p><ul class="links"><li><a href="https://techbytes.africa/nvidia-says-its-top-managers-failed-to-report-relationships-now-its-quarterly-report-is-late/" rel="noopener noreferrer" target="_blank">TechBytes</a></li><li><a href="https://www.livemint.com/market/stock-market-news/nvidia-stock-plunges-9-as-sec-filing-delay-scrutiny-over-huang-mount-what-should-investors-watch-now-11796654663989.html" rel="noopener noreferrer" target="_blank">Mint</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t0-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t0-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">CoreWeave 拿到 Jane Street 30 亿美元股权融资和 43 亿美元贷款</span>
+                </span>
+                <span class="item-sum">公司称已覆盖到 2027 年现有订单所需的母公司层面资金</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t0-i3"><p>以每股 60 美元发行普通股和预融资认股权证，由 Jane Street 买下，另附行权价 95 美元的认股权证；同时定价 43 亿美元延迟提款定期贷款，并预计从一位新客户收到超过 15 亿美元预付款。The Next Web 指出 60 美元远低于 4 月的 109 美元。</p><ul class="links"><li><a href="https://www.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027" rel="noopener noreferrer" target="_blank">CoreWeave 公告</a></li><li><a href="https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan" rel="noopener noreferrer" target="_blank">The Next Web</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t0-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t0-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">加州提出《保持人类控制 AI 法案》</span>
+                </span>
+                <span class="item-sum">要求开发者每月公开安全投入比例，州政府可在失控时限制前沿研发</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t0-i4"><p>州参议员 Josh Becker 和总检察长 Rob Bonta 提出，授权州应急服务办公室在 AI 进展超出开发者管控能力时介入，可以限制前沿研发资源、限制用 AI 自动化研发、推迟新模型上线。主要 AI 公司都在加州，法案若通过会直接影响发布节奏。</p><ul class="links"><li><a href="https://www.cbsnews.com/sanfrancisco/news/ai-artificial-intelligence-california-speed-limits-guardrails/" rel="noopener noreferrer" target="_blank">CBS 旧金山</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t0-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t0-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">Amodei：反对单方面暂停，支持可核查的全球暂停</span>
+                </span>
+                <span class="item-sum">他认为芯片出口管制等手段能给美国多争取至少一两年</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t0-i5"><p>Anthropic CEO 在 X 上回应 Scott Alexander，说 Anthropic 和美国 AI 行业都不应单方面暂停，但如果有真正全球、可核查、包括中国在内的暂停，他会支持。</p><ul class="links"><li><a href="https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition" rel="noopener noreferrer" target="_blank">Fox Business</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-1" aria-labelledby="tab-1">
+        <div class="panel-meta"><p>科技公司高管最新观点监测 · 6 条</p><div><a href="reports/2026-12-08/exec.html">查看日报</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t1-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t1-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Amodei 长文回应批评，承诺支持五项监管措施</span>
+                </span>
+                <span class="item-sum">承认泄露的联邦法案草稿优先权条款写得太宽，自己没读全文</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t1-i0"><p>回应 Law AI 的 Charlie Bullock：会支持内部风险评估、强制测试与审计、给评估方类似员工的访问权限、用等待期放慢递归自我改进、按安全阻断控制节奏，联邦优先权只做下限。他还认为政府任意叫停发布的权力听上去更严，执行时可能更松。</p><ul class="links"><li><a href="https://x.com/DarioAmodei/status/2129813875638100084" rel="noopener noreferrer" target="_blank">Amodei 原帖</a></li><li><a href="https://x.com/CharlieBull0ck/status/2127408729750421828" rel="noopener noreferrer" target="_blank">Bullock 原帖</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t1-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t1-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">OpenAI 首席科学家 Pachocki：必须设定停止点</span>
+                </span>
+                <span class="item-sum">主张用预训练困惑度做跨实验室统一刻度，给能力设上限</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t1-i1"><p>他接受 MIT Technology Review 采访时说「不要训练我们控制不了的东西」，担心 AI 军备竞赛，认为单个公司放慢只会把控制权交给不放慢的人。Ai2 的 Nathan Lambert 对用预训练 loss 做透明度指标持保留态度。</p><ul class="links"><li><a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/" rel="noopener noreferrer" target="_blank">MIT Technology Review</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t1-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t1-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">Meta Muse 上线欧盟、瑞士并进入 CarPlay</span>
+                </span>
+                <span class="item-sum">扎克伯格发「Shipped」，美国开卖 Muse Charm 挂件</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t1-i2"><p>Alexandr Wang 连发四条上线帖。X 新闻摘要称欧盟版面向 18 岁以上用户，可订行程、管邮件、办退款，重度使用另有付费档（摘要转述）。Meta 在把 Agent 往硬件和车机延伸。</p><ul class="links"><li><a href="https://x.com/alexandr_wang/status/2129997830320509378" rel="noopener noreferrer" target="_blank">Alexandr Wang · CarPlay</a></li><li><a href="https://x.com/finkd/status/2129955877834916227" rel="noopener noreferrer" target="_blank">扎克伯格</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t1-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t1-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">Anthropic 随机对照实验：Claude Code 让研究者多开 14% 项目，发表没变多</span>
+                </span>
+                <span class="item-sum">瓶颈在数据可得性和写作，不在写代码</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t1-i3"><p>给 400 名社会科学研究者两个月免费 Claude Max，追踪六个月：受试组多开了 14% 的实证项目，但投稿和发表数量没有增加，质量评分和对照组持平；免费期结束后 31% 自费续订。</p><ul class="links"><li><a href="https://www.anthropic.com/research/social-science-rct" rel="noopener noreferrer" target="_blank">Anthropic Research</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t1-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t1-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">Mini-Frontier-Lab：Agent 做真实 AI 实验室任务，最好成绩 3.4% 达专家水平</span>
+                </span>
+                <span class="item-sum">Meta FAIR 等发布，29 个任务、464 次试验</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t1-i4"><p>每个任务给 8 张 H100/H200、3 到 14 小时。Claude Code + Fable 5.2 达标率最高也只有 3.4%；Codex + GPT-6.2 Astra 平均缩小差距 43.7%，最高。</p><ul class="links"><li><a href="https://aifrontierpost.com/articles/meta-mini-frontier-lab-ai-agent-benchmark/" rel="noopener noreferrer" target="_blank">AI Frontier Post</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t1-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t1-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">Qwen 发布 MobileWorld-Safety 手机 Agent 安全基准</span>
+                </span>
+                <span class="item-sum">首次把应用规则合规和「何时该向用户确认」纳入评测</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t1-i5"><p>180 个交互式任务覆盖 10 类安全挑战，同时评估任务完成、安全性和自主性。对 PC 端 OS 级 Agent 的权限设计有直接参考价值。</p><ul class="links"><li><a href="https://arxiv.org/abs/2612.07271" rel="noopener noreferrer" target="_blank">arXiv 2612.07271</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-2" aria-labelledby="tab-2">
+        <div class="panel-meta"><p>PC行业动向每日洞察 · 5 条</p><div><a href="reports/2026-12-08/pc.html">查看日报</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t2-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t2-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">联想 ThinkBook 14 VertiFlex 资料流出，可旋转屏概念机要量产</span>
+                </span>
+                <span class="item-sum">14 英寸 OLED 触屏可横竖旋转，Core Ultra Series 4，预计 1 月 Tech World 发布</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t2-i0"><p>IFA 2025 的概念机进入量产，宣称 60+ TOPS。屏幕形态还在小步试验，整机形态创新主要是联想和小厂商在推。</p><ul class="links"><li><a href="https://www.windowslatest.com/2026/12/08/exclusive-lenovo-thinkbook-14-vertiflex-with-intel-core-ultra-series-4-brings-the-ifa-concepts-rotating-14-inch-oled-screen-to-a-real-laptop/" rel="noopener noreferrer" target="_blank">Windows Latest</a></li><li><a href="https://videocardz.com/newz/lenovo-thinkbook-14-vertiflex-with-intel-nova-lake-and-rotating-oled-screen-has-been-leaked" rel="noopener noreferrer" target="_blank">VideoCardz</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t2-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t2-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">首批 Nova Lake-H 笔记本在意大利亚马逊提前上架</span>
+                </span>
+                <span class="item-sum">华硕 Zenbook 14 和 Vivobook S16，预计 12 月底到 2027 年 2 月初送达</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t2-i1"><p>Zenbook 14 为 Core Ultra 7、14 英寸 OLED、16GB/512GB、NPU 45 TOPS、约 1.1kg。标价两家媒体写的不一样，Digital Trends 写 1392 欧元，VideoCardz 写 1699 欧元。</p><ul class="links"><li><a href="https://videocardz.com/newz/asus-first-intel-nova-lake-h-laptop-leaks-zenbook-14-listed-for-e1699" rel="noopener noreferrer" target="_blank">VideoCardz</a></li><li><a href="https://www.digitaltrends.com/computing/intel-nova-lake-asus-laptops-amazon-leak/" rel="noopener noreferrer" target="_blank">Digital Trends</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t2-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t2-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">macOS 27.3 RC：App 控制另一个 App 时菜单栏常驻指示</span>
+                </span>
+                <span class="item-sum">新增完全磁盘访问隐私控制，Apple Intelligence 首次对中国大陆 Mac 开放</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t2-i2"><p>这是为应对 AI Agent 操控 Mac 做的系统层改动；Siri AI 新增繁体中文等四种语言，可以管理文件和文件夹；Safari 加入垂直标签页。大桌面做 Agent 操控体验时可以参考常驻指示加细粒度授权。</p><ul class="links"><li><a href="https://9to5mac.com/2026/12/07/apple-releases-macos-27-3-rc-heres-whats-coming/" rel="noopener noreferrer" target="_blank">9to5Mac</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t2-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t2-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">Windows 12 月补丁日在北京时间 12 月 9 日凌晨推送</span>
+                </span>
+                <span class="item-sum">今年最后一次安全更新，家庭版和专业版 24H2 已停止支持</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t2-i3"><p>要升到 25H2 或 26H2 才能继续收到补丁；新版搜索、Windows Hello 暗光补光等功能会随这次更新分批推送。12 月不发可选预览更新。</p><ul class="links"><li><a href="https://selectra.info/telecom/actualites/marche/windows-11-mise-a-jour-8-decembre-2026" rel="noopener noreferrer" target="_blank">Selectra</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t2-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t2-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">Wildcat Lake-R 首个 Linux 补丁提交</span>
+                </span>
+                <span class="item-sum">传闻 4P+4LP-E、18A-P 工艺、L3 翻倍到 12MB，2027 年给入门笔记本</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t2-i4"><p>补丁第二版描述里直接写了「Refresh」，预计进 Linux 7.5，支持 vPro。</p><ul class="links"><li><a href="https://videocardz.com/newz/intel-wildcat-lake-r-appears-in-linux-patches-8-core-refresh-expected-in-2027" rel="noopener noreferrer" target="_blank">VideoCardz</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-3" aria-labelledby="tab-3">
+        <div class="panel-meta"><p>Apple 新闻简报 · 6 条</p><div><a href="reports/2026-12-08/apple.html">查看日报</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t3-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t3-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">MacBook Pro OLED 屏频闪，苹果开始调查</span>
+                </span>
+                <span class="item-sum">PROLED XDR 用 240Hz PWM 调光，macOS 没有关闭开关</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t3-i0"><p>有用户接到苹果支持人员电话，询问屏幕引起的眼疲劳、头痛和眩晕。iPhone 17 起有关闭 PWM 的开关。笔记本使用时长比手机长，屏幕健康问题在 PC 上会被放大。</p><ul class="links"><li><a href="https://www.macrumors.com/2026/12/07/apple-investigating-macbook-proled-pwm-sensitivity/" rel="noopener noreferrer" target="_blank">MacRumors</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t3-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t3-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">iOS 27.3、iPadOS 27.3、macOS 27.3 发布 RC</span>
+                </span>
+                <span class="item-sum">Siri AI 能操作更多苹果 App，能读整页 Safari 内容</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t3-i1"><p>主要内容还有重新设计的健康 App（Insights、Health Age）和 Safari 自适应深色模式、竖排标签页。MacRumors 预计正式版下周推送。苹果在把系统级 AI 的输入扩到当前屏幕和当前页面。</p><ul class="links"><li><a href="https://9to5mac.com/2026/12/07/apple-releases-ios-27-3-rc-for-iphone/" rel="noopener noreferrer" target="_blank">9to5Mac</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t3-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t3-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">HomeView 将接入 ChatGPT、Claude 等第三方 AI</span>
+                </span>
+                <span class="item-sum">iOS 27.3 RC 打开了 HomeView 的 ConversationalApps 开关</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t3-i2"><p>这个类别在 CarPlay 里对应 ChatGPT、Claude、Gemini 这类语音对话 App。苹果在车机和家居屏上都放进第三方大模型，Siri 不再独占语音入口。</p><ul class="links"><li><a href="https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/" rel="noopener noreferrer" target="_blank">9to5Mac</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t3-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t3-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">iPadOS 27.3：Apple Pencil 双击圈选直接问 Siri</span>
+                </span>
+                <span class="item-sum">任何界面圈出内容做图片搜索或提问，第三方 App 里也能用</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t3-i3"><p>设置里新增 Visual Intelligence 选项，默认开启。屏幕理解下放到一个手势上，对 PC 上圈选即问的交互设计可以直接参考。</p><ul class="links"><li><a href="https://www.macrumors.com/2026/12/07/ipados-27-3-visual-intelligence/" rel="noopener noreferrer" target="_blank">MacRumors</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t3-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t3-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">苹果推出 Managed Financing，漏付分期可锁 App</span>
+                </span>
+                <span class="item-sum">首发南非，放贷方可把 iPhone 切到受限模式</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t3-i4"><p>受限后只剩 App Store、电话、信息、钱包、健康、设置等少数 App；放贷方的管控 App 在合同期内不能删除。系统级远程限制交给放贷方，隐私和滥用质疑会跟着来。</p><ul class="links"><li><a href="https://www.macworld.com/article/3307667/apples-new-finance-plan-cripples-your-iphone-if-you-miss-a-payment.html" rel="noopener noreferrer" target="_blank">Macworld</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t3-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t3-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">新罕布什尔州审查 Apple Watch 常听 AI 功能</span>
+                </span>
+                <span class="item-sum">404 Media 测试中手表录下了陌生人的对话</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t3-i5"><p>州司法部数据隐私部门已就 Live Rewind 和 Siri Recap 联系苹果。端侧处理解决的是数据外泄，解决不了旁人知情同意，PC 端环境感知功能也会碰到同样问题。</p><ul class="links"><li><a href="https://appleinsider.com/articles/26/12/07/nh-scrutinizing-consent-issues-surrounding-always-listening-apple-watch-ai-feature" rel="noopener noreferrer" target="_blank">AppleInsider</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-4" aria-labelledby="tab-4">
+        <div class="panel-meta"><p>AI大拿 最新言论追踪 · 6 条</p><div><a href="reports/2026-12-08/ai-leaders.html">查看日报</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t4-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t4-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Amodei 认错并把监管立场写成五项具体条款</span>
+                </span>
+                <span class="item-sum">说接下来几个月会亲自投入州和联邦层面的立法游说</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t4-i0"><p>回应 Bullock「口头支持强监管、实际只支持过一部松绑法案」的批评，回顾 SB 1047、SB 53 和多州立法，说在伊利诺伊州帮助通过了全美最严的法律；承认泄露的联邦法案优先权条款写得太宽。</p><ul class="links"><li><a href="https://x.com/DarioAmodei/status/2129813875638100084" rel="noopener noreferrer" target="_blank">Amodei 原帖</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t4-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t4-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">Alexandr Wang：Muse 在欧盟和瑞士上线，语音接入 CarPlay</span>
+                </span>
+                <span class="item-sum">Muse Charm 硬件开始在线销售</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t4-i1"><p>8 日凌晨连发四条。Meta 的助手过去在欧盟常因合规延迟上线，这次欧盟和车载入口一起放出。</p><ul class="links"><li><a href="https://x.com/alexandr_wang/status/2129997081553371267" rel="noopener noreferrer" target="_blank">欧盟上线</a></li><li><a href="https://x.com/alexandr_wang/status/2129997501201879448" rel="noopener noreferrer" target="_blank">Muse Charm 开售</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t4-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t4-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">卢伟冰：内存一年涨 400%，手机价格还会继续涨</span>
+                </span>
+                <span class="item-sum">小米 18 定在 12 月 10 日晚 7 点发布</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t4-i2"><p>他把 2026 年称作手机和消费电子行业「数十年未有之大变局」。PC 整机同样受内存成本影响，明年定价和配置规划要把这点算进去。</p><ul class="links"><li><a href="https://finance.sina.cn/tech/2026-12-07/detail-inkchkhw6726652.d.html?vt=4" rel="noopener noreferrer" target="_blank">新浪科技</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t4-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t4-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">Srinivas：Perplexity 日常安全运营几乎全交给 Agent</span>
+                </span>
+                <span class="item-sum">告警分诊、PR 安全审查、渗透测试都由 Agent 做，关键操作仍要人批准</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t4-i3"><p>他还说好的 harness 加代码做模拟进步很快，视频生成模型很快会变得无关紧要，这条是个人判断。</p><ul class="links"><li><a href="https://x.com/AravSrinivas/status/2130061558688653511" rel="noopener noreferrer" target="_blank">安全运营</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t4-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t4-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">英特尔 CFO：给下一代处理器 Iron Rapids 加资源</span>
+                </span>
+                <span class="item-sum">架构团队一部分来自外部，推测 2029 到 2030 年上市</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t4-i4"><p>Zinsner 在瑞银大会上说它有望成为英特尔「迄今最具竞争力的处理器」，报道称会更多体现陈立武的设计思路。英特尔没公布外部团队身份和规格。</p><ul class="links"><li><a href="https://www.orientaldaily.com.my/news/business/2026/12/07/868643" rel="noopener noreferrer" target="_blank">东方日报</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t4-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t4-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">英伟达投资者起诉董事会让黄仁勋复任 CEO</span>
+                </span>
+                <span class="item-sum">黄仁勋本人这一天没有新表态</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t4-i5"><p>Bloomberg 报道，投资者在特拉华州衡平法院起诉，称董事会在他的婚外情曝光后仍让他复任属于失职。英伟达预计 12 月 9 日（美国时间）补交季报。</p><ul class="links"><li><a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs" rel="noopener noreferrer" target="_blank">Bloomberg</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-5" aria-labelledby="tab-5">
+        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-08）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t5-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t5-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Niko1221/Strata 第 1</span>
+                </span>
+                <span class="item-sum">2026-12-08 数据：当日 +2,847，总星 56,134</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t5-i0"><p>让大模型在消费级硬件上运行，Windows、Linux、Mac 一键安装，支持 Intel、AMD、Nvidia 和苹果硬件，C++。前一期也在榜上。 本期榜首涨幅 +2,847，第 50 名 +121；共 25 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/Niko1221/Strata" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t5-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t5-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">thesysdev/openui 第 2</span>
+                </span>
+                <span class="item-sum">2026-12-08 数据：当日 +1,306，总星 20,529</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t5-i1"><p>生成式 UI 的开放标准，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/thesysdev/openui" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t5-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t5-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">RinDig/icm-architect 第 3</span>
+                </span>
+                <span class="item-sum">2026-12-08 数据：当日 +1,292，总星 8,711</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t5-i2"><p>Agent 技能，把任意流程或想法设计成文件夹结构的 ICM 工作区，也能重构现有文件夹，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/RinDig/icm-architect" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t5-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t5-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">lukasz-madon/awesome-remote-job 第 4</span>
+                </span>
+                <span class="item-sum">2026-12-08 数据：当日 +1,076，总星 54,189</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t5-i3"><p>远程工作岗位和相关资源的精选清单，。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/lukasz-madon/awesome-remote-job" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t5-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t5-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">magnitudedev/magnitude 第 5</span>
+                </span>
+                <span class="item-sum">2026-12-08 数据：当日 +1,026，总星 11,695</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t5-i4"><p>开源推理引擎，把模型分散放到 GPU、内存和 SSD 上，让普通 Mac 和 PC 也能跑大模型，Rust。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/magnitudedev/magnitude" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      </div>
+    </div>
+
+<footer>
+      <p>文字、要点和链接都写在这个页面里，打开即可阅读，不需要再加载数据。</p>
+      <p>往期：<a href="./2026-12-07.html">2026-12-07</a> · <a href="./2026-12-04.html">2026-12-04</a> · <a href="./2026-12-03.html">2026-12-03</a> · <a href="./2026-12-02.html">2026-12-02</a> · <a href="./2026-12-01.html">2026-12-01</a> · <a href="./2026-11-30.html">2026-11-30</a></p>
+      <p><a href="./index.html">返回主页</a>，查看全部日期。</p>
+    </footer>
+  </div>
+  <noscript>
+    <style>.tab-panel, .items, .detail { display: block !important; }</style>
+  </noscript>
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll(".tab");
+      var panels = document.querySelectorAll(".tab-panel");
+
+      function topicTabIndex(topicIndex) {
+        for (var i = 0; i < tabs.length; i++) {
+          if (tabs[i].getAttribute("data-topic") === String(topicIndex)) return i;
+        }
+        return topicIndex + 1;
+      }
+
+      function selectTab(index, hashKind) {
+        if (index < 0 || index >= tabs.length) index = 0;
+        tabs.forEach(function (tab, i) {
+          var on = i === index;
+          tab.classList.toggle("is-active", on);
+          tab.setAttribute("aria-selected", on ? "true" : "false");
+          tab.tabIndex = on ? 0 : -1;
+        });
+        panels.forEach(function (p, i) {
+          p.classList.toggle("is-active", i === index);
+        });
+        if (hashKind === "topic" && history.replaceState) {
+          var tab = tabs[index];
+          var hash = "#all";
+          if (tab && tab.getAttribute("data-topic") != null) {
+            hash = "#topic-" + tab.getAttribute("data-topic");
+          }
+          history.replaceState(null, "", hash);
+        }
+        return index;
+      }
+
+      function setItem(article, open) {
+        article.classList.toggle("is-open", open);
+        var btn = article.querySelector(".item-btn");
+        if (btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
+      }
+
+      function reveal(topicIndex, itemIndex, smooth) {
+        selectTab(topicTabIndex(topicIndex), "item");
+        var article = document.getElementById("t" + topicIndex + "-i" + itemIndex);
+        if (!article) return;
+        setItem(article, true);
+        article.classList.remove("flash");
+        void article.offsetWidth;
+        article.classList.add("flash");
+        article.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+        if (history.replaceState) history.replaceState(null, "", "#" + article.id);
+      }
+
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener("click", function () { selectTab(i, "topic"); });
+        tab.addEventListener("keydown", function (e) {
+          var next = i;
+          if (e.key === "ArrowRight") next = (i + 1) % tabs.length;
+          else if (e.key === "ArrowLeft") next = (i - 1 + tabs.length) % tabs.length;
+          else if (e.key === "Home") next = 0;
+          else if (e.key === "End") next = tabs.length - 1;
+          else return;
+          e.preventDefault();
+          selectTab(next, "topic");
+          tabs[next].focus();
+        });
+      });
+
+      document.querySelectorAll("#panel-all .topic").forEach(function (topic) {
+        var btn = topic.querySelector(".topic-btn");
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          var open = !topic.classList.contains("is-open");
+          topic.classList.toggle("is-open", open);
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+      });
+
+      document.querySelectorAll(".item").forEach(function (article) {
+        var head = article.querySelector(".item-head") || article.querySelector(".item-btn");
+        if (!head) return;
+        head.addEventListener("click", function (e) {
+          if (e.target.closest && e.target.closest(".item-thumb")) return;
+          var open = !article.classList.contains("is-open");
+          setItem(article, open);
+        });
+      });
+
+      document.querySelectorAll(".top-card").forEach(function (card) {
+        card.addEventListener("click", function () {
+          reveal(Number(card.dataset.topic), Number(card.dataset.item), true);
+        });
+      });
+
+      document.querySelectorAll("img").forEach(function (img) {
+        img.addEventListener("error", function () {
+          var fig = img.closest("figure");
+          if (!fig || fig.dataset.broken) return;
+          fig.dataset.broken = "1";
+          var link = document.createElement("a");
+          link.href = img.getAttribute("src");
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = "原图无法内嵌显示，打开原图";
+          fig.replaceChildren(link);
+        });
+      });
+
+      var h = location.hash || "";
+      var item = h.match(/^#t(\d+)-i(\d+)$/);
+      var allHash = h.match(/^#(?:all|tab-all|panel-all)$/);
+      var topic = h.match(/^#(?:topic|tab|panel)-(\d+)$/);
+      if (item) reveal(Number(item[1]), Number(item[2]), false);
+      else if (allHash) selectTab(0, null);
+      else if (topic) selectTab(topicTabIndex(Number(topic[1])), null);
+      else selectTab(0, null);
+    })();
+    </script>
+<style id="wc-hits-css">
+  .mast-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px 16px;margin:0 0 10px}
+  .mast-top .eyebrow,.mast-top .home-link{margin:0}
+  .wc-hits{margin:0;font-size:12px;line-height:1.3;color:var(--muted,#5c5c5c);letter-spacing:.04em;white-space:nowrap;flex:none}
+  @media (max-width:560px){.wc-hits{font-size:11px}}
+</style>
+<script>
+(function(){
+  if (window.__wcHits) return;
+  window.__wcHits = 1;
+  var el = document.getElementById('wc-hits');
+  if (!el || !window.fetch) return;
+  function ymd(){
+    try {
+      return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+    } catch (e) {
+      var d = new Date(Date.now() + 8*3600*1000);
+      return d.toISOString().slice(0,10);
+    }
+  }
+  function fmt(n){ return Number(n).toLocaleString('en-US'); }
+  function post(api, url){
+    var ac = new AbortController();
+    var timer = setTimeout(function(){ ac.abort(); }, 5000);
+    return fetch(api, {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({url:url, isNewUv:false}),
+      signal: ac.signal
+    }).then(function(r){
+      clearTimeout(timer);
+      if (!r.ok) throw new Error('http');
+      return r.json();
+    }).then(function(j){
+      var n = j && j.data && j.data.page_pv;
+      if (typeof n !== 'number') throw new Error('data');
+      return n;
+    }).catch(function(err){
+      clearTimeout(timer);
+      throw err;
+    });
+  }
+  function hit(url){
+    return post('https://cn.vercount.one/api/v2/log', url).catch(function(){
+      return post('https://events.vercount.one/api/v2/log', url);
+    });
+  }
+  var base = 'https://ainews.wangcai/hits/';
+  Promise.all([hit(base + ymd()), hit(base + 'total')]).then(function(vals){
+    el.textContent = '今日 ' + fmt(vals[0]) + ' · 累计 ' + fmt(vals[1]);
+    el.removeAttribute('hidden');
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>

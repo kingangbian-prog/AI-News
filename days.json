@@ -1639,5 +1639,88 @@
         "link": "https://github.com/RinDig/icm-architect"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "topics": [
+      "AI 行业简报",
+      "科技高管观点",
+      "PC 行业动向",
+      "Apple 洞察",
+      "AI 大拿言论",
+      "GitHub 涨星"
+    ],
+    "summary": "OpenAI、微软、英伟达和 Notion 联名推动 Agent 上下文互通，希望知识库、技能和插件能在不同 Agent 之间迁移，苹果则在内部讨论做 Agent 版 App Store。Amodei 发长文承诺支持五项监管措施，OpenAI 首席科学家 Pachocki 提出要设定停止点，加州提出给前沿 AI 限速的法案。PC 方面，macOS 27.3 RC 给 App 控制另一个 App 加了常驻指示，首批 Nova Lake-H 笔记本提前上架，联想可旋转屏 ThinkBook 要量产。Apple 这边 27.3 RC 让 Siri 能读整页网页，HomeView 将接入第三方 AI。今天没有 X TOP new idea 的输出。",
+    "closing": "今天几条线都落在 Agent 的入口和规则上。OpenAI、微软、英伟达和 Notion 推动知识库、技能和插件在不同 Agent 之间迁移，记忆和对话历史仍留在各家平台；苹果在讨论让 Agent 随 App 一起分发，HomeView 也要接入 ChatGPT、Claude 等第三方 AI。macOS 27.3 给 App 控制另一个 App 加了常驻指示和更细的完全磁盘访问控制，Qwen 的 MobileWorld-Safety 把 Agent 何时该向用户确认列进评测，系统级 Agent 的权限和可见性正在成形。监管上，Amodei 列出五项可执行的约束，Pachocki 提议用预训练困惑度给能力设上限，加州法案要给前沿 AI 设限速。对大桌面来说，可迁移的技能与知识库接口、Agent 操控其他应用时的授权和可视提示，是现在就值得定下来的两块；同时内存涨价和 Nova Lake 新机上市会影响明年整机的配置和定价。",
+    "reports": [
+      {
+        "name": "AI 行业简报",
+        "href": "reports/2026-12-08/brief.html"
+      },
+      {
+        "name": "科技高管观点",
+        "href": "reports/2026-12-08/exec.html"
+      },
+      {
+        "name": "PC 行业动向",
+        "href": "reports/2026-12-08/pc.html"
+      },
+      {
+        "name": "Apple 洞察",
+        "href": "reports/2026-12-08/apple.html"
+      },
+      {
+        "name": "AI 大拿言论",
+        "href": "reports/2026-12-08/ai-leaders.html"
+      },
+      {
+        "name": "GitHub 涨星",
+        "href": "github-trend/index.html"
+      }
+    ],
+    "lines": [
+      {
+        "topic": "AI 行业简报",
+        "text": "OpenAI、微软、英伟达、Notion 联名推动 Agent 上下文互通，知识库、技能和插件要能跨 Agent 迁移。",
+        "image": "",
+        "image_src": "",
+        "link": "https://interoperable-context.org/"
+      },
+      {
+        "topic": "科技高管观点",
+        "text": "OpenAI 首席科学家 Pachocki 说必须设定停止点，主张用预训练困惑度给能力设上限。",
+        "image": "",
+        "image_src": "",
+        "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+      },
+      {
+        "topic": "PC 行业动向",
+        "text": "macOS 27.3 RC 在 App 控制另一个 App 时常驻菜单栏指示，并收紧完全磁盘访问。",
+        "image": "",
+        "image_src": "",
+        "link": "https://9to5mac.com/2026/12/07/apple-releases-macos-27-3-rc-heres-whats-coming/"
+      },
+      {
+        "topic": "Apple 洞察",
+        "text": "iOS 27.3 RC 打开 HomeView 的对话类 App 开关，ChatGPT、Claude 等第三方 AI 将接入。",
+        "image": "",
+        "image_src": "",
+        "link": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/"
+      },
+      {
+        "topic": "AI 大拿言论",
+        "text": "Amodei 认错并把监管立场写成五项具体条款，说接下来会亲自投入立法游说。",
+        "image": "",
+        "image_src": "",
+        "link": "https://x.com/DarioAmodei/status/2129813875638100084"
+      },
+      {
+        "topic": "GitHub 涨星",
+        "text": "Niko1221/Strata 当日 +2,847，总星 56,134，居涨星榜首。",
+        "image": "",
+        "image_src": "",
+        "link": "https://github.com/Niko1221/Strata"
+      }
+    ]
   }
 ]
