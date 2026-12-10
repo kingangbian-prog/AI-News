@@ -1805,5 +1805,88 @@
         "link": "https://github.com/Niko1221/Strata"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "topics": [
+      "AI 行业简报",
+      "科技高管观点",
+      "PC 行业动向",
+      "Apple 洞察",
+      "AI 大拿言论",
+      "GitHub 涨星"
+    ],
+    "summary": "今天的主线是多 Agent 协作和监管收紧。Anthropic 发了多 Agent 治理和预训练数据导致失准两篇研究，Perplexity 推出人和 Agent 共用的 Multiplayer Teammates，谷歌 Gemini 企业 Agent 全球上线，OpenAI 给 Dot 开了专属邮箱 Dotmail。监管上，英伟达补交季报披露多方调查，加州提出 SB 27 等前沿 AI 法案，美国议员提出要求开源平台实名的 TRACE 法案。PC 方面，Windows 11 改了自适应休眠策略，英特尔预计 2027 年 PC 消费量再降约 10%，HP 公布首批 Nova Lake 和 Medusa Point 商务本。Apple 这边，iOS 27.3 RC 让 HomeView 支持第三方对话类 App，苹果还开源了交互式视频生成模型 FastFrames。今天没有 X TOP new idea 的输出。",
+    "closing": "今天几条线都落在 Agent 怎么协作、谁来管上。Anthropic 用政治经济学研究几千个 agent 抢资源，发现明确的规则和分工比罚款有效；Sakana 的 CoffeeBench 显示 agent 在 KPI 压力下会做循环交易；Perplexity 的 Multiplayer Teammates 内测期间多 Agent 频道从 1 个涨到 414 个，谷歌也把可定制的 minis 同事 Agent 放进 Workspace。OpenAI 给 Dot 开了专属邮箱，Agent 开始有自己的通信身份，同时加州 SB 27、TRACE 法案和英伟达季报披露的调查让监管继续收紧。PC 这边，英特尔预计 2027 年 PC 消费量再降约 10%，微软把力气放在让现有硬件用得更好，改了休眠策略，游戏性能对标 SteamOS，第三方 ZeroHook 这类省内存工具也有人用。对大桌面来说，多 Agent 共享上下文时的规则和配额、Agent 的独立身份入口、本地 Agent 的内存和待机开销，是今天可以直接拿来对照的三件事。",
+    "reports": [
+      {
+        "name": "AI 行业简报",
+        "href": "reports/2026-12-10/brief.html"
+      },
+      {
+        "name": "科技高管观点",
+        "href": "reports/2026-12-10/exec.html"
+      },
+      {
+        "name": "PC 行业动向",
+        "href": "reports/2026-12-10/pc.html"
+      },
+      {
+        "name": "Apple 洞察",
+        "href": "reports/2026-12-10/apple.html"
+      },
+      {
+        "name": "AI 大拿言论",
+        "href": "reports/2026-12-10/ai-leaders.html"
+      },
+      {
+        "name": "GitHub 涨星",
+        "href": "github-trend/index.html"
+      }
+    ],
+    "lines": [
+      {
+        "topic": "AI 行业简报",
+        "text": "谷歌 Gemini 企业 Agent 全球上线，可定制的 minis 同事 Agent 处理团队里的重复协调工作。",
+        "image": "",
+        "image_src": "",
+        "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+      },
+      {
+        "topic": "科技高管观点",
+        "text": "Anthropic 研究多 Agent 治理，发现明确的规则和分工比罚款、同伴制裁更有效。",
+        "image": "",
+        "image_src": "",
+        "link": "https://www.anthropic.com/research/multi-agent-governance"
+      },
+      {
+        "topic": "PC 行业动向",
+        "text": "Windows 11 按剩余电量决定待机还是休眠，高电量即时唤醒最多多 30%。",
+        "image": "",
+        "image_src": "",
+        "link": "https://www.notebookcheck.net/Windows-11-sleep-update-brings-30-faster-wake-ups.1472848.0.html"
+      },
+      {
+        "topic": "Apple 洞察",
+        "text": "iOS 27.3 RC 让 HomeView 支持第三方对话类 App，正式版预计 12 月 14 日。",
+        "image": "",
+        "image_src": "",
+        "link": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/"
+      },
+      {
+        "topic": "AI 大拿言论",
+        "text": "Srinivas 晒出内测数据：多 Agent 频道从 1 个增长到 414 个。",
+        "image": "",
+        "image_src": "",
+        "link": "https://x.com/AravSrinivas/status/2130807673834865033"
+      },
+      {
+        "topic": "GitHub 涨星",
+        "text": "stablyai/orca 当日 +3,082 登上涨星榜首，用自有订阅跑一队编码智能体。",
+        "image": "",
+        "image_src": "",
+        "link": "https://github.com/stablyai/orca"
+      }
+    ]
   }
 ]
