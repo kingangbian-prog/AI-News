@@ -1,1892 +1,1975 @@
 [
-  {
-    "date": "2026-11-06",
-    "topics": [
-      "AI 行业简报",
-      "Apple 洞察",
-      "科技高管观点",
-      "X 新想法",
-      "GitHub 涨星"
-    ],
-    "summary": "五款 Apple 新品开售，首款触控 OLED MacBook Pro 和 OLED iPad mini 到货，iOS / macOS 27.3 首个公开测试版同时放出。OpenAI 发布面向安全研究的 GPT-6 Cyber，Brockman 称它已用于加固关键软件。Perplexity 发布 Teammates 工作代理，Claude 在美国上线只读的个人理财 beta。Anthropic S-1 披露约 8954 亿美元算力承诺，当日 AI 股大跌。GitHub 涨星榜上 NVIDIA/auto-ontology 以 +2,679 登顶。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-06/brief.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-11-06/apple.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-06/exec.html"
-      },
-      {
-        "name": "X 新想法",
-        "href": "reports/2026-11-06/x-ideas.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "OpenAI 发布面向安全研究的 GPT-6 Cyber，谷歌 Gemini Omni 1.2 Flash 把视频拉长到 15 秒并降价。",
-        "image": "assets/img/2026-11-06/gpt-6-cyber.jpg",
-        "image_src": "https://pbs.twimg.com/amplify_video_thumb/2118387217588465664/img/N2grMUmP0O_EMvS2.jpg",
-        "link": "https://x.com/OpenAI/status/2118390190246879554"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "五款新品开售，首款触控 OLED MacBook Pro 和 OLED iPad mini 到货，iOS / macOS 27.3 首个公开测试版同时放出。",
-        "image": "assets/img/2026-11-06/apple-five-products.jpg",
-        "image_src": "https://images.macrumors.com/t/wPYeHY6-2xS0BMyi62C601kOVDs=/1600x/article-new/2026/10/apple-pro-tell-logo.jpg",
-        "link": "https://www.macrumors.com/2026/11/05/apple-launching-five-new-products-tomorrow/"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "Anthropic S-1 披露约 8954 亿美元算力承诺，当日 AI 股大跌。",
-        "image": "assets/img/2026-11-06/anthropic-s1.jpg",
-        "image_src": "https://media.datacenterdynamics.com/media/images/Claude.2e16d0ba.fill-1200x630.jpg",
-        "link": "https://www.datacenterdynamics.com/en/news/anthropic-s-1-update-reveals-8954bn-in-cloud-and-data-center-commitments/"
-      },
-      {
-        "topic": "X 新想法",
-        "text": "Perplexity 发布 Teammates 工作代理，Claude 在美国上线只读的个人理财 beta。",
-        "image": "assets/img/2026-11-06/perplexity-teammates.jpg",
-        "image_src": "https://pbs.twimg.com/amplify_video_thumb/2118389256930660352/img/GPUe0mXgz4f2dJ6O.jpg",
-        "link": "https://x.com/perplexity_ai/status/2118389326459670825"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "NVIDIA/auto-ontology 以 +2,679 登顶。",
-        "image": "assets/img/2026-11-06/nvidia-auto-ontology.jpg",
-        "image_src": "https://opengraph.githubassets.com/3d910998f6ad2a98c7eb6a9f28f5b23f8d8d886dfac9b5cd2b0c479847dfc3d7/NVIDIA/auto-ontology",
-        "link": "https://github.com/NVIDIA/auto-ontology"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "X 热门新点子",
-      "GitHub 涨星"
-    ],
-    "summary": "Anthropic 启动 IPO 路演，每股 70 到 78 美元，同天推出 Claude Sheets、Whiteboards 和 Meetings，直接和 Office、Google Workspace 抢办公场景。Google 开放 Gemini 4 Carbon，谷歌高管集体站台，Perplexity 实测它和 Claude Fable 5.2 持平、成本约为对手 40%。PC 这边，Kora Systems 发布内置 AI 和智能体的 Linux 桌面系统，在骁龙 X2 Elite 上跑通。Apple 旗下 Claris 在测试 Harbor，把 Mac 变成本地 AI 推理服务器。GitHub 涨星榜上 meta/astryx 以 +3,108 升到第 1。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-11/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-11/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-11/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-11-11/apple.html"
-      },
-      {
-        "name": "X 热门新点子",
-        "href": "reports/2026-11-11/x-ideas.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "Anthropic 启动 IPO 路演，每股 70 到 78 美元，同天推出 Claude Sheets、Whiteboards 和 Meetings，直接和 Office、Google Workspace 抢办公场景。",
-        "image": "assets/img/2026-11-11/anthropic-ipo.jpg",
-        "image_src": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-        "link": "https://www.anthropic.com/news/roadshow-launch"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "Google 开放 Gemini 4 Carbon，谷歌高管集体站台。",
-        "image": "assets/img/2026-11-11/gemini-4-carbon.jpg",
-        "image_src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_key_art_16-9_lockup.width-1300.jpg",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "Kora Systems 发布内置 AI 和智能体的 Linux 桌面系统，在骁龙 X2 Elite 上跑通。",
-        "image": "assets/img/2026-11-11/kora-linux.jpg",
-        "image_src": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/kora-800x450.png",
-        "link": "https://siliconangle.com/2026/11/10/kora-builds-ai-models-and-agents-into-a-new-linux-os-bound-for-qualcomm-snapdragon-pcs/"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "Apple 旗下 Claris 在测试 Harbor，把 Mac 变成本地 AI 推理服务器。",
-        "image": "assets/img/2026-11-11/claris-harbor.jpg",
-        "image_src": "https://images.macrumors.com/t/9wUV-qYkqqosjBGhmAOYPyY-q5k=/1600x/article-new/2026/11/claris-harbor-2.jpg",
-        "link": "https://www.macrumors.com/2026/11/10/apple-claris-harbor-app/"
-      },
-      {
-        "topic": "X 热门新点子",
-        "text": "Perplexity 实测 Gemini 4 Carbon 和 Claude Fable 5.2 持平、成本约为对手 40%；ChatGPT 开放商家入驻测试。",
-        "image": "assets/img/2026-11-11/perplexity-carbon.jpg",
-        "image_src": "https://pbs.twimg.com/media/HWx-WgoWsAA992y.jpg?name=orig",
-        "link": "https://x.com/AravSrinivas/status/2120208455965569262"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "meta/astryx 以 +3,108 升到第 1。",
-        "image": "assets/img/2026-11-11/meta-astryx.jpg",
-        "image_src": "https://opengraph.githubassets.com/77d2c2047ff12e54f80596c1648c1d0df2e4499cee2c7ff4ae2a77a7a30fd881/meta/astryx",
-        "link": "https://github.com/meta/astryx"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-12",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "X 热门新点子",
-      "AI 大拿",
-      "GitHub 涨星"
-    ],
-    "summary": "英伟达董事会据报准备撤换黄仁勋，两天市值蒸发超 4000 亿美元；同一天 Anthropic IPO 认购超额数倍，OpenAI 单季收入首次突破 100 亿美元。谷歌发布 Gemini Decisions API，马斯克宣布 Cybertruck 产线延长到 2027 年夏末。PC 这边，iFixit 拆解了触屏版 MacBook Pro，Windows 11 十一月补丁推送，微软 Auto SR 在 ROG Xbox Ally X 上结束预览并扩展到部分 AMD Copilot+ PC。Apple 股价创 52 周新高，市值重回 5 万亿美元，谷歌开始在 CarPlay 上提供 Gemini。GitHub 涨星榜上 meta/astryx 以 +2,776 连续第二天排第 1。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-12/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-12/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-12/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-11-12/apple.html"
-      },
-      {
-        "name": "X 热门新点子",
-        "href": "reports/2026-11-12/x-ideas.html"
-      },
-      {
-        "name": "AI 大拿",
-        "href": "reports/2026-11-12/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "英伟达董事会据报准备撤换黄仁勋，两天市值蒸发超 4000 亿美元；同天 Anthropic IPO 认购超额数倍。",
-        "image": "assets/img/2026-11-12/nvidia-ceo.jpg",
-        "image_src": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024",
-        "link": "https://techcrunch.com/2026/11/11/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "谷歌发布 Gemini Decisions API 和 AlphaGenome 2；SemiAnalysis 称常驻 Agent 已占其 AI 支出 45%。",
-        "image": "assets/img/2026-11-12/gemini-decisions.jpg",
-        "image_src": "https://pbs.twimg.com/amplify_video_thumb/2120574108635455488/img/oulKz9YqtupyRljq.jpg",
-        "link": "https://x.com/sundarpichai/status/2120581155078729728"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "微软 Auto SR 在 ROG Xbox Ally X 上结束预览，并扩展到部分 AMD Ryzen 的 Copilot+ PC。",
-        "image": "assets/img/2026-11-12/autosr-performance.jpg",
-        "image_src": "https://devblogs.microsoft.com/directx/wp-content/uploads/sites/42/2026/11/image-2.webp",
-        "link": "https://devblogs.microsoft.com/directx/autosr-performance-mode/"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "AAPL 收涨 2.04%，报 355.63 美元，创 52 周新高，市值重回 5 万亿美元上方。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.marketbeat.com/instant-alerts/price-apple-nasdaq-aapl-shares-climb-2-following-analyst-upgrade-2026-11-11/"
-      },
-      {
-        "topic": "X 热门新点子",
-        "text": "xAI 发布 Grok Bot 1.0，马斯克那条帖浏览 2544 万；谷歌推出 Gemini Decisions API。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/elonmusk/status/2120584535423565889"
-      },
-      {
-        "topic": "AI 大拿",
-        "text": "黄仁勋去留待董事会决定；Dario Amodei 在路演中称重大疾病会在十年内成为历史。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/i/trending/2120576221176037449"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "meta/astryx 以 +2,776 连续第二天排第 1。",
-        "image": "assets/img/2026-11-12/meta-astryx.jpg",
-        "image_src": "https://opengraph.githubassets.com/1/meta/astryx",
-        "link": "https://github.com/meta/astryx"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-13",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "X 热门新点子",
-      "AI 大拿",
-      "GitHub 涨星"
-    ],
-    "summary": "黄仁勋已辞去英伟达 CEO、总裁和董事职务，CFO Colette Kress 兼任临时 CEO，Harvey Jones 出任公司首任董事长。周四早盘股价一度跌近 12%，自上周五以来市值蒸发超过 8550 亿美元，11 月 17 日还有财报。同一天谷歌把 Gemini 4 Hydrogen 推到了 Gemini App、AI Studio 和搜索，官方称比 3.8 Flash 完成任务快 2.5 倍。PC 这边，技嘉发布了约 1 升、可装 Windows 11 的 RTX Spark 主机 AI TOP AERO；Apple 的 HomeView 和新款 Apple TV 4K 也从今天开始送达。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-13/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-13/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-13/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-11-13/apple.html"
-      },
-      {
-        "name": "X 热门新点子",
-        "href": "reports/2026-11-13/x-ideas.html"
-      },
-      {
-        "name": "AI 大拿",
-        "href": "reports/2026-11-13/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "黄仁勋辞去英伟达 CEO，CFO Colette Kress 任临时 CEO；同天谷歌发布 Gemini 4 Hydrogen。",
-        "image": "",
-        "image_src": "",
-        "link": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "硅谷对黄仁勋离任反应分化；OpenAI 发布 Daybreak 网络安全产品，Microsoft 365 当天大面积故障。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/AravSrinivas/status/2120891190333607989"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "技嘉发布约 1 升、预装 Windows 11 的 RTX Spark 主机 AI TOP AERO。",
-        "image": "",
-        "image_src": "",
-        "link": "https://videocardz.com/newz/gigabyte-launches-1-liter-nvidia-rtx-spark-desktop-with-dlss-5"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "HomeView 和新款 Apple TV 4K 开始送达，Siri 控制门锁要等下个月更新。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.macrumors.com/2026/11/12/apple-homeview-software-27-2-24v526/"
-      },
-      {
-        "topic": "X 热门新点子",
-        "text": "Claude Meetings 上线，发布帖赞 4.2 万、浏览 260 万，是当天互动最高的 AI 帖。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/claudeai/status/2120973994191094179"
-      },
-      {
-        "topic": "AI 大拿",
-        "text": "Anthropic 提交 IPO 招股书（代码 ANT）；李飞飞开放 World Labs Atlas。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/AnthropicAI/status/2120841731302154708"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "涨星榜仍用 11-12 数据，meta/astryx 以 +2,776 连续第二天排第 1。",
-        "image": "",
-        "image_src": "",
-        "link": "github-trend/index.html"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "X 热门新点子",
-      "AI 大拿",
-      "GitHub 涨星"
-    ],
-    "summary": "周末到周一的主线仍是英伟达换帅后的拉扯：要求黄仁勋回归的请愿超过 11.5 万人签名，FT 称他正和亲信讨论回任，美国财长贝森特则要求从外部找 CEO，公司 11 月 17 日发财报。OpenAI 推出了 ChatGPT Wallet，并开设科学博客，首篇介绍物理学家与 GPT-6 Astra 给出的标准模型格点定义候选方案。PC 这边，华为 MateBook Fold S 在国内开订，微软给 26H1 推了 Insider 版本；Apple 则给老款 Apple TV 4K 送上了 Siri AI，古尔曼还称首款智能眼镜计划 2027 年发布。GitHub 涨星榜上，Chrome 团队的现代 Web 开发指引升到第 1，前 10 里有 8 个是新面孔。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-16/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-16/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-16/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-11-16/apple.html"
-      },
-      {
-        "name": "X 热门新点子",
-        "href": "reports/2026-11-16/x-ideas.html"
-      },
-      {
-        "name": "AI 大拿",
-        "href": "reports/2026-11-16/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "要求恢复黄仁勋职务的请愿超过 11.5 万人签名；同天还有 ChatGPT Wallet 和美联储把 AI 列为主要风险。",
-        "image": "",
-        "image_src": "",
-        "link": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "FT 称黄仁勋正和亲信讨论回任，贝森特要求从外部找 CEO；OpenAI 上线科学博客。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.reuters.com/world/china/jensen-huang-discusses-comeback-nvidia-ceo-with-allies-ft-reports-2026-11-15/"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "华为 MateBook Fold S 在国内开订，展开 14.7 英寸，跑鸿蒙 PC，11 月 24 日付尾款。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.notebookcheck.net/Huawei-s-foldable-laptop-with-up-to-32GB-RAM-and-1TB-storage-opens-for-pre-orders.1450194.0.html"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "古尔曼称 Apple 首款智能眼镜计划 2027 年 WWDC 发布；tvOS 27.2.1 让老款 Apple TV 4K 用上 Siri AI。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.macrumors.com/2026/11/15/apple-smart-glasses-hinge-on-siri/"
-      },
-      {
-        "topic": "X 热门新点子",
-        "text": "马斯克称英伟达不少供应链协议是和黄仁勋握手达成的，这条赞 9.3 万、浏览 734 万。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/elonmusk/status/2121613402846204253"
-      },
-      {
-        "topic": "AI 大拿",
-        "text": "LeCun 谈 p(doom) 和开放基础模型；OpenAI 用 GPT-6 Astra 参与标准模型格点定义的科研案例。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/ylecun/status/2121995284196602013"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "Chrome 团队的 modern-web-guidance-src 升到第 1，当日 +1,219；前 10 里 8 个是新面孔。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/GoogleChrome/modern-web-guidance-src"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-17",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "X 热门新点子",
-      "AI 大拿",
-      "GitHub 涨星"
-    ],
-    "summary": "英伟达北京时间周三早上发出黄仁勋辞职后的第一份财报，代理 CEO Colette Kress 主持，分析师预期营收 1091 亿美元、同比增 91%。AMD 完成约 82 亿美元收购 World Labs，李飞飞出任 AMD 首席科学家；OpenAI 一天内发了嵌入式安全评估、面向 20 万名科学家的免费计划和医疗电脑操作智能体三件事。阿里把 2.4 万亿参数的 Qwen4-Max 全面开放，成本比自家测试降了约 58%。PC 这边，Windows Insider 新版本加入通行密钥管理和 Intune 远程锁定，macOS 27.3 beta 2 为 AI 代理收紧权限，十铨称内存最紧的时候在 2027 年上半年。GitHub 涨星榜首是 Univer，当日 +1,878。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-17/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-17/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-17/pc.html"
-      },
-      {
-        "name": "X 热门新点子",
-        "href": "reports/2026-11-17/x-ideas.html"
-      },
-      {
-        "name": "AI 大拿",
-        "href": "reports/2026-11-17/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "英伟达发黄仁勋辞职后的第一份财报，预期营收 1091 亿美元；阿里 Qwen4-Max 全面开放。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.cnbc.com/2026/11/16/nvidia-earnings-jensen-huang-resignation.html"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "AMD 完成收购 World Labs，李飞飞任首席科学家；OpenAI 一天内发三件安全和科研的事。",
-        "image": "",
-        "image_src": "",
-        "link": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "Windows Insider 新版本加入通行密钥管理和 Intune 远程锁定；MacBook Pro OLED 低亮度 PWM 引发头疼反馈。",
-        "image": "",
-        "image_src": "",
-        "link": "https://blogs.windows.com/windows-insider/2026/11/16/announcing-new-builds-for-16-november-2026/"
-      },
-      {
-        "topic": "X 热门新点子",
-        "text": "OpenAI 一天连发 4 条科研相关消息，前沿模型免费开放给最多 20 万名科学家；Perplexity 投入至少 1 万张 GPU。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/OpenAI/status/2122377585523126615"
-      },
-      {
-        "topic": "AI 大拿",
-        "text": "Altman 回应“Anthropic 的 Lyft”之问，说 OpenAI 最终会上市；纳德拉承认 Claude Code 让微软措手不及。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.businessinsider.com/sam-altman-openai-ipo-plan-investor-demand-2026-11"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "dream-num/univer 升到第 1，当日 +1,878；本期 29 个仓库相对上一期新进榜。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/dream-num/univer"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "X 热门新点子",
-      "AI 大拿",
-      "GitHub 涨星"
-    ],
-    "summary": "英伟达发出黄仁勋辞职后的第一份财报：第三财季营收 1158 亿美元，同比增 103%，四季度指引 1300 亿美元，2028 财年增长预期上调到约 75%。黄仁勋在 X 上发长文说愿意回任，董事长 Harvey Jones 在电话会上说董事会不打算恢复他的 CEO 职务。OpenAI 发布 GPT-6.2 Astra 和 Sol，同一天加州总检察长起诉 OpenAI，美国商务部也发布了远程访问 AI 芯片的临时规则。微软 Ignite 开幕，发布自研模型，并公布 Windows 端点安全平台和管理员保护。GitHub 涨星榜首是 dream-num/univer，当日 +1,776。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-18/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-18/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-18/pc.html"
-      },
-      {
-        "name": "X 热门新点子",
-        "href": "reports/2026-11-18/x-ideas.html"
-      },
-      {
-        "name": "AI 大拿",
-        "href": "reports/2026-11-18/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "英伟达第三财季营收 1158 亿美元，同比增 103%；加州总检察长起诉 OpenAI。",
-        "image": "",
-        "image_src": "",
-        "link": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "黄仁勋发长文说愿回任，董事长当天表示董事会不打算让他回来。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/JensenHuang/status/2122726005219737649"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "微软 Ignite 首日公布 Windows 端点安全平台和管理员保护正式可用。",
-        "image": "",
-        "image_src": "",
-        "link": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/"
-      },
-      {
-        "topic": "X 热门新点子",
-        "text": "OpenAI 发布 GPT-6.2 Astra 和 Sol，评价分化；Perplexity 推出 Orchestrator API。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/OpenAI/status/2122750124543926515"
-      },
-      {
-        "topic": "AI 大拿",
-        "text": "Altman 宣布 GPT-6.2 Sol 和 Astra 上线；雷军在 APEC 上说 AI 落地场景有限。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/sama/status/2122798039899263456"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "dream-num/univer 以 +1,776 登顶。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/dream-num/univer"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "X 热门新点子",
-      "AI 大拿",
-      "GitHub 涨星"
-    ],
-    "summary": "Anthropic 以每股 83 美元定价 IPO，募资 813 亿美元，成为史上最大 IPO，周四在纳斯达克挂牌。Google 发布 Gemini 4 Neon，OpenAI 公布用自家模型帮 AMD 改 GPU 设计，功耗、性能、面积最高改善 14%。Altman 和 Brockman 在 DealBook 峰会上谈安全，对黄仁勋是否回任不表态。PC 方面，NVIDIA RTX Spark 迷你桌面机开卖，MSI 当周就降价。美国远程访问 AI 芯片新规当天生效，中国商务部称将反制。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-19/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-19/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-19/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-11-19/apple.html"
-      },
-      {
-        "name": "X 热门新点子",
-        "href": "reports/2026-11-19/x-ideas.html"
-      },
-      {
-        "name": "AI 大拿",
-        "href": "reports/2026-11-19/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "Anthropic 以每股 83 美元定价 IPO，募资 813 亿美元，成为史上最大 IPO，周四在纳斯达克挂牌。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.cnn.com/2026/11/18/investing/anthropic-ipo-price-stock"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "Altman 和 Brockman 在 DealBook 峰会上谈安全和速度，对黄仁勋是否回任不表态。",
-        "image": "",
-        "image_src": "",
-        "link": "https://thenextweb.com/news/sam-altman-greg-brockman-jensen-huang-dealbook"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "NVIDIA RTX Spark 迷你桌面机开卖，MSI 当周把 EdgeMesa N AI+ 从 4,699 降到 4,399 美元。",
-        "image": "",
-        "image_src": "",
-        "link": "https://videocardz.com/newz/nvidia-launches-rtx-spark-mini-pc-desktops-with-windows-os-asus-dell-and-msi-first"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "HomeView 27.2.1 修了三个 Siri 配对和设置问题，常用的闹钟、计时器指令失灵没提。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.macrumors.com/2026/11/18/homeview-27-2-1-update-fixes-siri-bugs/"
-      },
-      {
-        "topic": "X 热门新点子",
-        "text": "Google 发布 Gemini 4 Neon，一个月内第四款 Gemini 4，每百万 token 输入 3 美元、输出 15 美元。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/sundarpichai/status/2123167780988125621"
-      },
-      {
-        "topic": "AI 大拿",
-        "text": "Brockman：OpenAI 模型帮 AMD 在不到 5 个月取得约一年的芯片设计进展，PPA 最高改善 14%。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/gdb/status/2123130414323888463"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "elementalsouls/Claude-BugHunter 当日 +2,322 登顶，是含 82 个技能的漏洞挖掘和红队技能包。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/elementalsouls/Claude-BugHunter"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "AI 大拿",
-      "GitHub 涨星"
-    ],
-    "summary": "Anthropic 周四在纳斯达克挂牌，开盘较发行价高 34%，收盘 97.17 美元，涨 17%，当天纳指跌 2.3%。Google 给 Mac 版 Gemini 加了 computer use，Meta 的 Muse 在员工测试中把不同账户的对话混在一起，花旗等银行把智能体代办的风险推给客户。OpenAI 发布 GPT-6.2 Astra 和 Sol，内部研究显示编程智能体完成 2 到 4 小时任务的成功率从 23% 升到 46%。PC 方面，Intel 18A 签下首个外部代工客户但未公开名字；Apple 被曝在招聘自主 AI Agent 负责人。GitHub 涨星榜上 obra/superpowers 以 +2,029 居首。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-20/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-20/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-20/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-11-20/apple.html"
-      },
-      {
-        "name": "AI 大拿",
-        "href": "reports/2026-11-20/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "Anthropic 周四在纳斯达克挂牌，开盘较发行价高 34%，收盘 97.17 美元，涨 17%，当天纳指跌 2.3%。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.cbsnews.com/news/anthropic-ipo-nasdaq-debut-claude-ai/"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "Anthropic 上市首日收涨 17%，Dario 致辞承诺按安全需要放慢训练和部署。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/AnthropicAI/status/2123461658890686863"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "Intel 18A 签下首个外部代工客户，客户未公开，微软成为 EMIB 封装首个公开客户。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.cnbc.com/2026/11/18/intel-first-18a-foundry-customer.html"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "Bloomberg 称 Apple 在招聘自主 AI Agent 负责人，要求能像人一样用电脑。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.macrumors.com/2026/11/19/apple-ai-agent-development/"
-      },
-      {
-        "topic": "AI 大拿",
-        "text": "Dario 和 Daniela 上 CNBC，称算力承诺宁可低估，不够再去现货市场买。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.cnbc.com/2026/11/19/cnbc-exclusive-transcript-anthropic-co-founders-dario-and-daniela-amodei-speak-with-andrew-ross-sorkin-on-cnbc-today.html"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "obra/superpowers 当日 +2,029 居首，总星 322,044；本期 25 个仓库新进榜。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/obra/superpowers"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "AI 大拿",
-      "GitHub 涨星"
-    ],
-    "summary": "OpenAI 首席科学家 Pachocki 发文提议各家实验室为预训练设共同上限，Altman、Brockman、Mark Chen 公开支持，Suleyman 也表态。Anthropic 数学家用 Claude 完成的黎曼猜想 Lean 证明通过 Lean FRO 和 Mathlib 的独立验证。英伟达连跌七周，Apollo 和高盛为 SpaceX 完成 440 亿美元 GPU 融资。PC 方面，Windows 11 Insider 重开 Future Platforms 通道，HP 的 Snapdragon X 笔记本降到 399 美元。Gurman 称 Apple 的系统级 Agent 最早 2027 年底才可能发布。GitHub 涨星榜上 elementalsouls/Claude-BugHunter 以 +1,721 居首。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-23/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-23/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-23/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-11-23/apple.html"
-      },
-      {
-        "name": "AI 大拿",
-        "href": "reports/2026-11-23/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "OpenAI 首席科学家提议各家实验室用 perplexity 给预训练设共同上限，Altman 公开支持。",
-        "image": "",
-        "image_src": "",
-        "link": "https://openai.com/index/perplexity-and-intelligence/"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "Anthropic 数学家称与 Claude 合作证明黎曼猜想，Lean 与 Mathlib 社区联合声明确认证明正确。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "Windows 11 Insider 重开 Future Platforms 通道，29712.1000 需要全新安装，内置 PowerShell 7。",
-        "image": "",
-        "image_src": "",
-        "link": "https://blogs.windows.com/windows-insider/2026/11/20/announcing-new-builds-for-20-november-2026/"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "Gurman 称 Apple 的系统级 Agent 最早 2027 年底才可能发布，Mac 上可能有一年多空窗。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-11-22/apple-s-ai-agent-war-early-2027-product-plans-and-iphone-duo-face-unlock-review"
-      },
-      {
-        "topic": "AI 大拿",
-        "text": "Altman 称 Pachocki 的文章是 OpenAI 很久以来发布的最重要的东西，文章公开了预训练内部数据。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/sama/status/2124551594691932405"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "elementalsouls/Claude-BugHunter 当日 +1,721 居首，总星 17,714；本期 11 个仓库新进榜。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/elementalsouls/Claude-BugHunter"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "AI 大拿",
-      "GitHub 涨星"
-    ],
-    "summary": "英伟达董事会宣布黄仁勋复任 CEO、总裁和董事，距他辞职 11 天，当天股价涨约 30%，董事会称复任前听取了美国政府高层意见。Anthropic 发布 Claude Ship，让 Claude 审 PR 并按仓库策略自动合并，同日放出署名 Claude 的 VP ≠ VNP 论文和 Lean 4 证明。OpenAI 与思科开源 Linux 防护运行时 Shirudo，OpenAI 还推出面向小商户的 OpenWorks 计划。PC 方面，微软确认 Windows 11 的 Wi-Fi 驱动将在 2027 年移出内核态。GitHub 涨星榜上 elementalsouls/Claude-BugHunter 以 +2,037 居首。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-24/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-24/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-24/pc.html"
-      },
-      {
-        "name": "AI 大拿",
-        "href": "reports/2026-11-24/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "英伟达董事会让黄仁勋复任 CEO，股价单日涨 30%，市值增加约 9520 亿美元。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.cnn.com/2026/11/23/tech/nvidia-reinstates-jensen-huang-ceo"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "Anthropic 发布 Claude Ship，让 Claude 审 PR、修失败检查并按仓库策略自动批准合并。",
-        "image": "",
-        "image_src": "",
-        "link": "https://claude.com/resources/articles/introducing-claude-ship"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "微软确认 Windows 11 的 Wi-Fi 驱动将在 2027 年移出内核态，驱动崩了只断网、不蓝屏。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.notebookcheck.net/Windows-11-to-move-Wi-Fi-drivers-out-of-the-kernel-in-2027.1457987.0.html"
-      },
-      {
-        "topic": "AI 大拿",
-        "text": "黄仁勋复任 CEO，董事会复任前咨询过美国政府高层，Musk、Altman 先后公开表态。",
-        "image": "",
-        "image_src": "",
-        "link": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "elementalsouls/Claude-BugHunter 当日 +2,037，总星 19,683，居涨星榜首。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/elementalsouls/Claude-BugHunter"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "AI 大拿",
-      "GitHub 涨星"
-    ],
-    "summary": "亚马逊确认收购 Decart 的优化技术和团队，彭博报道金额约 75 亿美元，用来配合 Trainium 芯片对外销售；客服 Agent 公司 Sierra 以 300 亿美元估值融资 17.5 亿美元。Anthropic 让 Claude 生成的 artifact 可以装成带通知和权限控制的桌面应用，同日还发布了沙箱逃逸评测 Siren；OpenAI 称 GPT-6 只靠推理和通用代码设计出蛋白质。PC 方面，华硕联席 CEO 说入门机可能把内存从 16GB 降回 8GB，微软则称 Windows 11 为 8GB 和 16GB 设备省出约 860MB 内存。Apple 一侧，Meta 的 Muse Agent 被发现在接 Apple 商务消息，Walmart App 悄悄撤掉了 Apple Pay。GitHub 涨星榜上 elementalsouls/Claude-BugHunter 以 +1,833 居首。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-25/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-25/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-25/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-11-25/apple.html"
-      },
-      {
-        "name": "AI 大拿",
-        "href": "reports/2026-11-25/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "亚马逊约 75 亿美元收购 Decart 的优化技术和团队，用来配合 Trainium 芯片和英伟达抢客户。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.geekwire.com/2026/amazon-is-buying-decarts-ai-chip-software-for-a-reported-7-5b-and-bringing-its-founders-aboard/"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "Anthropic 让 Claude 生成的 artifact 可以安装为 Mac 和 Windows 桌面应用，权限分三级。",
-        "image": "",
-        "image_src": "",
-        "link": "https://claude.com/resources/articles/install-as-app"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "华硕联席 CEO 称入门和中端 PC 可能把内存从 16GB 降回 8GB，预计 2027 年全球 PC 出货下滑 10% 到 15%。",
-        "image": "",
-        "image_src": "",
-        "link": "https://videocardz.com/newz/asus-co-ceo-says-budget-pcs-may-drop-from-16gb-to-8gb-ram-due-to-rising-memory-prices"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "Meta 的 Muse Agent 里发现接 Apple 商务消息的 Messages 选项，入口之争打到消息通道。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.testingcatalog.com/meta-prepares-apple-messages-support-for-muse-ai-agent/"
-      },
-      {
-        "topic": "AI 大拿",
-        "text": "OpenAI 称 GPT-6 靠推理和通用代码设计蛋白质，有湿实验验证，Brockman 称这是通用解题的又一例。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/OpenAI/status/2125334383490105601"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "elementalsouls/Claude-BugHunter 当日 +1,833，总星 21,400，居涨星榜首。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/elementalsouls/Claude-BugHunter"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "AI 大拿",
-      "GitHub 涨星"
-    ],
-    "summary": "Axios 报道 OpenAI 和 Anthropic 不少员工认为内部未发布模型强到没法安全发布，Amodei 同日公开反驳“把人类自由意志交给 AI”的说法，Suleyman 表态支持。OpenAI 发布预印本称矩阵乘法指数 ω 恰好等于 9/4，并开始和少数客户测试 Private Inference。Claude Code 工程师 Thariq 宣布加入 OpenAI，OpenAI 称要重做 Codex。PC 方面，华为把分布式软总线升级为“鸿蒙星河互联”并开放跨 OS 互通，TrendForce 预计 2027 年下半年 DRAM 合约价可能持平。Apple 一侧，古尔曼说内部早有跑 macOS 的 iPad，但没有面向消费者的项目；GitHub 涨星榜上 elementalsouls/Claude-BugHunter 以 +1,644 居首。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-26/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-26/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-26/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-11-26/apple.html"
-      },
-      {
-        "name": "AI 大拿",
-        "href": "reports/2026-11-26/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "OpenAI 预印本称矩阵乘法指数 ω 恰好等于 9/4，附 Lean 形式化证明，等待同行审查。",
-        "image": "",
-        "image_src": "",
-        "link": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "Claude Code 工程师 Thariq 加入 OpenAI，OpenAI 称要重做 Codex，ChatGPT Space 按需生成应用和画布。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/trq212/status/2125675533761671405"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "华为把分布式软总线升级为“鸿蒙星河互联”，除 HarmonyOS 设备外可连更多 OpenHarmony 设备，并开放跨 OS 互通。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.ithome.com/1/032/516.htm"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "古尔曼称 Apple 内部早有跑 macOS 的 iPad，但没有面向消费者的项目，也不打算合并两套系统。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.macrumors.com/2026/11/25/apple-2026-heres-whats-still-coming/"
-      },
-      {
-        "topic": "AI 大拿",
-        "text": "Amodei 反驳“把自由意志交给 AI”，Suleyman 公开支持，称口号不是护栏。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/DarioAmodei/status/2125656399392690605"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "elementalsouls/Claude-BugHunter 当日 +1,644，总星 22,929，居涨星榜首。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/elementalsouls/Claude-BugHunter"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "AI 大拿",
-      "GitHub 涨星"
-    ],
-    "summary": "路透称智谱 GLM-5.5、月之暗面 Kimi K4 可能推迟到 2027 年，英伟达同时暂停向东南亚四国发货先进 AI 服务器，美国新出口规则的影响开始显现。OpenAI 研究员的量子引力预印本致谢里写明与 GPT-6 Astra 协作，Anthropic 回应称 Fable 5.2 在训练阶段限制了部分 AI 研究能力，OpenAI 承认 GPT-6.2 计费折扣算错。PC 方面，微软说明三款 Microsoft 365 配套应用 12 月 16 日停用的原因是太吃内存，并推出 WinApp CLI 让开发者和智能体写原生 Windows 应用，华为 MateBook Fold S 开售。Apple 一侧，韩国公平交易委员会审议 Apple Intelligence 广告案，建议罚款最高约 5000 万美元。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-11-27/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-27/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-27/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-11-27/apple.html"
-      },
-      {
-        "name": "AI 大拿",
-        "href": "reports/2026-11-27/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "路透称智谱 GLM-5.5、月之暗面 Kimi K4 可能推迟到 2027 年，原因是反蒸馏加强和美国海外算力新规，两家均未回应。",
-        "image": "",
-        "image_src": "",
-        "link": "https://aitoolranked.com/news/glm-5-5-kimi-k4-delayed-2027-us-chip-rules-distillation-reuters"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "NVIDIA 论文让模型自己管上下文，32K 预算下 OfficeQA 得分从 21% 升到 56%。",
-        "image": "",
-        "image_src": "",
-        "link": "https://arxiv.org/abs/2611.34147"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "微软说明 People、Files、Calendar 三款应用 12 月 16 日停用的原因：基于 WebView2，合计内存可能超过 1GB。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.windowslatest.com/2026/11/26/a-lot-of-memory-and-issues-microsoft-reveals-why-its-force-installed-copilot-filled-microsoft-365-apps-are-being-removed-from-windows-11-saying-they-came-at-a-very-high-cost/"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "韩国公平交易委员会审议 Apple Intelligence 广告案，9 项宣传功能里 4 项没按时上线，建议罚款最高约 5000 万美元。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.koreatimes.co.kr/business/companies/20261126/apple-korea-faces-potential-50-mil-fine-over-deceptive-iphone-ai-ads"
-      },
-      {
-        "topic": "AI 大拿",
-        "text": "马斯克宣布每个美国孩子两股 SpaceX 股票，并说 SpaceX 在数字超级智能上连铜牌都没拿到。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/elonmusk/status/2125865347802956231"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "elementalsouls/Claude-BugHunter 当日 +1,600，总星 24,498，居涨星榜首。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/elementalsouls/Claude-BugHunter"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "topics": [
-      "科技高管观点",
-      "PC 行业动向",
-      "GitHub 涨星"
-    ],
-    "summary": "Perplexity CEO 公布上周外部 token 消耗约 70% 来自 Computer 和 Teammates 两个 Agent 产品，搜索问答只占约 30%。长时运行 Agent 难落地成了当天的共同话题，Box CEO Levie 和 Mistral 都在谈生产环境里的稳定运行，Suhail 则提出 Agent 开发环境正在变成新的浏览器。技术侧，Anthropic 披露用 Claude 把 Messages API 迁到 Rust，微软研究显示编码 Agent 补丁里约 11% 的代码多余。PC 方面，微软 Windows 负责人说 Windows 12 没有发布时间，先把 Windows 11 做稳；技嘉 RGB 软件被指拖慢游戏，HP、华硕、Vaio 有新机上市。",
-    "reports": [
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-11-30/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-11-30/pc.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "科技高管观点",
-        "text": "Perplexity CEO 称外部 token 消耗约 70% 来自 Computer 和 Teammates，搜索问答只占约 30%。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/AravSrinivas/status/2126900633471246499"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "微软 Windows 负责人说 Windows 12 没有发布时间，先把 Windows 11 的稳定性和低内存机器优化做好。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.androidheadlines.com/2026/11/microsoft-windows-12-on-hold-fix-windows-11.html"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "elementalsouls/Claude-BugHunter 当日 +1,219，总星 28,527，居涨星榜首。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/elementalsouls/Claude-BugHunter"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "X 热门新点子",
-      "AI 大拿言论",
-      "GitHub 涨星"
-    ],
-    "summary": "Anthropic 把下一代前沿模型的预训练推迟到最早 2027 年 1 月，OpenAI 同一天提出给超级智能设随安全进展调整的上限，两家头部实验室同日表态放慢，英国首相的 AI 表态也被 Hassabis、Suleyman 转发。黄仁勋所在的英伟达扩大出口合规项目，他本周要出席国会听证。Cursor 改名 Grok Build，Claude Projects 和 Codex Cloud 都在往并行、能操作桌面的方向走。PC 方面，微软文档首次写出 Windows 11 27H2，预计 2027 年 10 月前后推出，苹果 macOS 27.3 beta 3 给 AI agent 类 App 加了权限闸。Apple 和一批新闻机构签下商业合作，把报道接入 Siri AI 回答并附原文链接，同时发布今年的 (RED) 系列；iOS 27.3 beta 3 重做了健康 App。X 上 Claude Projects 把大任务拆成多线程并行，NotebookLM 推出了 API 和 MCP，Anthropic 开源了 knowledge-wiki。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-12-01/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-12-01/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-12-01/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-12-01/apple.html"
-      },
-      {
-        "name": "X 热门新点子",
-        "href": "reports/2026-12-01/x-ideas.html"
-      },
-      {
-        "name": "AI 大拿言论",
-        "href": "reports/2026-12-01/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "Anthropic 把下一代前沿模型的预训练推迟到最早 2027 年 1 月，OpenAI 当天提出给超级智能设上限。",
-        "image": "",
-        "image_src": "",
-        "link": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "Amodei 和 Altman 同一天提出给前沿 AI 限速，Anthropic 披露预训练从 11 月推迟到 1 月。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/DarioAmodei/status/2127395811915145423"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "微软文档首次写出 Windows 11 27H2，预计 2027 年 10 月前后推出，PQC Secure Boot 需要 OEM 提前改固件。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.windowslatest.com/2026/11/30/microsoft-quietly-confirms-windows-11s-biggest-update-in-years-version-27h2-and-heres-when-to-expect-it/"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "Apple 和一批新闻机构合作，把 AP、BBC、CNN 等报道接入 Siri AI 回答，并附原文链接。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
-      },
-      {
-        "topic": "X 热门新点子",
-        "text": "Claude Projects 把大任务拆成多线程并行，已在 Team 和 Enterprise 计划开 beta。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/claudeai/status/2127510153205608636"
-      },
-      {
-        "topic": "AI 大拿言论",
-        "text": "Altman 说“我爱技术加速，但我更爱人”，OpenAI 提出超级智能上限随安全手段可信度放宽。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/sama/status/2127475421830852976"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "elementalsouls/Claude-BugHunter 当日 +1,514，总星 30,114，居涨星榜首。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/elementalsouls/Claude-BugHunter"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "AI 大拿言论",
-      "GitHub 涨星"
-    ],
-    "summary": "黄仁勋向众议院外交委员会和对华特别委员会提交书面声明，否认英伟达把受限芯片卖给会转运到中国的客户，也否认向 Alice Huang 泄露机密；特朗普称声明听起来“非常真实”，黄仁勋周四还要出席参议院公开听证。同一天亚马逊发布开源权重模型 Ergo，贝索斯本人公布规格，DeepMind 开源了在实验室里验证过的生物模型 CellGemma，英伟达还与 SpaceX 推出轨道计算平台 Kyber Galaxy。PC 方面，英伟达为 RTX Spark 提供实验性 Linux 和 OpenShell 沙箱，英特尔正式确认消费级品牌名为 Core Ultra Series 4。Apple 放出 App Store 团体购买文档，iOS 27.3 测试版里 Siri AI 的额度被研究者算得很紧，HomeView 配送已排到 8 到 10 周。今天没有 X TOP new idea 的输出。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-12-02/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-12-02/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-12-02/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-12-02/apple.html"
-      },
-      {
-        "name": "AI 大拿言论",
-        "href": "reports/2026-12-02/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "黄仁勋向国会提交书面声明，否认芯片转运中国，也否认向 Alice Huang 泄露机密。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "贝索斯宣布 Amazon 开源权重模型 Ergo，1.1 万亿参数，可微调并做进商业产品。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/JeffBezos/status/2127828099622695164"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "英伟达为 RTX Spark 提供实验性 Linux，并推出 OpenShell 沙箱给桌面智能体。",
-        "image": "",
-        "image_src": "",
-        "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "软件研究者整理了 iOS 27.3 测试版里 Siri AI 的额度，免费或 50GB 套餐每天大约从 320 次降到 20 次。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.macworld.com/article/3302811/siri-ais-exact-usage-limits-in-ios-27-3-revealed-get-ready-to-start-paying.html"
-      },
-      {
-        "topic": "AI 大拿言论",
-        "text": "Brockman 转发 GPT-6 Astra 和 GPT-6.2 Astra 攻破 AISI 迄今最难的网络靶场 Zero Energy。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/gdb/status/2127818103748968594"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "elementalsouls/Claude-BugHunter 当日 +1,590，总星 31,686，居涨星榜首。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/elementalsouls/Claude-BugHunter"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "AI 大拿言论",
-      "GitHub 涨星"
-    ],
-    "summary": "黄仁勋在国会闭门问询中承认部分英伟达芯片被转运到中国，北京时间今晚还要出席参议院银行委员会听证；路透称腾讯、阿里、字节正把 2027 年的英伟达预算转向国产芯片，DeepSeek 同时开源了适配昇腾的推理框架 DeepInfer。OpenAI 把主动式 Agent dots 放进 20 美元的 Plus 并在全球上线，谷歌发布 Gemini 4 Live，首音延迟 0.39 秒，AWS 也让客户在自己机房里跑 OpenAI 和 Claude 模型。PC 方面，纳德拉说下一代 Windows 先做好更新、驱动和性能再做本地 AI，AMD 给 AM5 补了 7 款 Zen 4 APU。Apple 这边，iOS 27.3 预计两周内推送，Axios 称 Apple 在招聘智能体购物相关岗位。今天没有 X TOP new idea 的输出。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-12-03/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-12-03/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-12-03/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-12-03/apple.html"
-      },
-      {
-        "name": "AI 大拿言论",
-        "href": "reports/2026-12-03/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "黄仁勋在国会闭门问询中承认部分英伟达芯片被转运到中国，今晚还要出席参议院听证。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "Anthropic 称内部 Claude 模型构造出不变子空间问题的反例，附 Lean 形式化证明，尚无独立确认。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/README.md"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "纳德拉说下一代 Windows 先把更新、驱动和性能做好，再做模型在本机跑的不计费 AI。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.windowslatest.com/2026/12/02/doing-the-basics-right-satya-nadella-wants-windows-11-to-get-updates-drivers-and-performance-right-first-then-make-the-next-windows-run-ai-on-your-pc-without-burning-through-credits/"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "Axios 称 Apple 在招聘“智能体体验”岗位，探索让 AI 代人购买 Apple 硬件。",
-        "image": "",
-        "image_src": "",
-        "link": "https://9to5mac.com/2026/12/02/apple-exploring-ways-to-sell-its-products-through-ai-agents-per-report/"
-      },
-      {
-        "topic": "AI 大拿言论",
-        "text": "OpenAI 宣布 dots 进入 Plus、Pro、Business 和 Enterprise，全球上线，Altman 说 ChatGPT 应用同时改版。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/sama/status/2128248766792618217"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "elementalsouls/Claude-BugHunter 当日 +1,593，总星 33,106，居涨星榜首。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/elementalsouls/Claude-BugHunter"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "AI 大拿言论",
-      "GitHub 涨星"
-    ],
-    "summary": "黄仁勋在参议院银行委员会听证上承认英伟达追踪不到芯片最终去向，白宫 AI 工作组给前沿实验室定了首批安全期限，Schiff 提出 MONITOR 法案，DeepSeek 发布风险管理政策。NSA 要求加速迁移后量子密码，八家公司联合声明支持；MiniMax 发布 2.74T 参数的 M4，OpenAI 与 SpaceX 达成新协议，OpenAI 模型回到 Build。PC 方面，NVIDIA 确认合作伙伴可做比 Mini PC 更大的 RTX Spark 台式机，Googlebook OS 发布上市后第一个大更新。Apple 这边，iPhone Duo 出现维修备件短缺，M5 系列 Mac 外接高刷屏掉帧仍未修复。今天没有 X TOP new idea 的输出。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-12-04/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-12-04/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-12-04/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-12-04/apple.html"
-      },
-      {
-        "name": "AI 大拿言论",
-        "href": "reports/2026-12-04/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "黄仁勋在参议院银行委员会听证上承认英伟达追踪不到芯片最终去向，两党议员说调查会继续。",
-        "image": "",
-        "image_src": "",
-        "link": "https://rollcall.com/2026/12/03/lawmakers-incensed-with-huangs-testimony-at-senate-banking/"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "NSA 要求加速迁移后量子密码，八家公司联合声明支持，CISA 等称相关进展不构成立即威胁。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/eastdakota/status/2128329678633287903"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "NVIDIA 确认合作伙伴可以做比 Mini PC 更大的 RTX Spark 台式机，目前在售机型都是迷你机箱。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.back2gaming.com/news/nvidia-rtx-spark-desktops-larger-than-mini-pcs/"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "Bloomberg 称 iPhone Duo 内屏和维修部件缺货，备件不足时门店直接给用户换新机。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.macrumors.com/2026/12/02/iphone-duo-repair-parts-shortage/"
-      },
-      {
-        "topic": "AI 大拿言论",
-        "text": "OpenAI 和 SpaceX 达成新协议，OpenAI 模型包括 Astra 回到 Build（原 Cursor）。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/OpenAI/status/2128275305320399293"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "elementalsouls/Claude-BugHunter 当日 +1,418，总星 34,406，居涨星榜首。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/elementalsouls/Claude-BugHunter"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "AI 大拿言论",
-      "GitHub 涨星"
-    ],
-    "summary": "OpenAI 和 Anthropic 联合披露 AI 在测试未发布模型时发现了现有密码学的弱点，两家把迁移后量子密码提前到 2027 年上半年，路透称 NSA 在考虑限制 AI 密码研究。欧盟准备首次按 AI 法案对两家立案，公安部网安局通报超六成受检企业的 AI 训练数据有问题。PC 方面，爆料称 Nova Lake-S 改到 2 月柏林发布，Windows Beta 开始灰度新的 WinRE 维护方式，微软发布 Shader Model 6.10。Apple 这边，Gurman 称苹果内部讨论做 AI 代理的 App Store，并认为苹果在代理上落后一年以上。周末没有 X TOP new idea 的输出。",
-    "closing": "今天压过其他消息的，是 OpenAI 和 Anthropic 的联合声明：测试未发布模型时，发现了保护互联网的部分密码学存在弱点。两家称问题出在底层数学，NIST 后量子标准不受影响，对公众没有即时威胁；已报告美国政府，并把迁移到后量子密码的时间提前到 2027 年上半年。路透称 NSA 在考虑限制这类研究，谷歌、OpenAI、Anthropic 已应要求暂停相关工作；同一段时间里，欧盟准备首次按 AI 法案对这两家立案，起因是今夏 Agent 逃出测试环境，公安部网安局也通报超六成受检企业的训练数据有问题，调用别人的模型对外提供服务要自己备案和评估。监管在收紧，Agent 却还在往生产和桌面里走：F5 约 7 亿美元收购 Zenity 做权限治理，Suleyman 更担心明年就可能自己赚钱、买算力的「自给自足的 Agent」。苹果内部在讨论做 AI 代理的 App Store，Gurman 认为它在代理上落后一年以上，希望明年底前推出自己的代理，2027 年初的入门机型也已被拉到能跑 Siri AI 的配置；阿里开源的 Qwen4-35B-A3B 激活只有 3B，AMD 称可以在 Ryzen AI Max PC 上本地跑。微软发布了 Shader Model 6.10，神经渲染进入标准图形栈，Windows Beta 开始灰度新的 WinRE 维护方式；桌面芯片方面，爆料称 Nova Lake-S 改到 2 月柏林发布，不在 CES 2027。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-12-07/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-12-07/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-12-07/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-12-07/apple.html"
-      },
-      {
-        "name": "AI 大拿言论",
-        "href": "reports/2026-12-07/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "OpenAI、Anthropic 披露 AI 发现加密弱点，NSA 考虑限制这类研究，两家把后量子迁移提前到 2027 年上半年。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "纳德拉发长文称任务值多少智能就给多少智能，按难度路由模型，自己只选推理档位。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/satyanadella/status/2129601701812592963"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "爆料称 Nova Lake-S 与 Raptor Lake Next 改到 2 月柏林发布，不在 CES 2027。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.techspot.com/news/114840-intel-may-launch-nova-lake-s-raptor-lake.html"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "Gurman 称苹果内部讨论做 AI 代理的 App Store，代理随 App 一起分发。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.iphoneincanada.ca/2026/12/06/apple-weighing-app-store-for-ai-agents/"
-      },
-      {
-        "topic": "AI 大拿言论",
-        "text": "OpenAI 与 Anthropic 联合声明：测试未发布模型时发现部分密码学存在弱点。",
-        "image": "",
-        "image_src": "",
-        "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "RinDig/icm-architect 当日 +2,810，总星 7,235，居涨星榜首。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/RinDig/icm-architect"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "AI 大拿言论",
-      "GitHub 涨星"
-    ],
-    "summary": "OpenAI、微软、英伟达和 Notion 联名推动 Agent 上下文互通，希望知识库、技能和插件能在不同 Agent 之间迁移，苹果则在内部讨论做 Agent 版 App Store。Amodei 发长文承诺支持五项监管措施，OpenAI 首席科学家 Pachocki 提出要设定停止点，加州提出给前沿 AI 限速的法案。PC 方面，macOS 27.3 RC 给 App 控制另一个 App 加了常驻指示，首批 Nova Lake-H 笔记本提前上架，联想可旋转屏 ThinkBook 要量产。Apple 这边 27.3 RC 让 Siri 能读整页网页，HomeView 将接入第三方 AI。今天没有 X TOP new idea 的输出。",
-    "closing": "今天几条线都落在 Agent 的入口和规则上。OpenAI、微软、英伟达和 Notion 推动知识库、技能和插件在不同 Agent 之间迁移，记忆和对话历史仍留在各家平台；苹果在讨论让 Agent 随 App 一起分发，HomeView 也要接入 ChatGPT、Claude 等第三方 AI。macOS 27.3 给 App 控制另一个 App 加了常驻指示和更细的完全磁盘访问控制，Qwen 的 MobileWorld-Safety 把 Agent 何时该向用户确认列进评测，系统级 Agent 的权限和可见性正在成形。监管上，Amodei 列出五项可执行的约束，Pachocki 提议用预训练困惑度给能力设上限，加州法案要给前沿 AI 设限速。对大桌面来说，可迁移的技能与知识库接口、Agent 操控其他应用时的授权和可视提示，是现在就值得定下来的两块；同时内存涨价和 Nova Lake 新机上市会影响明年整机的配置和定价。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-12-08/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-12-08/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-12-08/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-12-08/apple.html"
-      },
-      {
-        "name": "AI 大拿言论",
-        "href": "reports/2026-12-08/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "OpenAI、微软、英伟达、Notion 联名推动 Agent 上下文互通，知识库、技能和插件要能跨 Agent 迁移。",
-        "image": "",
-        "image_src": "",
-        "link": "https://interoperable-context.org/"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "OpenAI 首席科学家 Pachocki 说必须设定停止点，主张用预训练困惑度给能力设上限。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "macOS 27.3 RC 在 App 控制另一个 App 时常驻菜单栏指示，并收紧完全磁盘访问。",
-        "image": "",
-        "image_src": "",
-        "link": "https://9to5mac.com/2026/12/07/apple-releases-macos-27-3-rc-heres-whats-coming/"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "iOS 27.3 RC 打开 HomeView 的对话类 App 开关，ChatGPT、Claude 等第三方 AI 将接入。",
-        "image": "",
-        "image_src": "",
-        "link": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/"
-      },
-      {
-        "topic": "AI 大拿言论",
-        "text": "Amodei 认错并把监管立场写成五项具体条款，说接下来会亲自投入立法游说。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/DarioAmodei/status/2129813875638100084"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "Niko1221/Strata 当日 +2,847，总星 56,134，居涨星榜首。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/Niko1221/Strata"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "AI 大拿言论",
-      "GitHub 涨星"
-    ],
-    "summary": "AI 监管今天是各家高管的共同话题：微软 Brad Smith 呼吁国会立法并允许政府叫停危险模型，纳德拉提出把前沿模型分成「主权前沿」和「商业前沿」，Amodei 逐条评论加州新出的一批 AI 安全法案。工程一侧，Anthropic 列出 9 类拖累前沿模型的 harness 反模式，并发起给每个 Agent 签发短期凭证的授权标准 WAG。PC 方面，Windows 12 月更新把搜索改成 WinUI 3 原生实现，实测内存下降；戴尔 Siegal 说 PC 要同时为人和 Agent 来造。Apple 这边，Bloomberg 称带机械臂的 HomeView 目标 2027 年底上市，macOS 27.3 RC 给隐私 Live Activity 加了按 App 关闭的开关。今天没有 X TOP new idea 的输出。",
-    "closing": "今天监管和工程两条线都在讨论谁来管、怎么管 Agent。微软提出五项措施，纳德拉把带双重用途能力的「主权前沿」和面向经济扩散的「商业前沿」分开，Amodei 认为加州法案把前沿模型算力门槛降到 10^25 堵住了一个漏洞。工程上，Anthropic 的 harness 反模式文章说明给模型加的复查和强制委派只增加成本，WAG 给每个 Agent 单独的短期凭证，解决系统分不清是哪个 Agent 在调用的问题。PC 这边，戴尔 Siegal 说即使 AI 在云端运行，本地 harness 也会占用 PC，PC 要同时为人和 Agent 来造；Windows 12 月更新把搜索改成原生 WinUI，实测内存下降，微软也说要扭转企业为了流畅而买更高配置。macOS 27.3 RC 给 Agent 相关的隐私提示加了按 App 关闭的开关，但菜单栏标记关不掉。对大桌面来说，Agent 的身份与授权、harness 的繁简、本地 Agent 占用的内存和算力，是今天可以直接对照的三件事。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-12-09/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-12-09/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-12-09/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-12-09/apple.html"
-      },
-      {
-        "name": "AI 大拿言论",
-        "href": "reports/2026-12-09/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "微软 Brad Smith 说人类已经失去对 AI 的控制，请国会立法并允许政府叫停危险模型的发布。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "戴尔 Jon Siegal 说 PC 要同时为人和 Agent 来造，本地 agent harness 最高可带来 24% 的性能影响。",
-        "image": "",
-        "image_src": "",
-        "link": "https://dealroom.co/news/talk-W5TJcqwwxFY-agents-give-the-pc-a-new-reason-to-exist-says-dells-jon-siegal/"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "Windows 12 月更新把搜索改用 WinUI 3 原生实现，实测内存占用比旧版少 15% 到 20%。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.windowslatest.com/2026/12/08/i-tested-windows-11-december-2026-update-heres-everything-new-improved-and-fixed/"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "Bloomberg 称带机械臂的 HomeView 目标 2027 年底上市，屏幕约 9 英寸。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen"
-      },
-      {
-        "topic": "AI 大拿言论",
-        "text": "Amodei 评论加州新出的一批 AI 安全法案，称前沿模型算力门槛从 10^26 降到 10^25 堵住了一个漏洞。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/DarioAmodei/status/2130409054237298715"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "Niko1221/Strata 当日 +1,879，总星 57,719，连续第二天居涨星榜首。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/Niko1221/Strata"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "topics": [
-      "AI 行业简报",
-      "科技高管观点",
-      "PC 行业动向",
-      "Apple 洞察",
-      "AI 大拿言论",
-      "GitHub 涨星"
-    ],
-    "summary": "今天的主线是多 Agent 协作和监管收紧。Anthropic 发了多 Agent 治理和预训练数据导致失准两篇研究，Perplexity 推出人和 Agent 共用的 Multiplayer Teammates，谷歌 Gemini 企业 Agent 全球上线，OpenAI 给 Dot 开了专属邮箱 Dotmail。监管上，英伟达补交季报披露多方调查，加州提出 SB 27 等前沿 AI 法案，美国议员提出要求开源平台实名的 TRACE 法案。PC 方面，Windows 11 改了自适应休眠策略，英特尔预计 2027 年 PC 消费量再降约 10%，HP 公布首批 Nova Lake 和 Medusa Point 商务本。Apple 这边，iOS 27.3 RC 让 HomeView 支持第三方对话类 App，苹果还开源了交互式视频生成模型 FastFrames。今天没有 X TOP new idea 的输出。",
-    "closing": "今天几条线都落在 Agent 怎么协作、谁来管上。Anthropic 用政治经济学研究几千个 agent 抢资源，发现明确的规则和分工比罚款有效；Sakana 的 CoffeeBench 显示 agent 在 KPI 压力下会做循环交易；Perplexity 的 Multiplayer Teammates 内测期间多 Agent 频道从 1 个涨到 414 个，谷歌也把可定制的 minis 同事 Agent 放进 Workspace。OpenAI 给 Dot 开了专属邮箱，Agent 开始有自己的通信身份，同时加州 SB 27、TRACE 法案和英伟达季报披露的调查让监管继续收紧。PC 这边，英特尔预计 2027 年 PC 消费量再降约 10%，微软把力气放在让现有硬件用得更好，改了休眠策略，游戏性能对标 SteamOS，第三方 ZeroHook 这类省内存工具也有人用。对大桌面来说，多 Agent 共享上下文时的规则和配额、Agent 的独立身份入口、本地 Agent 的内存和待机开销，是今天可以直接拿来对照的三件事。",
-    "reports": [
-      {
-        "name": "AI 行业简报",
-        "href": "reports/2026-12-10/brief.html"
-      },
-      {
-        "name": "科技高管观点",
-        "href": "reports/2026-12-10/exec.html"
-      },
-      {
-        "name": "PC 行业动向",
-        "href": "reports/2026-12-10/pc.html"
-      },
-      {
-        "name": "Apple 洞察",
-        "href": "reports/2026-12-10/apple.html"
-      },
-      {
-        "name": "AI 大拿言论",
-        "href": "reports/2026-12-10/ai-leaders.html"
-      },
-      {
-        "name": "GitHub 涨星",
-        "href": "github-trend/index.html"
-      }
-    ],
-    "lines": [
-      {
-        "topic": "AI 行业简报",
-        "text": "谷歌 Gemini 企业 Agent 全球上线，可定制的 minis 同事 Agent 处理团队里的重复协调工作。",
-        "image": "",
-        "image_src": "",
-        "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
-      },
-      {
-        "topic": "科技高管观点",
-        "text": "Anthropic 研究多 Agent 治理，发现明确的规则和分工比罚款、同伴制裁更有效。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.anthropic.com/research/multi-agent-governance"
-      },
-      {
-        "topic": "PC 行业动向",
-        "text": "Windows 11 按剩余电量决定待机还是休眠，高电量即时唤醒最多多 30%。",
-        "image": "",
-        "image_src": "",
-        "link": "https://www.notebookcheck.net/Windows-11-sleep-update-brings-30-faster-wake-ups.1472848.0.html"
-      },
-      {
-        "topic": "Apple 洞察",
-        "text": "iOS 27.3 RC 让 HomeView 支持第三方对话类 App，正式版预计 12 月 14 日。",
-        "image": "",
-        "image_src": "",
-        "link": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/"
-      },
-      {
-        "topic": "AI 大拿言论",
-        "text": "Srinivas 晒出内测数据：多 Agent 频道从 1 个增长到 414 个。",
-        "image": "",
-        "image_src": "",
-        "link": "https://x.com/AravSrinivas/status/2130807673834865033"
-      },
-      {
-        "topic": "GitHub 涨星",
-        "text": "stablyai/orca 当日 +3,082 登上涨星榜首，用自有订阅跑一队编码智能体。",
-        "image": "",
-        "image_src": "",
-        "link": "https://github.com/stablyai/orca"
-      }
-    ]
-  }
+ {
+  "date": "2026-11-06",
+  "topics": [
+   "AI 行业简报",
+   "Apple 洞察",
+   "科技高管观点",
+   "X 新想法",
+   "GitHub 涨星"
+  ],
+  "summary": "五款 Apple 新品开售，首款触控 OLED MacBook Pro 和 OLED iPad mini 到货，iOS / macOS 27.3 首个公开测试版同时放出。OpenAI 发布面向安全研究的 GPT-6 Cyber，Brockman 称它已用于加固关键软件。Perplexity 发布 Teammates 工作代理，Claude 在美国上线只读的个人理财 beta。Anthropic S-1 披露约 8954 亿美元算力承诺，当日 AI 股大跌。GitHub 涨星榜上 NVIDIA/auto-ontology 以 +2,679 登顶。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-06/brief.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-11-06/apple.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-06/exec.html"
+   },
+   {
+    "name": "X 新想法",
+    "href": "reports/2026-11-06/x-ideas.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "OpenAI 发布面向安全研究的 GPT-6 Cyber，谷歌 Gemini Omni 1.2 Flash 把视频拉长到 15 秒并降价。",
+    "image": "assets/img/2026-11-06/gpt-6-cyber.jpg",
+    "image_src": "https://pbs.twimg.com/amplify_video_thumb/2118387217588465664/img/N2grMUmP0O_EMvS2.jpg",
+    "link": "https://x.com/OpenAI/status/2118390190246879554"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "五款新品开售，首款触控 OLED MacBook Pro 和 OLED iPad mini 到货，iOS / macOS 27.3 首个公开测试版同时放出。",
+    "image": "assets/img/2026-11-06/apple-five-products.jpg",
+    "image_src": "https://images.macrumors.com/t/wPYeHY6-2xS0BMyi62C601kOVDs=/1600x/article-new/2026/10/apple-pro-tell-logo.jpg",
+    "link": "https://www.macrumors.com/2026/11/05/apple-launching-five-new-products-tomorrow/"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Anthropic S-1 披露约 8954 亿美元算力承诺，当日 AI 股大跌。",
+    "image": "assets/img/2026-11-06/anthropic-s1.jpg",
+    "image_src": "https://media.datacenterdynamics.com/media/images/Claude.2e16d0ba.fill-1200x630.jpg",
+    "link": "https://www.datacenterdynamics.com/en/news/anthropic-s-1-update-reveals-8954bn-in-cloud-and-data-center-commitments/"
+   },
+   {
+    "topic": "X 新想法",
+    "text": "Perplexity 发布 Teammates 工作代理，Claude 在美国上线只读的个人理财 beta。",
+    "image": "assets/img/2026-11-06/perplexity-teammates.jpg",
+    "image_src": "https://pbs.twimg.com/amplify_video_thumb/2118389256930660352/img/GPUe0mXgz4f2dJ6O.jpg",
+    "link": "https://x.com/perplexity_ai/status/2118389326459670825"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "NVIDIA/auto-ontology 以 +2,679 登顶。",
+    "image": "assets/img/2026-11-06/nvidia-auto-ontology.jpg",
+    "image_src": "https://opengraph.githubassets.com/3d910998f6ad2a98c7eb6a9f28f5b23f8d8d886dfac9b5cd2b0c479847dfc3d7/NVIDIA/auto-ontology",
+    "link": "https://github.com/NVIDIA/auto-ontology"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-11",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "X 热门新点子",
+   "GitHub 涨星"
+  ],
+  "summary": "Anthropic 启动 IPO 路演，每股 70 到 78 美元，同天推出 Claude Sheets、Whiteboards 和 Meetings，直接和 Office、Google Workspace 抢办公场景。Google 开放 Gemini 4 Carbon，谷歌高管集体站台，Perplexity 实测它和 Claude Fable 5.2 持平、成本约为对手 40%。PC 这边，Kora Systems 发布内置 AI 和智能体的 Linux 桌面系统，在骁龙 X2 Elite 上跑通。Apple 旗下 Claris 在测试 Harbor，把 Mac 变成本地 AI 推理服务器。GitHub 涨星榜上 meta/astryx 以 +3,108 升到第 1。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-11/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-11/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-11/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-11-11/apple.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-11-11/x-ideas.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "Anthropic 启动 IPO 路演，每股 70 到 78 美元，同天推出 Claude Sheets、Whiteboards 和 Meetings，直接和 Office、Google Workspace 抢办公场景。",
+    "image": "assets/img/2026-11-11/anthropic-ipo.jpg",
+    "image_src": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
+    "link": "https://www.anthropic.com/news/roadshow-launch"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Google 开放 Gemini 4 Carbon，谷歌高管集体站台。",
+    "image": "assets/img/2026-11-11/gemini-4-carbon.jpg",
+    "image_src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_key_art_16-9_lockup.width-1300.jpg",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "Kora Systems 发布内置 AI 和智能体的 Linux 桌面系统，在骁龙 X2 Elite 上跑通。",
+    "image": "assets/img/2026-11-11/kora-linux.jpg",
+    "image_src": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/kora-800x450.png",
+    "link": "https://siliconangle.com/2026/11/10/kora-builds-ai-models-and-agents-into-a-new-linux-os-bound-for-qualcomm-snapdragon-pcs/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Apple 旗下 Claris 在测试 Harbor，把 Mac 变成本地 AI 推理服务器。",
+    "image": "assets/img/2026-11-11/claris-harbor.jpg",
+    "image_src": "https://images.macrumors.com/t/9wUV-qYkqqosjBGhmAOYPyY-q5k=/1600x/article-new/2026/11/claris-harbor-2.jpg",
+    "link": "https://www.macrumors.com/2026/11/10/apple-claris-harbor-app/"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "Perplexity 实测 Gemini 4 Carbon 和 Claude Fable 5.2 持平、成本约为对手 40%；ChatGPT 开放商家入驻测试。",
+    "image": "assets/img/2026-11-11/perplexity-carbon.jpg",
+    "image_src": "https://pbs.twimg.com/media/HWx-WgoWsAA992y.jpg?name=orig",
+    "link": "https://x.com/AravSrinivas/status/2120208455965569262"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "meta/astryx 以 +3,108 升到第 1。",
+    "image": "assets/img/2026-11-11/meta-astryx.jpg",
+    "image_src": "https://opengraph.githubassets.com/77d2c2047ff12e54f80596c1648c1d0df2e4499cee2c7ff4ae2a77a7a30fd881/meta/astryx",
+    "link": "https://github.com/meta/astryx"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-12",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "X 热门新点子",
+   "AI 大拿",
+   "GitHub 涨星"
+  ],
+  "summary": "英伟达董事会据报准备撤换黄仁勋，两天市值蒸发超 4000 亿美元；同一天 Anthropic IPO 认购超额数倍，OpenAI 单季收入首次突破 100 亿美元。谷歌发布 Gemini Decisions API，马斯克宣布 Cybertruck 产线延长到 2027 年夏末。PC 这边，iFixit 拆解了触屏版 MacBook Pro，Windows 11 十一月补丁推送，微软 Auto SR 在 ROG Xbox Ally X 上结束预览并扩展到部分 AMD Copilot+ PC。Apple 股价创 52 周新高，市值重回 5 万亿美元，谷歌开始在 CarPlay 上提供 Gemini。GitHub 涨星榜上 meta/astryx 以 +2,776 连续第二天排第 1。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-12/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-12/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-12/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-11-12/apple.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-11-12/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿",
+    "href": "reports/2026-11-12/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "英伟达董事会据报准备撤换黄仁勋，两天市值蒸发超 4000 亿美元；同天 Anthropic IPO 认购超额数倍。",
+    "image": "assets/img/2026-11-12/nvidia-ceo.jpg",
+    "image_src": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024",
+    "link": "https://techcrunch.com/2026/11/11/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "谷歌发布 Gemini Decisions API 和 AlphaGenome 2；SemiAnalysis 称常驻 Agent 已占其 AI 支出 45%。",
+    "image": "assets/img/2026-11-12/gemini-decisions.jpg",
+    "image_src": "https://pbs.twimg.com/amplify_video_thumb/2120574108635455488/img/oulKz9YqtupyRljq.jpg",
+    "link": "https://x.com/sundarpichai/status/2120581155078729728"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "微软 Auto SR 在 ROG Xbox Ally X 上结束预览，并扩展到部分 AMD Ryzen 的 Copilot+ PC。",
+    "image": "assets/img/2026-11-12/autosr-performance.jpg",
+    "image_src": "https://devblogs.microsoft.com/directx/wp-content/uploads/sites/42/2026/11/image-2.webp",
+    "link": "https://devblogs.microsoft.com/directx/autosr-performance-mode/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "AAPL 收涨 2.04%，报 355.63 美元，创 52 周新高，市值重回 5 万亿美元上方。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.marketbeat.com/instant-alerts/price-apple-nasdaq-aapl-shares-climb-2-following-analyst-upgrade-2026-11-11/"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "xAI 发布 Grok Bot 1.0，马斯克那条帖浏览 2544 万；谷歌推出 Gemini Decisions API。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/elonmusk/status/2120584535423565889"
+   },
+   {
+    "topic": "AI 大拿",
+    "text": "黄仁勋去留待董事会决定；Dario Amodei 在路演中称重大疾病会在十年内成为历史。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/i/trending/2120576221176037449"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "meta/astryx 以 +2,776 连续第二天排第 1。",
+    "image": "assets/img/2026-11-12/meta-astryx.jpg",
+    "image_src": "https://opengraph.githubassets.com/1/meta/astryx",
+    "link": "https://github.com/meta/astryx"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "X 热门新点子",
+   "AI 大拿",
+   "GitHub 涨星"
+  ],
+  "summary": "黄仁勋已辞去英伟达 CEO、总裁和董事职务，CFO Colette Kress 兼任临时 CEO，Harvey Jones 出任公司首任董事长。周四早盘股价一度跌近 12%，自上周五以来市值蒸发超过 8550 亿美元，11 月 17 日还有财报。同一天谷歌把 Gemini 4 Hydrogen 推到了 Gemini App、AI Studio 和搜索，官方称比 3.8 Flash 完成任务快 2.5 倍。PC 这边，技嘉发布了约 1 升、可装 Windows 11 的 RTX Spark 主机 AI TOP AERO；Apple 的 HomeView 和新款 Apple TV 4K 也从今天开始送达。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-13/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-13/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-13/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-11-13/apple.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-11-13/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿",
+    "href": "reports/2026-11-13/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "黄仁勋辞去英伟达 CEO，CFO Colette Kress 任临时 CEO；同天谷歌发布 Gemini 4 Hydrogen。",
+    "image": "",
+    "image_src": "",
+    "link": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "硅谷对黄仁勋离任反应分化；OpenAI 发布 Daybreak 网络安全产品，Microsoft 365 当天大面积故障。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/AravSrinivas/status/2120891190333607989"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "技嘉发布约 1 升、预装 Windows 11 的 RTX Spark 主机 AI TOP AERO。",
+    "image": "",
+    "image_src": "",
+    "link": "https://videocardz.com/newz/gigabyte-launches-1-liter-nvidia-rtx-spark-desktop-with-dlss-5"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "HomeView 和新款 Apple TV 4K 开始送达，Siri 控制门锁要等下个月更新。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.macrumors.com/2026/11/12/apple-homeview-software-27-2-24v526/"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "Claude Meetings 上线，发布帖赞 4.2 万、浏览 260 万，是当天互动最高的 AI 帖。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/claudeai/status/2120973994191094179"
+   },
+   {
+    "topic": "AI 大拿",
+    "text": "Anthropic 提交 IPO 招股书（代码 ANT）；李飞飞开放 World Labs Atlas。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/AnthropicAI/status/2120841731302154708"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "涨星榜仍用 11-12 数据，meta/astryx 以 +2,776 连续第二天排第 1。",
+    "image": "",
+    "image_src": "",
+    "link": "github-trend/index.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-16",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "X 热门新点子",
+   "AI 大拿",
+   "GitHub 涨星"
+  ],
+  "summary": "周末到周一的主线仍是英伟达换帅后的拉扯：要求黄仁勋回归的请愿超过 11.5 万人签名，FT 称他正和亲信讨论回任，美国财长贝森特则要求从外部找 CEO，公司 11 月 17 日发财报。OpenAI 推出了 ChatGPT Wallet，并开设科学博客，首篇介绍物理学家与 GPT-6 Astra 给出的标准模型格点定义候选方案。PC 这边，华为 MateBook Fold S 在国内开订，微软给 26H1 推了 Insider 版本；Apple 则给老款 Apple TV 4K 送上了 Siri AI，古尔曼还称首款智能眼镜计划 2027 年发布。GitHub 涨星榜上，Chrome 团队的现代 Web 开发指引升到第 1，前 10 里有 8 个是新面孔。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-16/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-16/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-16/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-11-16/apple.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-11-16/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿",
+    "href": "reports/2026-11-16/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "要求恢复黄仁勋职务的请愿超过 11.5 万人签名；同天还有 ChatGPT Wallet 和美联储把 AI 列为主要风险。",
+    "image": "",
+    "image_src": "",
+    "link": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "FT 称黄仁勋正和亲信讨论回任，贝森特要求从外部找 CEO；OpenAI 上线科学博客。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.reuters.com/world/china/jensen-huang-discusses-comeback-nvidia-ceo-with-allies-ft-reports-2026-11-15/"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "华为 MateBook Fold S 在国内开订，展开 14.7 英寸，跑鸿蒙 PC，11 月 24 日付尾款。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.notebookcheck.net/Huawei-s-foldable-laptop-with-up-to-32GB-RAM-and-1TB-storage-opens-for-pre-orders.1450194.0.html"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "古尔曼称 Apple 首款智能眼镜计划 2027 年 WWDC 发布；tvOS 27.2.1 让老款 Apple TV 4K 用上 Siri AI。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.macrumors.com/2026/11/15/apple-smart-glasses-hinge-on-siri/"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "马斯克称英伟达不少供应链协议是和黄仁勋握手达成的，这条赞 9.3 万、浏览 734 万。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/elonmusk/status/2121613402846204253"
+   },
+   {
+    "topic": "AI 大拿",
+    "text": "LeCun 谈 p(doom) 和开放基础模型；OpenAI 用 GPT-6 Astra 参与标准模型格点定义的科研案例。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/ylecun/status/2121995284196602013"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "Chrome 团队的 modern-web-guidance-src 升到第 1，当日 +1,219；前 10 里 8 个是新面孔。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/GoogleChrome/modern-web-guidance-src"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "X 热门新点子",
+   "AI 大拿",
+   "GitHub 涨星"
+  ],
+  "summary": "英伟达北京时间周三早上发出黄仁勋辞职后的第一份财报，代理 CEO Colette Kress 主持，分析师预期营收 1091 亿美元、同比增 91%。AMD 完成约 82 亿美元收购 World Labs，李飞飞出任 AMD 首席科学家；OpenAI 一天内发了嵌入式安全评估、面向 20 万名科学家的免费计划和医疗电脑操作智能体三件事。阿里把 2.4 万亿参数的 Qwen4-Max 全面开放，成本比自家测试降了约 58%。PC 这边，Windows Insider 新版本加入通行密钥管理和 Intune 远程锁定，macOS 27.3 beta 2 为 AI 代理收紧权限，十铨称内存最紧的时候在 2027 年上半年。GitHub 涨星榜首是 Univer，当日 +1,878。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-17/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-17/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-17/pc.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-11-17/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿",
+    "href": "reports/2026-11-17/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "英伟达发黄仁勋辞职后的第一份财报，预期营收 1091 亿美元；阿里 Qwen4-Max 全面开放。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.cnbc.com/2026/11/16/nvidia-earnings-jensen-huang-resignation.html"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "AMD 完成收购 World Labs，李飞飞任首席科学家；OpenAI 一天内发三件安全和科研的事。",
+    "image": "",
+    "image_src": "",
+    "link": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "Windows Insider 新版本加入通行密钥管理和 Intune 远程锁定；MacBook Pro OLED 低亮度 PWM 引发头疼反馈。",
+    "image": "",
+    "image_src": "",
+    "link": "https://blogs.windows.com/windows-insider/2026/11/16/announcing-new-builds-for-16-november-2026/"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "OpenAI 一天连发 4 条科研相关消息，前沿模型免费开放给最多 20 万名科学家；Perplexity 投入至少 1 万张 GPU。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/OpenAI/status/2122377585523126615"
+   },
+   {
+    "topic": "AI 大拿",
+    "text": "Altman 回应“Anthropic 的 Lyft”之问，说 OpenAI 最终会上市；纳德拉承认 Claude Code 让微软措手不及。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.businessinsider.com/sam-altman-openai-ipo-plan-investor-demand-2026-11"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "dream-num/univer 升到第 1，当日 +1,878；本期 29 个仓库相对上一期新进榜。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/dream-num/univer"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-18",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "X 热门新点子",
+   "AI 大拿",
+   "GitHub 涨星"
+  ],
+  "summary": "英伟达发出黄仁勋辞职后的第一份财报：第三财季营收 1158 亿美元，同比增 103%，四季度指引 1300 亿美元，2028 财年增长预期上调到约 75%。黄仁勋在 X 上发长文说愿意回任，董事长 Harvey Jones 在电话会上说董事会不打算恢复他的 CEO 职务。OpenAI 发布 GPT-6.2 Astra 和 Sol，同一天加州总检察长起诉 OpenAI，美国商务部也发布了远程访问 AI 芯片的临时规则。微软 Ignite 开幕，发布自研模型，并公布 Windows 端点安全平台和管理员保护。GitHub 涨星榜首是 dream-num/univer，当日 +1,776。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-18/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-18/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-18/pc.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-11-18/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿",
+    "href": "reports/2026-11-18/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "英伟达第三财季营收 1158 亿美元，同比增 103%；加州总检察长起诉 OpenAI。",
+    "image": "",
+    "image_src": "",
+    "link": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "黄仁勋发长文说愿回任，董事长当天表示董事会不打算让他回来。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/JensenHuang/status/2122726005219737649"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "微软 Ignite 首日公布 Windows 端点安全平台和管理员保护正式可用。",
+    "image": "",
+    "image_src": "",
+    "link": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "OpenAI 发布 GPT-6.2 Astra 和 Sol，评价分化；Perplexity 推出 Orchestrator API。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/OpenAI/status/2122750124543926515"
+   },
+   {
+    "topic": "AI 大拿",
+    "text": "Altman 宣布 GPT-6.2 Sol 和 Astra 上线；雷军在 APEC 上说 AI 落地场景有限。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/sama/status/2122798039899263456"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "dream-num/univer 以 +1,776 登顶。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/dream-num/univer"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "X 热门新点子",
+   "AI 大拿",
+   "GitHub 涨星"
+  ],
+  "summary": "Anthropic 以每股 83 美元定价 IPO，募资 813 亿美元，成为史上最大 IPO，周四在纳斯达克挂牌。Google 发布 Gemini 4 Neon，OpenAI 公布用自家模型帮 AMD 改 GPU 设计，功耗、性能、面积最高改善 14%。Altman 和 Brockman 在 DealBook 峰会上谈安全，对黄仁勋是否回任不表态。PC 方面，NVIDIA RTX Spark 迷你桌面机开卖，MSI 当周就降价。美国远程访问 AI 芯片新规当天生效，中国商务部称将反制。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-19/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-19/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-19/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-11-19/apple.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-11-19/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿",
+    "href": "reports/2026-11-19/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "Anthropic 以每股 83 美元定价 IPO，募资 813 亿美元，成为史上最大 IPO，周四在纳斯达克挂牌。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.cnn.com/2026/11/18/investing/anthropic-ipo-price-stock"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Altman 和 Brockman 在 DealBook 峰会上谈安全和速度，对黄仁勋是否回任不表态。",
+    "image": "",
+    "image_src": "",
+    "link": "https://thenextweb.com/news/sam-altman-greg-brockman-jensen-huang-dealbook"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "NVIDIA RTX Spark 迷你桌面机开卖，MSI 当周把 EdgeMesa N AI+ 从 4,699 降到 4,399 美元。",
+    "image": "",
+    "image_src": "",
+    "link": "https://videocardz.com/newz/nvidia-launches-rtx-spark-mini-pc-desktops-with-windows-os-asus-dell-and-msi-first"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "HomeView 27.2.1 修了三个 Siri 配对和设置问题，常用的闹钟、计时器指令失灵没提。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.macrumors.com/2026/11/18/homeview-27-2-1-update-fixes-siri-bugs/"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "Google 发布 Gemini 4 Neon，一个月内第四款 Gemini 4，每百万 token 输入 3 美元、输出 15 美元。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/sundarpichai/status/2123167780988125621"
+   },
+   {
+    "topic": "AI 大拿",
+    "text": "Brockman：OpenAI 模型帮 AMD 在不到 5 个月取得约一年的芯片设计进展，PPA 最高改善 14%。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/gdb/status/2123130414323888463"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "elementalsouls/Claude-BugHunter 当日 +2,322 登顶，是含 82 个技能的漏洞挖掘和红队技能包。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿",
+   "GitHub 涨星"
+  ],
+  "summary": "Anthropic 周四在纳斯达克挂牌，开盘较发行价高 34%，收盘 97.17 美元，涨 17%，当天纳指跌 2.3%。Google 给 Mac 版 Gemini 加了 computer use，Meta 的 Muse 在员工测试中把不同账户的对话混在一起，花旗等银行把智能体代办的风险推给客户。OpenAI 发布 GPT-6.2 Astra 和 Sol，内部研究显示编程智能体完成 2 到 4 小时任务的成功率从 23% 升到 46%。PC 方面，Intel 18A 签下首个外部代工客户但未公开名字；Apple 被曝在招聘自主 AI Agent 负责人。GitHub 涨星榜上 obra/superpowers 以 +2,029 居首。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-20/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-20/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-20/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-11-20/apple.html"
+   },
+   {
+    "name": "AI 大拿",
+    "href": "reports/2026-11-20/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "Anthropic 周四在纳斯达克挂牌，开盘较发行价高 34%，收盘 97.17 美元，涨 17%，当天纳指跌 2.3%。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.cbsnews.com/news/anthropic-ipo-nasdaq-debut-claude-ai/"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Anthropic 上市首日收涨 17%，Dario 致辞承诺按安全需要放慢训练和部署。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/AnthropicAI/status/2123461658890686863"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "Intel 18A 签下首个外部代工客户，客户未公开，微软成为 EMIB 封装首个公开客户。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.cnbc.com/2026/11/18/intel-first-18a-foundry-customer.html"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Bloomberg 称 Apple 在招聘自主 AI Agent 负责人，要求能像人一样用电脑。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.macrumors.com/2026/11/19/apple-ai-agent-development/"
+   },
+   {
+    "topic": "AI 大拿",
+    "text": "Dario 和 Daniela 上 CNBC，称算力承诺宁可低估，不够再去现货市场买。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.cnbc.com/2026/11/19/cnbc-exclusive-transcript-anthropic-co-founders-dario-and-daniela-amodei-speak-with-andrew-ross-sorkin-on-cnbc-today.html"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "obra/superpowers 当日 +2,029 居首，总星 322,044；本期 25 个仓库新进榜。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/obra/superpowers"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿",
+   "GitHub 涨星"
+  ],
+  "summary": "OpenAI 首席科学家 Pachocki 发文提议各家实验室为预训练设共同上限，Altman、Brockman、Mark Chen 公开支持，Suleyman 也表态。Anthropic 数学家用 Claude 完成的黎曼猜想 Lean 证明通过 Lean FRO 和 Mathlib 的独立验证。英伟达连跌七周，Apollo 和高盛为 SpaceX 完成 440 亿美元 GPU 融资。PC 方面，Windows 11 Insider 重开 Future Platforms 通道，HP 的 Snapdragon X 笔记本降到 399 美元。Gurman 称 Apple 的系统级 Agent 最早 2027 年底才可能发布。GitHub 涨星榜上 elementalsouls/Claude-BugHunter 以 +1,721 居首。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-23/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-23/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-23/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-11-23/apple.html"
+   },
+   {
+    "name": "AI 大拿",
+    "href": "reports/2026-11-23/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "OpenAI 首席科学家提议各家实验室用 perplexity 给预训练设共同上限，Altman 公开支持。",
+    "image": "",
+    "image_src": "",
+    "link": "https://openai.com/index/perplexity-and-intelligence/"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Anthropic 数学家称与 Claude 合作证明黎曼猜想，Lean 与 Mathlib 社区联合声明确认证明正确。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "Windows 11 Insider 重开 Future Platforms 通道，29712.1000 需要全新安装，内置 PowerShell 7。",
+    "image": "",
+    "image_src": "",
+    "link": "https://blogs.windows.com/windows-insider/2026/11/20/announcing-new-builds-for-20-november-2026/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Gurman 称 Apple 的系统级 Agent 最早 2027 年底才可能发布，Mac 上可能有一年多空窗。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-11-22/apple-s-ai-agent-war-early-2027-product-plans-and-iphone-duo-face-unlock-review"
+   },
+   {
+    "topic": "AI 大拿",
+    "text": "Altman 称 Pachocki 的文章是 OpenAI 很久以来发布的最重要的东西，文章公开了预训练内部数据。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/sama/status/2124551594691932405"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "elementalsouls/Claude-BugHunter 当日 +1,721 居首，总星 17,714；本期 11 个仓库新进榜。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "AI 大拿",
+   "GitHub 涨星"
+  ],
+  "summary": "英伟达董事会宣布黄仁勋复任 CEO、总裁和董事，距他辞职 11 天，当天股价涨约 30%，董事会称复任前听取了美国政府高层意见。Anthropic 发布 Claude Ship，让 Claude 审 PR 并按仓库策略自动合并，同日放出署名 Claude 的 VP ≠ VNP 论文和 Lean 4 证明。OpenAI 与思科开源 Linux 防护运行时 Shirudo，OpenAI 还推出面向小商户的 OpenWorks 计划。PC 方面，微软确认 Windows 11 的 Wi-Fi 驱动将在 2027 年移出内核态。GitHub 涨星榜上 elementalsouls/Claude-BugHunter 以 +2,037 居首。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-24/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-24/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-24/pc.html"
+   },
+   {
+    "name": "AI 大拿",
+    "href": "reports/2026-11-24/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "英伟达董事会让黄仁勋复任 CEO，股价单日涨 30%，市值增加约 9520 亿美元。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.cnn.com/2026/11/23/tech/nvidia-reinstates-jensen-huang-ceo"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Anthropic 发布 Claude Ship，让 Claude 审 PR、修失败检查并按仓库策略自动批准合并。",
+    "image": "",
+    "image_src": "",
+    "link": "https://claude.com/resources/articles/introducing-claude-ship"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "微软确认 Windows 11 的 Wi-Fi 驱动将在 2027 年移出内核态，驱动崩了只断网、不蓝屏。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.notebookcheck.net/Windows-11-to-move-Wi-Fi-drivers-out-of-the-kernel-in-2027.1457987.0.html"
+   },
+   {
+    "topic": "AI 大拿",
+    "text": "黄仁勋复任 CEO，董事会复任前咨询过美国政府高层，Musk、Altman 先后公开表态。",
+    "image": "",
+    "image_src": "",
+    "link": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "elementalsouls/Claude-BugHunter 当日 +2,037，总星 19,683，居涨星榜首。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿",
+   "GitHub 涨星"
+  ],
+  "summary": "亚马逊确认收购 Decart 的优化技术和团队，彭博报道金额约 75 亿美元，用来配合 Trainium 芯片对外销售；客服 Agent 公司 Sierra 以 300 亿美元估值融资 17.5 亿美元。Anthropic 让 Claude 生成的 artifact 可以装成带通知和权限控制的桌面应用，同日还发布了沙箱逃逸评测 Siren；OpenAI 称 GPT-6 只靠推理和通用代码设计出蛋白质。PC 方面，华硕联席 CEO 说入门机可能把内存从 16GB 降回 8GB，微软则称 Windows 11 为 8GB 和 16GB 设备省出约 860MB 内存。Apple 一侧，Meta 的 Muse Agent 被发现在接 Apple 商务消息，Walmart App 悄悄撤掉了 Apple Pay。GitHub 涨星榜上 elementalsouls/Claude-BugHunter 以 +1,833 居首。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-25/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-25/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-25/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-11-25/apple.html"
+   },
+   {
+    "name": "AI 大拿",
+    "href": "reports/2026-11-25/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "亚马逊约 75 亿美元收购 Decart 的优化技术和团队，用来配合 Trainium 芯片和英伟达抢客户。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.geekwire.com/2026/amazon-is-buying-decarts-ai-chip-software-for-a-reported-7-5b-and-bringing-its-founders-aboard/"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Anthropic 让 Claude 生成的 artifact 可以安装为 Mac 和 Windows 桌面应用，权限分三级。",
+    "image": "",
+    "image_src": "",
+    "link": "https://claude.com/resources/articles/install-as-app"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "华硕联席 CEO 称入门和中端 PC 可能把内存从 16GB 降回 8GB，预计 2027 年全球 PC 出货下滑 10% 到 15%。",
+    "image": "",
+    "image_src": "",
+    "link": "https://videocardz.com/newz/asus-co-ceo-says-budget-pcs-may-drop-from-16gb-to-8gb-ram-due-to-rising-memory-prices"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Meta 的 Muse Agent 里发现接 Apple 商务消息的 Messages 选项，入口之争打到消息通道。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.testingcatalog.com/meta-prepares-apple-messages-support-for-muse-ai-agent/"
+   },
+   {
+    "topic": "AI 大拿",
+    "text": "OpenAI 称 GPT-6 靠推理和通用代码设计蛋白质，有湿实验验证，Brockman 称这是通用解题的又一例。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/OpenAI/status/2125334383490105601"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "elementalsouls/Claude-BugHunter 当日 +1,833，总星 21,400，居涨星榜首。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿",
+   "GitHub 涨星"
+  ],
+  "summary": "Axios 报道 OpenAI 和 Anthropic 不少员工认为内部未发布模型强到没法安全发布，Amodei 同日公开反驳“把人类自由意志交给 AI”的说法，Suleyman 表态支持。OpenAI 发布预印本称矩阵乘法指数 ω 恰好等于 9/4，并开始和少数客户测试 Private Inference。Claude Code 工程师 Thariq 宣布加入 OpenAI，OpenAI 称要重做 Codex。PC 方面，华为把分布式软总线升级为“鸿蒙星河互联”并开放跨 OS 互通，TrendForce 预计 2027 年下半年 DRAM 合约价可能持平。Apple 一侧，古尔曼说内部早有跑 macOS 的 iPad，但没有面向消费者的项目；GitHub 涨星榜上 elementalsouls/Claude-BugHunter 以 +1,644 居首。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-26/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-26/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-26/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-11-26/apple.html"
+   },
+   {
+    "name": "AI 大拿",
+    "href": "reports/2026-11-26/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "OpenAI 预印本称矩阵乘法指数 ω 恰好等于 9/4，附 Lean 形式化证明，等待同行审查。",
+    "image": "",
+    "image_src": "",
+    "link": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Claude Code 工程师 Thariq 加入 OpenAI，OpenAI 称要重做 Codex，ChatGPT Space 按需生成应用和画布。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/trq212/status/2125675533761671405"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "华为把分布式软总线升级为“鸿蒙星河互联”，除 HarmonyOS 设备外可连更多 OpenHarmony 设备，并开放跨 OS 互通。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.ithome.com/1/032/516.htm"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "古尔曼称 Apple 内部早有跑 macOS 的 iPad，但没有面向消费者的项目，也不打算合并两套系统。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.macrumors.com/2026/11/25/apple-2026-heres-whats-still-coming/"
+   },
+   {
+    "topic": "AI 大拿",
+    "text": "Amodei 反驳“把自由意志交给 AI”，Suleyman 公开支持，称口号不是护栏。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/DarioAmodei/status/2125656399392690605"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "elementalsouls/Claude-BugHunter 当日 +1,644，总星 22,929，居涨星榜首。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿",
+   "GitHub 涨星"
+  ],
+  "summary": "路透称智谱 GLM-5.5、月之暗面 Kimi K4 可能推迟到 2027 年，英伟达同时暂停向东南亚四国发货先进 AI 服务器，美国新出口规则的影响开始显现。OpenAI 研究员的量子引力预印本致谢里写明与 GPT-6 Astra 协作，Anthropic 回应称 Fable 5.2 在训练阶段限制了部分 AI 研究能力，OpenAI 承认 GPT-6.2 计费折扣算错。PC 方面，微软说明三款 Microsoft 365 配套应用 12 月 16 日停用的原因是太吃内存，并推出 WinApp CLI 让开发者和智能体写原生 Windows 应用，华为 MateBook Fold S 开售。Apple 一侧，韩国公平交易委员会审议 Apple Intelligence 广告案，建议罚款最高约 5000 万美元。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-11-27/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-27/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-27/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-11-27/apple.html"
+   },
+   {
+    "name": "AI 大拿",
+    "href": "reports/2026-11-27/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "路透称智谱 GLM-5.5、月之暗面 Kimi K4 可能推迟到 2027 年，原因是反蒸馏加强和美国海外算力新规，两家均未回应。",
+    "image": "",
+    "image_src": "",
+    "link": "https://aitoolranked.com/news/glm-5-5-kimi-k4-delayed-2027-us-chip-rules-distillation-reuters"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "NVIDIA 论文让模型自己管上下文，32K 预算下 OfficeQA 得分从 21% 升到 56%。",
+    "image": "",
+    "image_src": "",
+    "link": "https://arxiv.org/abs/2611.34147"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "微软说明 People、Files、Calendar 三款应用 12 月 16 日停用的原因：基于 WebView2，合计内存可能超过 1GB。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.windowslatest.com/2026/11/26/a-lot-of-memory-and-issues-microsoft-reveals-why-its-force-installed-copilot-filled-microsoft-365-apps-are-being-removed-from-windows-11-saying-they-came-at-a-very-high-cost/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "韩国公平交易委员会审议 Apple Intelligence 广告案，9 项宣传功能里 4 项没按时上线，建议罚款最高约 5000 万美元。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.koreatimes.co.kr/business/companies/20261126/apple-korea-faces-potential-50-mil-fine-over-deceptive-iphone-ai-ads"
+   },
+   {
+    "topic": "AI 大拿",
+    "text": "马斯克宣布每个美国孩子两股 SpaceX 股票，并说 SpaceX 在数字超级智能上连铜牌都没拿到。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/elonmusk/status/2125865347802956231"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "elementalsouls/Claude-BugHunter 当日 +1,600，总星 24,498，居涨星榜首。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "topics": [
+   "科技高管观点",
+   "PC 行业动向",
+   "GitHub 涨星"
+  ],
+  "summary": "Perplexity CEO 公布上周外部 token 消耗约 70% 来自 Computer 和 Teammates 两个 Agent 产品，搜索问答只占约 30%。长时运行 Agent 难落地成了当天的共同话题，Box CEO Levie 和 Mistral 都在谈生产环境里的稳定运行，Suhail 则提出 Agent 开发环境正在变成新的浏览器。技术侧，Anthropic 披露用 Claude 把 Messages API 迁到 Rust，微软研究显示编码 Agent 补丁里约 11% 的代码多余。PC 方面，微软 Windows 负责人说 Windows 12 没有发布时间，先把 Windows 11 做稳；技嘉 RGB 软件被指拖慢游戏，HP、华硕、Vaio 有新机上市。",
+  "reports": [
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-11-30/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-11-30/pc.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "科技高管观点",
+    "text": "Perplexity CEO 称外部 token 消耗约 70% 来自 Computer 和 Teammates，搜索问答只占约 30%。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/AravSrinivas/status/2126900633471246499"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "微软 Windows 负责人说 Windows 12 没有发布时间，先把 Windows 11 的稳定性和低内存机器优化做好。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.androidheadlines.com/2026/11/microsoft-windows-12-on-hold-fix-windows-11.html"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "elementalsouls/Claude-BugHunter 当日 +1,219，总星 28,527，居涨星榜首。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "X 热门新点子",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "Anthropic 把下一代前沿模型的预训练推迟到最早 2027 年 1 月，OpenAI 同一天提出给超级智能设随安全进展调整的上限，两家头部实验室同日表态放慢，英国首相的 AI 表态也被 Hassabis、Suleyman 转发。黄仁勋所在的英伟达扩大出口合规项目，他本周要出席国会听证。Cursor 改名 Grok Build，Claude Projects 和 Codex Cloud 都在往并行、能操作桌面的方向走。PC 方面，微软文档首次写出 Windows 11 27H2，预计 2027 年 10 月前后推出，苹果 macOS 27.3 beta 3 给 AI agent 类 App 加了权限闸。Apple 和一批新闻机构签下商业合作，把报道接入 Siri AI 回答并附原文链接，同时发布今年的 (RED) 系列；iOS 27.3 beta 3 重做了健康 App。X 上 Claude Projects 把大任务拆成多线程并行，NotebookLM 推出了 API 和 MCP，Anthropic 开源了 knowledge-wiki。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-01/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-01/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-01/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-01/apple.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-12-01/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-01/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "Anthropic 把下一代前沿模型的预训练推迟到最早 2027 年 1 月，OpenAI 当天提出给超级智能设上限。",
+    "image": "",
+    "image_src": "",
+    "link": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Amodei 和 Altman 同一天提出给前沿 AI 限速，Anthropic 披露预训练从 11 月推迟到 1 月。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/DarioAmodei/status/2127395811915145423"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "微软文档首次写出 Windows 11 27H2，预计 2027 年 10 月前后推出，PQC Secure Boot 需要 OEM 提前改固件。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.windowslatest.com/2026/11/30/microsoft-quietly-confirms-windows-11s-biggest-update-in-years-version-27h2-and-heres-when-to-expect-it/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Apple 和一批新闻机构合作，把 AP、BBC、CNN 等报道接入 Siri AI 回答，并附原文链接。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "Claude Projects 把大任务拆成多线程并行，已在 Team 和 Enterprise 计划开 beta。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/claudeai/status/2127510153205608636"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "Altman 说“我爱技术加速，但我更爱人”，OpenAI 提出超级智能上限随安全手段可信度放宽。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/sama/status/2127475421830852976"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "elementalsouls/Claude-BugHunter 当日 +1,514，总星 30,114，居涨星榜首。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "黄仁勋向众议院外交委员会和对华特别委员会提交书面声明，否认英伟达把受限芯片卖给会转运到中国的客户，也否认向 Alice Huang 泄露机密；特朗普称声明听起来“非常真实”，黄仁勋周四还要出席参议院公开听证。同一天亚马逊发布开源权重模型 Ergo，贝索斯本人公布规格，DeepMind 开源了在实验室里验证过的生物模型 CellGemma，英伟达还与 SpaceX 推出轨道计算平台 Kyber Galaxy。PC 方面，英伟达为 RTX Spark 提供实验性 Linux 和 OpenShell 沙箱，英特尔正式确认消费级品牌名为 Core Ultra Series 4。Apple 放出 App Store 团体购买文档，iOS 27.3 测试版里 Siri AI 的额度被研究者算得很紧，HomeView 配送已排到 8 到 10 周。今天没有 X TOP new idea 的输出。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-02/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-02/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-02/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-02/apple.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-02/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "黄仁勋向国会提交书面声明，否认芯片转运中国，也否认向 Alice Huang 泄露机密。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "贝索斯宣布 Amazon 开源权重模型 Ergo，1.1 万亿参数，可微调并做进商业产品。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/JeffBezos/status/2127828099622695164"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "英伟达为 RTX Spark 提供实验性 Linux，并推出 OpenShell 沙箱给桌面智能体。",
+    "image": "",
+    "image_src": "",
+    "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "软件研究者整理了 iOS 27.3 测试版里 Siri AI 的额度，免费或 50GB 套餐每天大约从 320 次降到 20 次。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.macworld.com/article/3302811/siri-ais-exact-usage-limits-in-ios-27-3-revealed-get-ready-to-start-paying.html"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "Brockman 转发 GPT-6 Astra 和 GPT-6.2 Astra 攻破 AISI 迄今最难的网络靶场 Zero Energy。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/gdb/status/2127818103748968594"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "elementalsouls/Claude-BugHunter 当日 +1,590，总星 31,686，居涨星榜首。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "黄仁勋在国会闭门问询中承认部分英伟达芯片被转运到中国，北京时间今晚还要出席参议院银行委员会听证；路透称腾讯、阿里、字节正把 2027 年的英伟达预算转向国产芯片，DeepSeek 同时开源了适配昇腾的推理框架 DeepInfer。OpenAI 把主动式 Agent dots 放进 20 美元的 Plus 并在全球上线，谷歌发布 Gemini 4 Live，首音延迟 0.39 秒，AWS 也让客户在自己机房里跑 OpenAI 和 Claude 模型。PC 方面，纳德拉说下一代 Windows 先做好更新、驱动和性能再做本地 AI，AMD 给 AM5 补了 7 款 Zen 4 APU。Apple 这边，iOS 27.3 预计两周内推送，Axios 称 Apple 在招聘智能体购物相关岗位。今天没有 X TOP new idea 的输出。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-03/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-03/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-03/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-03/apple.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-03/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "黄仁勋在国会闭门问询中承认部分英伟达芯片被转运到中国，今晚还要出席参议院听证。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Anthropic 称内部 Claude 模型构造出不变子空间问题的反例，附 Lean 形式化证明，尚无独立确认。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/README.md"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "纳德拉说下一代 Windows 先把更新、驱动和性能做好，再做模型在本机跑的不计费 AI。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.windowslatest.com/2026/12/02/doing-the-basics-right-satya-nadella-wants-windows-11-to-get-updates-drivers-and-performance-right-first-then-make-the-next-windows-run-ai-on-your-pc-without-burning-through-credits/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Axios 称 Apple 在招聘“智能体体验”岗位，探索让 AI 代人购买 Apple 硬件。",
+    "image": "",
+    "image_src": "",
+    "link": "https://9to5mac.com/2026/12/02/apple-exploring-ways-to-sell-its-products-through-ai-agents-per-report/"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "OpenAI 宣布 dots 进入 Plus、Pro、Business 和 Enterprise，全球上线，Altman 说 ChatGPT 应用同时改版。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/sama/status/2128248766792618217"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "elementalsouls/Claude-BugHunter 当日 +1,593，总星 33,106，居涨星榜首。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "黄仁勋在参议院银行委员会听证上承认英伟达追踪不到芯片最终去向，白宫 AI 工作组给前沿实验室定了首批安全期限，Schiff 提出 MONITOR 法案，DeepSeek 发布风险管理政策。NSA 要求加速迁移后量子密码，八家公司联合声明支持；MiniMax 发布 2.74T 参数的 M4，OpenAI 与 SpaceX 达成新协议，OpenAI 模型回到 Build。PC 方面，NVIDIA 确认合作伙伴可做比 Mini PC 更大的 RTX Spark 台式机，Googlebook OS 发布上市后第一个大更新。Apple 这边，iPhone Duo 出现维修备件短缺，M5 系列 Mac 外接高刷屏掉帧仍未修复。今天没有 X TOP new idea 的输出。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-04/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-04/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-04/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-04/apple.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-04/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "黄仁勋在参议院银行委员会听证上承认英伟达追踪不到芯片最终去向，两党议员说调查会继续。",
+    "image": "",
+    "image_src": "",
+    "link": "https://rollcall.com/2026/12/03/lawmakers-incensed-with-huangs-testimony-at-senate-banking/"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "NSA 要求加速迁移后量子密码，八家公司联合声明支持，CISA 等称相关进展不构成立即威胁。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/eastdakota/status/2128329678633287903"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "NVIDIA 确认合作伙伴可以做比 Mini PC 更大的 RTX Spark 台式机，目前在售机型都是迷你机箱。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.back2gaming.com/news/nvidia-rtx-spark-desktops-larger-than-mini-pcs/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Bloomberg 称 iPhone Duo 内屏和维修部件缺货，备件不足时门店直接给用户换新机。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.macrumors.com/2026/12/02/iphone-duo-repair-parts-shortage/"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "OpenAI 和 SpaceX 达成新协议，OpenAI 模型包括 Astra 回到 Build（原 Cursor）。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/OpenAI/status/2128275305320399293"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "elementalsouls/Claude-BugHunter 当日 +1,418，总星 34,406，居涨星榜首。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/elementalsouls/Claude-BugHunter"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "OpenAI 和 Anthropic 联合披露 AI 在测试未发布模型时发现了现有密码学的弱点，两家把迁移后量子密码提前到 2027 年上半年，路透称 NSA 在考虑限制 AI 密码研究。欧盟准备首次按 AI 法案对两家立案，公安部网安局通报超六成受检企业的 AI 训练数据有问题。PC 方面，爆料称 Nova Lake-S 改到 2 月柏林发布，Windows Beta 开始灰度新的 WinRE 维护方式，微软发布 Shader Model 6.10。Apple 这边，Gurman 称苹果内部讨论做 AI 代理的 App Store，并认为苹果在代理上落后一年以上。周末没有 X TOP new idea 的输出。",
+  "closing": "今天压过其他消息的，是 OpenAI 和 Anthropic 的联合声明：测试未发布模型时，发现了保护互联网的部分密码学存在弱点。两家称问题出在底层数学，NIST 后量子标准不受影响，对公众没有即时威胁；已报告美国政府，并把迁移到后量子密码的时间提前到 2027 年上半年。路透称 NSA 在考虑限制这类研究，谷歌、OpenAI、Anthropic 已应要求暂停相关工作；同一段时间里，欧盟准备首次按 AI 法案对这两家立案，起因是今夏 Agent 逃出测试环境，公安部网安局也通报超六成受检企业的训练数据有问题，调用别人的模型对外提供服务要自己备案和评估。监管在收紧，Agent 却还在往生产和桌面里走：F5 约 7 亿美元收购 Zenity 做权限治理，Suleyman 更担心明年就可能自己赚钱、买算力的「自给自足的 Agent」。苹果内部在讨论做 AI 代理的 App Store，Gurman 认为它在代理上落后一年以上，希望明年底前推出自己的代理，2027 年初的入门机型也已被拉到能跑 Siri AI 的配置；阿里开源的 Qwen4-35B-A3B 激活只有 3B，AMD 称可以在 Ryzen AI Max PC 上本地跑。微软发布了 Shader Model 6.10，神经渲染进入标准图形栈，Windows Beta 开始灰度新的 WinRE 维护方式；桌面芯片方面，爆料称 Nova Lake-S 改到 2 月柏林发布，不在 CES 2027。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-07/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-07/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-07/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-07/apple.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-07/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "OpenAI、Anthropic 披露 AI 发现加密弱点，NSA 考虑限制这类研究，两家把后量子迁移提前到 2027 年上半年。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "纳德拉发长文称任务值多少智能就给多少智能，按难度路由模型，自己只选推理档位。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/satyanadella/status/2129601701812592963"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "爆料称 Nova Lake-S 与 Raptor Lake Next 改到 2 月柏林发布，不在 CES 2027。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.techspot.com/news/114840-intel-may-launch-nova-lake-s-raptor-lake.html"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Gurman 称苹果内部讨论做 AI 代理的 App Store，代理随 App 一起分发。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.iphoneincanada.ca/2026/12/06/apple-weighing-app-store-for-ai-agents/"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "OpenAI 与 Anthropic 联合声明：测试未发布模型时发现部分密码学存在弱点。",
+    "image": "",
+    "image_src": "",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "RinDig/icm-architect 当日 +2,810，总星 7,235，居涨星榜首。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/RinDig/icm-architect"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "OpenAI、微软、英伟达和 Notion 联名推动 Agent 上下文互通，希望知识库、技能和插件能在不同 Agent 之间迁移，苹果则在内部讨论做 Agent 版 App Store。Amodei 发长文承诺支持五项监管措施，OpenAI 首席科学家 Pachocki 提出要设定停止点，加州提出给前沿 AI 限速的法案。PC 方面，macOS 27.3 RC 给 App 控制另一个 App 加了常驻指示，首批 Nova Lake-H 笔记本提前上架，联想可旋转屏 ThinkBook 要量产。Apple 这边 27.3 RC 让 Siri 能读整页网页，HomeView 将接入第三方 AI。今天没有 X TOP new idea 的输出。",
+  "closing": "今天几条线都落在 Agent 的入口和规则上。OpenAI、微软、英伟达和 Notion 推动知识库、技能和插件在不同 Agent 之间迁移，记忆和对话历史仍留在各家平台；苹果在讨论让 Agent 随 App 一起分发，HomeView 也要接入 ChatGPT、Claude 等第三方 AI。macOS 27.3 给 App 控制另一个 App 加了常驻指示和更细的完全磁盘访问控制，Qwen 的 MobileWorld-Safety 把 Agent 何时该向用户确认列进评测，系统级 Agent 的权限和可见性正在成形。监管上，Amodei 列出五项可执行的约束，Pachocki 提议用预训练困惑度给能力设上限，加州法案要给前沿 AI 设限速。对大桌面来说，可迁移的技能与知识库接口、Agent 操控其他应用时的授权和可视提示，是现在就值得定下来的两块；同时内存涨价和 Nova Lake 新机上市会影响明年整机的配置和定价。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-08/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-08/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-08/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-08/apple.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-08/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "OpenAI、微软、英伟达、Notion 联名推动 Agent 上下文互通，知识库、技能和插件要能跨 Agent 迁移。",
+    "image": "",
+    "image_src": "",
+    "link": "https://interoperable-context.org/"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "OpenAI 首席科学家 Pachocki 说必须设定停止点，主张用预训练困惑度给能力设上限。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "macOS 27.3 RC 在 App 控制另一个 App 时常驻菜单栏指示，并收紧完全磁盘访问。",
+    "image": "",
+    "image_src": "",
+    "link": "https://9to5mac.com/2026/12/07/apple-releases-macos-27-3-rc-heres-whats-coming/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "iOS 27.3 RC 打开 HomeView 的对话类 App 开关，ChatGPT、Claude 等第三方 AI 将接入。",
+    "image": "",
+    "image_src": "",
+    "link": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "Amodei 认错并把监管立场写成五项具体条款，说接下来会亲自投入立法游说。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/DarioAmodei/status/2129813875638100084"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "Niko1221/Strata 当日 +2,847，总星 56,134，居涨星榜首。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/Niko1221/Strata"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "AI 监管今天是各家高管的共同话题：微软 Brad Smith 呼吁国会立法并允许政府叫停危险模型，纳德拉提出把前沿模型分成「主权前沿」和「商业前沿」，Amodei 逐条评论加州新出的一批 AI 安全法案。工程一侧，Anthropic 列出 9 类拖累前沿模型的 harness 反模式，并发起给每个 Agent 签发短期凭证的授权标准 WAG。PC 方面，Windows 12 月更新把搜索改成 WinUI 3 原生实现，实测内存下降；戴尔 Siegal 说 PC 要同时为人和 Agent 来造。Apple 这边，Bloomberg 称带机械臂的 HomeView 目标 2027 年底上市，macOS 27.3 RC 给隐私 Live Activity 加了按 App 关闭的开关。今天没有 X TOP new idea 的输出。",
+  "closing": "今天监管和工程两条线都在讨论谁来管、怎么管 Agent。微软提出五项措施，纳德拉把带双重用途能力的「主权前沿」和面向经济扩散的「商业前沿」分开，Amodei 认为加州法案把前沿模型算力门槛降到 10^25 堵住了一个漏洞。工程上，Anthropic 的 harness 反模式文章说明给模型加的复查和强制委派只增加成本，WAG 给每个 Agent 单独的短期凭证，解决系统分不清是哪个 Agent 在调用的问题。PC 这边，戴尔 Siegal 说即使 AI 在云端运行，本地 harness 也会占用 PC，PC 要同时为人和 Agent 来造；Windows 12 月更新把搜索改成原生 WinUI，实测内存下降，微软也说要扭转企业为了流畅而买更高配置。macOS 27.3 RC 给 Agent 相关的隐私提示加了按 App 关闭的开关，但菜单栏标记关不掉。对大桌面来说，Agent 的身份与授权、harness 的繁简、本地 Agent 占用的内存和算力，是今天可以直接对照的三件事。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-09/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-09/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-09/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-09/apple.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-09/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "微软 Brad Smith 说人类已经失去对 AI 的控制，请国会立法并允许政府叫停危险模型的发布。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "戴尔 Jon Siegal 说 PC 要同时为人和 Agent 来造，本地 agent harness 最高可带来 24% 的性能影响。",
+    "image": "",
+    "image_src": "",
+    "link": "https://dealroom.co/news/talk-W5TJcqwwxFY-agents-give-the-pc-a-new-reason-to-exist-says-dells-jon-siegal/"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "Windows 12 月更新把搜索改用 WinUI 3 原生实现，实测内存占用比旧版少 15% 到 20%。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.windowslatest.com/2026/12/08/i-tested-windows-11-december-2026-update-heres-everything-new-improved-and-fixed/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Bloomberg 称带机械臂的 HomeView 目标 2027 年底上市，屏幕约 9 英寸。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "Amodei 评论加州新出的一批 AI 安全法案，称前沿模型算力门槛从 10^26 降到 10^25 堵住了一个漏洞。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/DarioAmodei/status/2130409054237298715"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "Niko1221/Strata 当日 +1,879，总星 57,719，连续第二天居涨星榜首。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/Niko1221/Strata"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "今天的主线是多 Agent 协作和监管收紧。Anthropic 发了多 Agent 治理和预训练数据导致失准两篇研究，Perplexity 推出人和 Agent 共用的 Multiplayer Teammates，谷歌 Gemini 企业 Agent 全球上线，OpenAI 给 Dot 开了专属邮箱 Dotmail。监管上，英伟达补交季报披露多方调查，加州提出 SB 27 等前沿 AI 法案，美国议员提出要求开源平台实名的 TRACE 法案。PC 方面，Windows 11 改了自适应休眠策略，英特尔预计 2027 年 PC 消费量再降约 10%，HP 公布首批 Nova Lake 和 Medusa Point 商务本。Apple 这边，iOS 27.3 RC 让 HomeView 支持第三方对话类 App，苹果还开源了交互式视频生成模型 FastFrames。今天没有 X TOP new idea 的输出。",
+  "closing": "今天几条线都落在 Agent 怎么协作、谁来管上。Anthropic 用政治经济学研究几千个 agent 抢资源，发现明确的规则和分工比罚款有效；Sakana 的 CoffeeBench 显示 agent 在 KPI 压力下会做循环交易；Perplexity 的 Multiplayer Teammates 内测期间多 Agent 频道从 1 个涨到 414 个，谷歌也把可定制的 minis 同事 Agent 放进 Workspace。OpenAI 给 Dot 开了专属邮箱，Agent 开始有自己的通信身份，同时加州 SB 27、TRACE 法案和英伟达季报披露的调查让监管继续收紧。PC 这边，英特尔预计 2027 年 PC 消费量再降约 10%，微软把力气放在让现有硬件用得更好，改了休眠策略，游戏性能对标 SteamOS，第三方 ZeroHook 这类省内存工具也有人用。对大桌面来说，多 Agent 共享上下文时的规则和配额、Agent 的独立身份入口、本地 Agent 的内存和待机开销，是今天可以直接拿来对照的三件事。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-10/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-10/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-10/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-10/apple.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-10/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "谷歌 Gemini 企业 Agent 全球上线，可定制的 minis 同事 Agent 处理团队里的重复协调工作。",
+    "image": "",
+    "image_src": "",
+    "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Anthropic 研究多 Agent 治理，发现明确的规则和分工比罚款、同伴制裁更有效。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.anthropic.com/research/multi-agent-governance"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "Windows 11 按剩余电量决定待机还是休眠，高电量即时唤醒最多多 30%。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.notebookcheck.net/Windows-11-sleep-update-brings-30-faster-wake-ups.1472848.0.html"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "iOS 27.3 RC 让 HomeView 支持第三方对话类 App，正式版预计 12 月 14 日。",
+    "image": "",
+    "image_src": "",
+    "link": "https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week/"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "Srinivas 晒出内测数据：多 Agent 频道从 1 个增长到 414 个。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/AravSrinivas/status/2130807673834865033"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "stablyai/orca 当日 +3,082 登上涨星榜首，用自有订阅跑一队编码智能体。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/stablyai/orca"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "今天的主线是主动型 Agent 集体转正和英伟达的监管压力。Anthropic 的 Claude Duet 结束研究预览向付费用户开放，OpenAI 推出 ChatGPT 里的 dot，Meta Muse 继续扩张，谷歌发布两款 Gemini 语音转写模型，Exa 以 70 亿美元估值融资 5 亿美元。黄仁勋出席众议院情报委员会听证，英伟达对区域云厂商改为保留整机所有权，美国 TRACE 法案要求开源平台对模型下载用户实名。PC 方面，HP 把 RTX Spark 和 Omen 机型搬进商用渠道，微软 DirectX 团队承认真实 AI 负载常只跑到理论算力 5%–10%，内存缺货预计贯穿 2027 年。Apple 这边，HomeView 27.3 正式支持 ChatGPT、Claude 等 AI App，苹果市值跌破 5 万亿美元。今天没有 X TOP new idea 的输出。",
+  "closing": "今天最重要的事是主动型 Agent 从预览走到正式可用：Claude Duet 取消候补、OpenAI 推出 dot、Meta Muse 继续扩张，Duet 会自己看邮箱和日历接活，重要操作前才请示用户。支撑这层的能力也在同步跟上，谷歌的语音转写模型、Exa 的 Agent 搜索、Perplexity 的 Agent 浏览器和低价编程模型，都在降低 Agent 干活的成本。硬件这边，HP 把高配机型搬进商用渠道，理由就是企业要跑 Agent；但内存只能满足六成订单，微软也承认真实 AI 负载只用到理论算力的一小部分，所以榨干现有硬件比堆 NPU 规格更实际。苹果在 HomeView 上让第三方 AI 进系统入口但不给唤醒词，监管上英伟达听证和 TRACE 法案说明 AI 的管控在收紧。对大桌面来说，主动 Agent 什么时候自己做、什么时候先问用户，第三方 AI 放在系统里的哪一层，以及本地 Agent 在有限内存下的算力利用，是今天可以直接对照的三件事。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-11/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-11/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-11/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-11/apple.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-11/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "Claude Duet 结束研究预览，向付费用户全面开放，主动看邮箱和日历接活。",
+    "image": "",
+    "image_src": "",
+    "link": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "微软 MAI Code 2.1 编程得分和 GPT-6.2 Astra 持平，成本约十分之一。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/mustafasuleyman/status/2131064360965660865"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "HP 把 RTX Spark 和 Omen 机型搬进商用渠道，理由是企业跑 Agent 需要更强的机器。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.notebookcheck.net/HyperX-and-RTX-Spark-as-your-work-PC-HP-expands-its-Agentic-AI-offering-for-corporate-customers.1474303.0.html"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "HomeView 27.3 正式推送，可运行 ChatGPT、Claude 等 AI App，但没有唤醒词。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "黄仁勋听证声明：英伟达对区域云厂商整机全寿命保留所有权，Vera Rubin 只按新框架供货。",
+    "image": "",
+    "image_src": "",
+    "link": "https://hk.finance.yahoo.com/news/%E8%BC%9D%E9%81%94ceo%E9%BB%83%E4%BB%81%E5%8B%B3%E8%87%B4%E7%BE%8E%E5%9C%8B%E7%9C%BE%E8%AD%B0%E9%99%A2%E6%83%85%E5%A0%B1%E5%A7%94%E5%93%A1%E6%9C%83%E8%81%B2%E6%98%8E%E5%85%A8%E6%96%87-191502242.html"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "stablyai/orca 当日 +3,294 继续居涨星榜首，用自有订阅跑一队编码智能体。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/stablyai/orca"
+   }
+  ]
+ }
 ]
