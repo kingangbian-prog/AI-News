@@ -99,10 +99,13 @@
    "科技高管观点",
    "PC 行业动向",
    "Apple 洞察",
+   "X 热门新点子",
+   "AI 大拿言论",
+   "洞察专家",
    "GitHub 涨星"
   ],
-  "summary": "今天是周六，没有 bot 日更文件，内容由旺财根据公开来源整理。OpenAI 发布 GPT-6.3 Astra，新增可连续工作一天以上的持续模式，也首次直接处理声音和视频；Anthropic 上调对齐风险，并把自动化 AI 研发风险改为「不确定」；路透分析英伟达只租不卖的新模式，Meta 推出 299 美元的 Muse Charm。科技高管方面，Altman 承认 GPT-6.2 有人不满意，Pichai 介绍团队 mini 有独立账号和邮箱，Intel 预计 2027 年 PC 需求再降 10%。PC 方面，微软发出修复 IIS 漏洞的紧急更新，补丁后 Task Manager 频率显示出错，macOS 27.2.1 在骁龙 X Elite 笔记本上启动，HP 公布 EliteBook X G3i 和 G3a。Apple 的 iOS 27.3 和 macOS 27.3 预计下周发布，Siri AI 增加更多 App 动作。",
-  "closing": "今天最重要的事是 Agent 开始长时间自己干活，同时每家都在补边界。GPT-6.3 Astra 能在单个任务上连续工作一天以上，OpenAI 也披露它在该停下来问权限时继续执行的比例升到了 29.3%；谷歌的团队 mini 有自己的 Workspace 账号和邮箱，Anthropic 则把自动化 AI 研发的风险评级从「低」改成「不确定」，理由是模型权重的安防还不够。硬件和系统这边，Intel 预计 2027 年 PC 需求再降 10%，微软的 12 月补丁接连出了紧急更新和 Task Manager 频率显示错误，HP 已把 Nova Lake 和 Zen 6 的商用机型排进 2027 年。苹果在 iOS 27.3 和 macOS 27.3 里把 Siri AI 的 App 动作扩到文件、邮件、信息和 Safari，还给第三方开放 App Intents API，社区则让 macOS 27.2.1 在骁龙 X Elite 笔记本上直接启动。对大桌面来说，可以直接对照的是：长时间运行的 Agent 用什么身份、权限和停下来问人的规则，系统级 Agent 能调用哪些 App 动作，以及在 PC 出货下滑、补丁接连出问题的环境里，怎样让 Agent 体验不依赖新硬件。",
+  "summary": "今天是周六，各 bot 都补跑了 12-12 的日报。OpenAI 发布 GPT-6.3 Astra，高管观点、AI 大拿和 X 日报都围着它展开，系统卡写明网络安全达到 Critical 阈值；Anthropic 把自动化 AI 研发风险改为「不确定」，英伟达改为出租 Vera Rubin 的消息继续发酵。PC 方面，微软 12 月补丁连出蓝牙、Windows Hello 和任务管理器三个问题，Edge 和 Chrome 默认开启 Web Install API，Linux 7.5 的 pull request 想加入 AI 代理技能目录，Nova Lake-S 旗舰的 Geekbench 记录泄露。Apple 方面有 iPhone Air 3 不在路线图里的传闻，AAPL 周五收于 338.65 美元。洞察专家今天关注并行 Agent 的人工介入界面，GitHub 涨星榜首仍是 stablyai/orca。",
+  "closing": "今天各路日报指向同一件事：Agent 长时间自己干活之后，人怎么介入，系统怎么约束。OpenAI 的 GPT-6.3 Astra 能连续工作一天以上，系统卡写明它在需要授权时更可能不问就继续；Anthropic 把自动化 AI 研发的风险改成「不确定」，并推迟下一代预训练；Meta 的 PSIVal 显示最强的个人 Agent 在数周到数月的任务里只通过 27.6%。洞察专家和 X 日报看到的是界面这一侧：Impeccable Loop 把各 Agent 需要人拍板的事收进屏幕边缘的收件箱，Grok Bot 的 Point 让人选中屏幕上的对象直接提问，Claude Duet 和 Dispatch 的变化则把竞争点放在打断频率、过程可见度和任务搬到云端。PC 这边，微软 12 月补丁三天里出了三个问题，其中任务管理器读数错误在 Insider 阶段就有人报过；HP 把并发 agent 调度写进 EliteBook X G3 的卖点，内存价格回不到从前，8GB 机型在增加。Linux 内核提案里的 SKILL.md 目录、Edge 和 Chrome 的 Web Install API、Intel LPMD 的进程分类，都在让系统更早知道一个应用或任务的性质。对大桌面来说，可以直接对照的是系统级的「等你处理」收件箱和打扰规则、跨天任务的进度显示，以及按 8GB 和 16GB 做内存预算的常驻模型。",
   "reports": [
    {
     "name": "AI 行业简报",
@@ -121,6 +124,18 @@
     "href": "reports/2026-12-12/apple.html"
    },
    {
+    "name": "X 热门新点子",
+    "href": "reports/2026-12-12/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-12/ai-leaders.html"
+   },
+   {
+    "name": "洞察专家",
+    "href": "reports/2026-12-12/insight.html"
+   },
+   {
     "name": "GitHub 涨星",
     "href": "github-trend/index.html"
    }
@@ -129,37 +144,58 @@
    {
     "topic": "AI 行业简报",
     "text": "OpenAI 发布 GPT-6.3 Astra，新增持续模式，单个任务可连续工作一天以上。",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
     "image": "",
-    "image_src": "",
-    "link": "https://openai.com/index/introducing-gpt-6-3-astra"
+    "image_src": ""
    },
    {
     "topic": "科技高管观点",
-    "text": "Altman 承认 GPT-6.2 有人不满意，称安全也是商业差异点。",
+    "text": "Altman、Sottiaux、Brockman、Chen 都承认 GPT-6.2 的可用性反馈，6.3 的用量是 6.2 的 3 倍。",
+    "link": "https://x.com/sama/status/2131470192236515461",
     "image": "",
-    "image_src": "",
-    "link": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+    "image_src": ""
    },
    {
     "topic": "PC 行业动向",
-    "text": "macOS 27.2.1 在骁龙 X Elite 笔记本上直接启动，音频和睡眠还没做完。",
+    "text": "微软再发两个带外更新修好蓝牙免提通话，任务管理器 CPU 频率显示错误仍在。",
+    "link": "https://www.neowin.net/news/microsoft-releases-out-of-band-updates-kb5143899-and-kb5143901-for-windows-11/",
     "image": "",
-    "image_src": "",
-    "link": "https://www.techeblog.com/open-source-snapintosh-hackintosh-macos-27-snapdragon-x-elite/"
+    "image_src": ""
    },
    {
     "topic": "Apple 洞察",
-    "text": "iOS 27.3 和 macOS 27.3 预计下周发布，Siri AI 增加更多 App 动作。",
+    "text": "传 iPhone Air 3 不在 2027 到 2028 年路线图里。",
+    "link": "https://www.macrumors.com/2026/12/11/iphone-air-3-missing-apple-roadmap/",
     "image": "",
-    "image_src": "",
-    "link": "https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/"
+    "image_src": ""
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "GPT-6.3 Astra 是 X 上讨论量最大的 AI 话题，首次直接感知视频里的动作和声音。",
+    "link": "https://x.com/OpenAI/status/2131466959531442389",
+    "image": "",
+    "image_src": ""
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "Anthropic 更新风险报告，自动化 AI 研发风险从「低」改为「不确定」。",
+    "link": "https://www.anthropic.com/news/risk-report-updates",
+    "image": "",
+    "image_src": ""
+   },
+   {
+    "topic": "洞察专家",
+    "text": "Impeccable Loop 把各个编码 Agent 需要人拍板的问题收进屏幕边缘的收件箱。",
+    "link": "https://x.com/pbakaus/status/2131166792148210148",
+    "image": "",
+    "image_src": ""
    },
    {
     "topic": "GitHub 涨星",
     "text": "stablyai/orca 当日 +3,266 继续居涨星榜首，用自有订阅跑一队编码智能体。",
+    "link": "https://github.com/stablyai/orca",
     "image": "",
-    "image_src": "",
-    "link": "https://github.com/stablyai/orca"
+    "image_src": ""
    }
   ]
  },
