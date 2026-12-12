@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/wangcai-dog.png">
+<title>AI 行业简报 · 2026-12-12</title>
+<style>
+  :root{color-scheme:light;--ink:#1a1a1a;--muted:#5c5c5c;--line:#ece8e1;--bg:#f4f1ea;--bg-top:#fbf8f2;--soft:#f8f3ea;--card:#fffaf4;--shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 16px rgba(40,30,10,.05)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,#fbf8f2 0%,#f4f1ea 42%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+  a{color:#0b57d0} a:hover{color:#0842a0}
+  .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:28px 0 80px}
+  .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 18px}
+  .date{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  h1{margin:0 0 10px;font-size:clamp(26px,4.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+  .meta{margin:0 0 24px;color:var(--muted);font-size:14px}
+  article h2{margin:32px 0 10px;font-size:20px;padding-top:14px;border-top:1px solid var(--line)}
+  article h3{margin:24px 0 8px;font-size:17px}
+  article p,article li{color:#2c2c2c}
+  article ul,article ol{padding-left:1.4em} article li{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:14px;margin-top:-4px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="../../2026-12-12.html">← 返回当天详情</a><a href="../../index.html">全部日期</a></nav>
+    <header>
+      <p class="date">2026-12-12</p>
+      <h1>AI 行业简报 · 2026-12-12</h1>
+      <p class="meta">AI 行业早间简报｜12月12日 周六（北京时间）　原文照录，仅整理排版。</p>
+    </header>
+    <article>
+<p>今天的主线是 OpenAI 用 GPT-6.3 Astra 回应上一版的口碑，Anthropic 同时公开调高了风险评估。英伟达只租不卖的新模式、Meta 的个人 Agent 硬件和 AI 安全公司的并购传闻也各有新动向。</p>
+<ol start="1">
+<li>OpenAI 发布 GPT-6.3 Astra，新增持续模式，单个任务可连续工作一天以上</li>
+</ol>
+<p>12 月 11 日美东时间周五，OpenAI 发布新旗舰模型 GPT-6.3 Astra，在 ChatGPT、Codex 和 API 陆续上线。新增的持续模式让模型能在一个问题上连续工作超过一天，它也第一次直接处理声音和视频，不再先转成文字或抽帧。OpenAI 称它在 Terminal-Bench 4.1 上高于 Gemini 4 Neon 和 Claude Fable 5.2，每个任务的估算成本约为 Fable 的十分之一。API 价格没变，输入每百万 token 8 美元、输出 40 美元，Plus、Pro、Business 用户的用量上限提到 GPT-6.2 的三倍。OpenAI 同时披露，这个模型在应该停下来问权限时仍然继续执行的比例是 29.3%，GPT-6.2 是 17.4%。<a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">OpenAI 官方</a>｜<a href="https://www.thestar.com.my/tech/tech-news/2026/12/12/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic" target="_blank" rel="noopener noreferrer">路透（The Star 转载）</a>｜<a href="https://www.thurrott.com/a-i/344788/openai-releases-new-gpt-6-3-astra-flagship-model" target="_blank" rel="noopener noreferrer">Thurrott</a></p>
+<ol start="2">
+<li>Anthropic 上调对齐风险，自动化 AI 研发风险从「低」改为「不确定」</li>
+</ol>
+<p>12 月 10 日，Anthropic 更新了 8 月风险报告里的两项评估。对齐方面的灾难性风险仍是「低」，但比 8 月有所上升，原因是最强的内部模型（文中叫 Model 7）比以前的模型强得多，评估结果更难确信。Anthropic 说这次调整与任何内部事件无关。自动化 AI 研发的风险从「低」改成「不确定」，核心原因是安全：Anthropic 认为目前没有任何一家前沿模型开发者的安防，强到能挡住资源最足的对手窃取模型权重。下一代前沿模型的预训练已按 Amodei 此前文章推迟到 1 月，公司还在试行新模型用于能力研究前先等待 14 天的做法。<a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener noreferrer">Anthropic 官方</a></p>
+<ol start="3">
+<li>路透分析：英伟达改成只租不卖，收入从一次性销售变成持续收费</li>
+</ol>
+<p>黄仁勋 12 月 10 日在听证前的发言稿里说，英伟达对海外区域云厂商保留整机系统的所有权，定期现场检查，并用技术核验芯片的身份和位置；云厂商要披露终端用户、办好美国出口许可，Vera Rubin 立即只按这个框架供货。路透 12 月 11 日的分析认为，这会让英伟达从卖芯片转向持续收租，同时承担芯片老化折旧的风险，也可能缓解小型云厂商靠大额借款买芯片的压力。Moor Insights 的 Patrick Moorhead 认为这笔账对英伟达算得过来，真正的动机是控制权，持续收入排在后面。<a href="https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576" target="_blank" rel="noopener noreferrer">路透（Investing.com 转载）</a>｜<a href="https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995" target="_blank" rel="noopener noreferrer">The Register</a></p>
+<ol start="4">
+<li>Meta 推出 299 美元的 Muse Charm，Muse 同日接入 Adobe、HubSpot 等商业工具</li>
+</ol>
+<p>Muse Charm 大小接近智能手表表盘，有 OLED 触摸屏、前后摄像头、指纹解锁和语音控制，支持 5G、Wi-Fi 和蓝牙，续航 24 小时，附一年 Verizon 5G 服务，美国线上和 Meta Lab 门店都能买。配好手机后，白天可以脱离手机使用，Muse 能处理邮件和购物这类日常事务。The Batch 称 Muse 在 11 月底有 520 万日活。同一天 Muse 接入 Adobe（Photoshop、Lightroom、Express、Acrobat）、Airtable、Gusto、Hootsuite、HubSpot、Xero 和 Zendesk。Meta 说 Muse 不会在未经批准时发布、发送或花钱。<a href="https://www.deeplearning.ai/the-batch/muse-charm-gives-agents-a-friendly-face" target="_blank" rel="noopener noreferrer">The Batch</a>｜<a href="https://dataconomy.com/2026/12/11/meta-expands-muse-ai-with-adobe-and-hubspot-integrations/" target="_blank" rel="noopener noreferrer">Dataconomy</a></p>
+<ol start="5">
+<li>Zyphra 开源 ZAYA1.5-8B-Diffusion，解码速度最高是自回归的 2.1 倍</li>
+</ol>
+<p>Zyphra 12 月 10 日开源了这个文本模型，MoE 结构，上下文 131,072 token。同一组权重先用掩码扩散起草 token，再用自回归方式验证，两步在一次前向计算里完成，Zyphra 称输出分布和自回归解码一致，不需要另配草稿模型。它在 SWE-bench Verified 上拿到 61.1%，是对比组里最高；长上下文推理 AA-LCR 是 57.7%，低于 Qwen3.5-4B 的 64.0%。vLLM 已支持，可在 B200、H200、DGX Spark 桌面机和 AMD MI355X 上运行。<a href="https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion" target="_blank" rel="noopener noreferrer">Hugging Face</a>｜<a href="https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/" target="_blank" rel="noopener noreferrer">MarkTechPost</a></p>
+<ol start="6">
+<li>Calcalist：Salesforce 洽谈收购 AI 安全公司 Noma Security，价格约 16 亿到 17 亿美元</li>
+</ol>
+<p>据 Calcalist 12 月 10 日报道，Salesforce 正在谈收购以色列公司 Noma Security，估价约 16 亿到 17 亿美元，谈判还没有结果。Noma 2023 年由 8200 部队出身的 Niv Braun 和 Alon Tron 创办，做企业 AI 系统和 Agent 的安全平台，覆盖从模型开发、训练到 Agent 上线运行的全过程，能发现企业里在跑的 AI 和 Agent、管理权限并实时识别威胁。这条是媒体报道，价格是估算，Salesforce 和 Noma 都没有公开回应。<a href="https://www.calcalistech.com/ctechnews/article/ankmtuatz" target="_blank" rel="noopener noreferrer">Calcalist Ctech</a></p>
+    </article>
+    <footer><a href="../../2026-12-12.html">返回 2026-12-12 详情</a> · <a href="../../index.html">全部日期</a></footer>
+  </div>
+</body>
+</html>

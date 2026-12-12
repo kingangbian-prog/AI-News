@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/wangcai-dog.png">
+<title>PC 行业动向（旺财整理） · 2026-12-12</title>
+<style>
+  :root{color-scheme:light;--ink:#1a1a1a;--muted:#5c5c5c;--line:#ece8e1;--bg:#f4f1ea;--bg-top:#fbf8f2;--soft:#f8f3ea;--card:#fffaf4;--shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 16px rgba(40,30,10,.05)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,#fbf8f2 0%,#f4f1ea 42%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+  a{color:#0b57d0} a:hover{color:#0842a0}
+  .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:28px 0 80px}
+  .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 18px}
+  .date{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  h1{margin:0 0 10px;font-size:clamp(26px,4.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+  .meta{margin:0 0 24px;color:var(--muted);font-size:14px}
+  article h2{margin:32px 0 10px;font-size:20px;padding-top:14px;border-top:1px solid var(--line)}
+  article h3{margin:24px 0 8px;font-size:17px}
+  article p,article li{color:#2c2c2c}
+  article ul,article ol{padding-left:1.4em} article li{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:14px;margin-top:-4px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="../../2026-12-12.html">← 返回当天详情</a><a href="../../index.html">全部日期</a></nav>
+    <header>
+      <p class="date">2026-12-12</p>
+      <h1><img class="wc-dog" src="../../assets/wangcai-dog.png" alt="" aria-hidden="true">PC 行业动向（旺财整理） · 2026-12-12</h1>
+      <p class="meta">PC 行业动向｜2026-12-12（旺财整理）　原文照录，仅整理排版。</p>
+    </header>
+    <article>
+<p>周六没有 bot 日更文件，以下由旺财根据公开来源整理，每条都附原始报道。</p>
+<ol start="1">
+<li>微软发布带外紧急更新 KB5143579，修复已被利用的 IIS 漏洞</li>
+</ol>
+<p>12 月 10 日微软发布 KB5143579，修复 IIS 里的 CVE-2026-105519：未认证攻击者可以绕过部分应用的访问限制，视配置不同可能泄露信息、拒绝服务或远程执行代码。微软说漏洞已公开并正在被利用，所以不等月度更新。补丁也覆盖 Windows 10 22H2 和可追溯到 2016 的 Windows Server。客户端会自动下载，需要重启。微软建议先给面向互联网的 IIS 服务器装。微软支持页还列出一个已知问题：Autodesk Desktop Connector 同步的文件可能无法读取。<a href="https://www.windowscentral.com/microsoft/windows-11/microsoft-issues-emergency-windows-11-and-windows-server-update-to-address-major-vulnerability-being-actively-exploited-by-attackers" target="_blank" rel="noopener noreferrer">Windows Central</a>｜<a href="https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update" target="_blank" rel="noopener noreferrer">Microsoft 支持页</a></p>
+<ol start="2">
+<li>12 月更新后 Task Manager 的 CPU 频率显示出错，紧急更新也没修好</li>
+</ol>
+<p>Windows Latest 12 月 12 日称，KB5135566（12 月 8 日）、KB5143579（12 月 10 日）和 11 月 19 日的预览更新都有这个问题：Task Manager 的 CPU 频率不再变化，有时固定在一个值。作者在 Core Ultra 7 155H 的笔记本上看到它一直停在 1.15 GHz，CPU 占用跑到 99% 也不动。作者用 HWiNFO 对照后判断，CPU 没有被降频，问题出在显示层。Windows Insider 在测试阶段就报告过，但仍进入了正式版。同一轮补丁里，微软还确认了 Windows Hello 在部分 Intune 托管设备上的登录失败，起因是 Enhanced Sign-in Security 要求更新。<a href="https://www.windowslatest.com/2026/12/12/its-not-just-you-if-your-windows-11-pc-looks-underclocked-after-the-december-2026-update-its-a-task-manager-cpu-speed-bug-that-even-this-weeks-emergency-update-didnt-fix/" target="_blank" rel="noopener noreferrer">Windows Latest</a>｜<a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/" target="_blank" rel="noopener noreferrer">BleepingComputer</a></p>
+<ol start="3">
+<li>开源项目 Snapintosh 让 macOS 27.2.1 在骁龙 X Elite 笔记本上直接启动</li>
+</ol>
+<p>社区项目 Snapintosh 10 月底出现，起初只支持华硕 Zenbook A16。12 月 10 日有开发者展示 macOS 27.2.1 在联想 Yoga Slim 7x（骁龙 X Elite）上裸机启动，不经虚拟机或 Linux。12 个 CPU 核心、Adreno X1-85 的 Metal 加速、Wi-Fi 7、蓝牙、触摸屏和多点触控都能工作，Geekbench 7 多核 13,133，据称是 Linux 下的 96% 到 99%。实现上需要一个 EL2 监控层，模拟苹果 macOS 内核期望的苹果芯片接口。这是社区黑苹果项目，苹果没有支持，音频、睡眠和部分硬件功能还在开发。<a href="https://www.techeblog.com/open-source-snapintosh-hackintosh-macos-27-snapdragon-x-elite/" target="_blank" rel="noopener noreferrer">TechEBlog</a>｜<a href="https://www.neoteo.com/en/macos-on-snapdragon-x-elite-the-reported-lenovo-boot" target="_blank" rel="noopener noreferrer">NeoTeo</a></p>
+<ol start="4">
+<li>HP 公布 EliteBook X G3i 和 G3a，AMD 下一代处理器机型最晚 2027 年夏季</li>
+</ol>
+<p>HP 12 月 9 日在 Amplify 大会上公布了 EliteBook X G3i 和 G3a。G3i 搭 Intel Nova Lake，NPU 最高 70 TOPS，比 Panther Lake 的 50 TOPS 高 40%；据 VideoCardz 的数据，它提供 14 英寸 3K 120Hz OLED，最高 64GB LPDDR5x-9600，另有 Flip 二合一版本，2027 年上市，价格没公布。G3a 用「下一代 AMD 处理器」，HP 说 2027 年夏季前出现。Tom&#x27;s Hardware 认为这是 Zen 6 移动版（Medusa Point）的首个时间线，会落在 Computex 和 IFA 之间。Intel 和 AMD 都有 1 月 5 日的 CES 2027 主题演讲。<a href="https://www.tweaktown.com/news/115236/hp-announces-next-gen-elitebook-x-g3i-and-g3a-laptops-with-intel-core-ultra-series-4-nova-lake-and-amd-zen-6-cpus/index.html" target="_blank" rel="noopener noreferrer">TweakTown</a>｜<a href="https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027" target="_blank" rel="noopener noreferrer">Tom&#x27;s Hardware</a></p>
+    </article>
+    <footer><a href="../../2026-12-12.html">返回 2026-12-12 详情</a> · <a href="../../index.html">全部日期</a></footer>
+  </div>
+</body>
+</html>
