@@ -101,10 +101,11 @@
    "Apple 洞察",
    "X 热门新点子",
    "AI 大拿言论",
+   "洞察专家",
    "GitHub 涨星"
   ],
-  "summary": "今天的主线是 AI 直接操作电脑：OpenAI 在 ChatGPT macOS 桌面端推出 Skydive，Google 免费上线在一个持续对话里后台办事的新 Gemini agent，DeepSeek 开源 V4.1-Flash-1214 并加强电脑操作，Claude 也推出了可自建的手机桌面小组件。监管上，美国国会出现 SAFE 和 TRACE 两份跨党派草案，可能直接影响开源权重的分发，英国提出「曼彻斯特契约」，Amodei 主张由政府给递归自我改进设速度上限。PC 方面，macOS 27.3 正式版把 AI 的设备控制和数据访问拆开，Windows Insider 预览版明年 1 月起只支持 UEFI，Xbox PC 应用用 Rust 重写后进入主页降到 1.7 秒。Apple 方面，Siri AI 加入繁体中文，Apple Intelligence 首次进入国行 Mac，手表的 Siri Recap 因隐私争议无限期推迟。GitHub 涨星榜（不含成人内容仓库）排在最前的是用 Rust 写的 Windows 任务管理器 Ray-lea/Argus。",
-  "closing": "今天各条线几乎都在讲同一件事：AI 开始直接接管电脑和手机的操作入口。OpenAI 的 Skydive 先上 Mac、说 Windows 随后，Google 的 Gemini agent 用一个长期线程在后台跨应用办事，Claude 把小组件做到手机桌面，DeepSeek 也把 computer use 做进了开源模型。系统层同一天给出回应，macOS 27.3 把 Agent 需要的权限拆细、允许只授权指定文件夹，并用常驻实时活动提示哪些 App 在用高权限，代价是被吐槽太打扰；Skydive 自己也因为实时操作改成读模型激活状态做安全检查，而且很耗额度。另一边管控在加码，美国两份草案可能限制开源权重下载，Suleyman 要求不给躲避关机的智能体提供算力，Apple 手表的随身收音功能因隐私争议撤下。对大桌面来说，AI 应用正在从上层接管交互，系统层需要尽快定下 Agent 的权限分级、操作过程的可见提示、随时打断和事后审计，同时把提示频率控制好，避免 macOS 这次被吐槽的打扰问题。",
+  "summary": "今天的主线是 AI 直接操作电脑：OpenAI 在 ChatGPT macOS 桌面端推出 Skydive，Google 免费上线在一个持续对话里后台办事的新 Gemini agent，DeepSeek 开源 V4.1-Flash-1214 并加强电脑操作，Claude 也推出了可自建的手机桌面小组件。监管上，美国国会出现 SAFE 和 TRACE 两份跨党派草案，可能直接影响开源权重的分发，英国提出「曼彻斯特契约」，Amodei 主张由政府给递归自我改进设速度上限。PC 方面，macOS 27.3 正式版把 AI 的设备控制和数据访问拆开，Windows Insider 预览版明年 1 月起只支持 UEFI，Xbox PC 应用用 Rust 重写后进入主页降到 1.7 秒。Apple 方面，Siri AI 加入繁体中文，Apple Intelligence 首次进入国行 Mac，手表的 Siri Recap 因隐私争议无限期推迟。GitHub 涨星榜（不含成人内容仓库）排在最前的是用 Rust 写的 Windows 任务管理器 Ray-lea/Argus。 洞察专家关注 Agent 直接进入屏幕和业务界面，同时 macOS 27.3 允许按文件夹授权，建议大桌面在系统层统一 Agent 的叠加显示与状态、用户接管规则和权限控制。",
+  "closing": "今天各条线几乎都在讲同一件事：AI 开始直接接管电脑和手机的操作入口。OpenAI 的 Skydive 先上 Mac、说 Windows 随后，Google 的 Gemini agent 用一个长期线程在后台跨应用办事，Claude 把小组件做到手机桌面，DeepSeek 也把 computer use 做进了开源模型。洞察专家从界面一侧补充，Skydive 能在屏幕上圈画标注，Gemini 用会变化的图标显示后台状态，千问办公把 20 余款第三方 SaaS 嵌进客户端，韩国 ESTsoft 的 ALagent 用桌面宠物接任务，遇到敏感信息会遮盖。系统层同一天给出回应，macOS 27.3 正式版把实时活动放进菜单栏，允许只给应用指定文件夹的权限；Apple 智能首批功能面向中国用户推出，接入千问，这次不含 Siri AI。另一边管控在加码，美国两份草案可能限制开源权重下载，Suleyman 要求不给躲避关机的智能体提供算力。对大桌面来说，系统层可以统一三件事：Agent 在屏幕上的叠加显示和状态展示，用户随时接管的规则，以及按文件夹、按内容过滤的权限控制。国内系统 AI 也可以参考 Apple 的分工，入口和文件上下文留在系统，模型交给合作方。",
   "reports": [
    {
     "name": "AI 行业简报",
@@ -129,6 +130,10 @@
    {
     "name": "AI 大拿言论",
     "href": "reports/2026-12-15/ai-leaders.html"
+   },
+   {
+    "name": "洞察专家",
+    "href": "reports/2026-12-15/insight.html"
    },
    {
     "name": "GitHub 涨星",
@@ -177,6 +182,13 @@
     "image": "",
     "image_src": "",
     "link": "https://x.com/markchen90/status/2132615940219281630"
+   },
+   {
+    "topic": "洞察专家",
+    "text": "Agent 正在直接进入屏幕和业务界面，Skydive 在屏幕上圈画，千问办公把 SaaS 软件嵌进客户端；大桌面可以在系统层统一叠加显示与状态、用户接管规则和按文件夹、按内容过滤的权限。",
+    "image": "",
+    "image_src": "",
+    "link": "https://openai.com/index/meet-skydive/"
    },
    {
     "topic": "GitHub 涨星",
