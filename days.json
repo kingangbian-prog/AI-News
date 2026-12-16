@@ -2292,5 +2292,100 @@
     "link": "https://github.com/Ray-lea/Argus"
    }
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "X 热门新点子",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "今天的主线是桌面 Agent 继续扩张：Meta 的 Muse 上架 Microsoft Store，任务放在云端虚拟机里执行，macOS 版 Gemini 的电脑操作也开放给了免费账户。OpenAI 报告称前沿企业用电脑操作 Agent 的概率是普通企业的 7 倍，Anthropic 内部同时在跑约 4.3 万个智能体，英伟达开源了 8B 决策模型 Nemotron 3.5 Decision。芯片和监管上，英伟达暂停向中国供应 L20 等几款合规 AI 芯片，参议员 Hawley 提出禁止向中国出口 AI 技术的法案。Apple 智能接入千问在国行上线，Mac mini 开始在休斯顿组装，Windows 下一版将移除 Legacy BIOS 启动组件。GitHub 涨星榜（不含成人内容仓库）排在最前的是 HeyGen 开源的 AI 视频编辑器 hyperframes。",
+  "closing": "今天 PC 桌面上又多了一家能替人操作电脑的 Agent：Meta 的 Muse 上架 Microsoft Store，Windows 负责人亲自转发欢迎，Google 也把 macOS 版 Gemini 的电脑操作开放给免费账户。两条路线开始分开，Muse 把任务放在云端虚拟机里跑，关机也不停，Gemini 和前一天的 Skydive 直接操作本机界面。需求侧的数据也跟上了，OpenAI 说前沿企业用电脑操作 Agent 的概率是普通企业的 7 倍，Anthropic 内部同时在跑约 4.3 万个智能体，英伟达开源了专做选工具、判断动作安全的 8B 决策模型。底层同样在变，Apple 智能接入千问在国行上线，App Store 开始测试对话式搜索，Windows 下一版不再支持 Legacy BIOS，英伟达暂停向中国供应几款合规 AI 芯片。对大桌面来说，系统要同时接住本机操作型和云端执行型两种 Agent，管好权限、打断、进度展示，以及本地文件交给云端的边界；决策类小模型适合放在端侧，给 Agent 做路由和安全检查。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-16/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-16/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-16/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-16/apple.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-12-16/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-16/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "Apple 智能接入千问在国行上线；英伟达暂停向中国供应 L20、RTX Pro 5000 和 RTX Pro 6000D 等几款合规 AI 芯片。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Meta 的 Muse 上了 Windows，Alexandr Wang 说「your pc just got a personal agent」，Windows 负责人 Pavan Davuluri 转发欢迎。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/alexandr_wang/status/2132880362108051754"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "Muse 上架 Microsoft Store，任务在云端虚拟机里执行；macOS 版 Gemini 的电脑操作开放给免费账户；下一版 Windows 11 将移除 Legacy BIOS 启动组件。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.neowin.net/news/meta-brings-its-popular-muse-personal-ai-agent-to-windows/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Mac mini 开始在休斯顿组装，新闻稿称它是「常开的 Agent 电脑」；27.4 beta 1 给 Safari 加了图片搜索，App Store 在测试对话式搜索。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "Musk 推 Grok Bot 做应用、管应用；Skydive 发布当天就有人做出开源复刻。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/elonmusk/status/2132729718835425443"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "OpenAI 研究员称内部模型证明了 Beal 猜想；Anthropic 说内部 agent 工作时长涨了约 500 倍，研究员中位数同时带最多 10 个 agent。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/sama/status/2132863679729144211"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "不含成人内容仓库，涨星最多的是 HeyGen 开源的 AI 视频编辑器 heygen-com/hyperframes（当日 +3,188）。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/heygen-com/hyperframes"
+   }
+  ]
  }
 ]
