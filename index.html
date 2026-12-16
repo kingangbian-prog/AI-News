@@ -101,10 +101,11 @@
    "Apple 洞察",
    "X 热门新点子",
    "AI 大拿言论",
+   "洞察专家",
    "GitHub 涨星"
   ],
-  "summary": "今天的主线是桌面 Agent 继续扩张：Meta 的 Muse 上架 Microsoft Store，任务放在云端虚拟机里执行，macOS 版 Gemini 的电脑操作也开放给了免费账户。OpenAI 报告称前沿企业用电脑操作 Agent 的概率是普通企业的 7 倍，Anthropic 内部同时在跑约 4.3 万个智能体，英伟达开源了 8B 决策模型 Nemotron 3.5 Decision。芯片和监管上，英伟达暂停向中国供应 L20 等几款合规 AI 芯片，参议员 Hawley 提出禁止向中国出口 AI 技术的法案。Apple 智能接入千问在国行上线，Mac mini 开始在休斯顿组装，Windows 下一版将移除 Legacy BIOS 启动组件。GitHub 涨星榜（不含成人内容仓库）排在最前的是 HeyGen 开源的 AI 视频编辑器 hyperframes。",
-  "closing": "今天 PC 桌面上又多了一家能替人操作电脑的 Agent：Meta 的 Muse 上架 Microsoft Store，Windows 负责人亲自转发欢迎，Google 也把 macOS 版 Gemini 的电脑操作开放给免费账户。两条路线开始分开，Muse 把任务放在云端虚拟机里跑，关机也不停，Gemini 和前一天的 Skydive 直接操作本机界面。需求侧的数据也跟上了，OpenAI 说前沿企业用电脑操作 Agent 的概率是普通企业的 7 倍，Anthropic 内部同时在跑约 4.3 万个智能体，英伟达开源了专做选工具、判断动作安全的 8B 决策模型。底层同样在变，Apple 智能接入千问在国行上线，App Store 开始测试对话式搜索，Windows 下一版不再支持 Legacy BIOS，英伟达暂停向中国供应几款合规 AI 芯片。对大桌面来说，系统要同时接住本机操作型和云端执行型两种 Agent，管好权限、打断、进度展示，以及本地文件交给云端的边界；决策类小模型适合放在端侧，给 Agent 做路由和安全检查。",
+  "summary": "今天的主线是桌面 Agent 继续扩张：Meta 的 Muse 上架 Microsoft Store，任务放在云端虚拟机里执行，macOS 版 Gemini 的电脑操作也开放给了免费账户。OpenAI 报告称前沿企业用电脑操作 Agent 的概率是普通企业的 7 倍，Anthropic 内部同时在跑约 4.3 万个智能体，英伟达开源了 8B 决策模型 Nemotron 3.5 Decision。芯片和监管上，英伟达暂停向中国供应 L20 等几款合规 AI 芯片，参议员 Hawley 提出禁止向中国出口 AI 技术的法案。Apple 智能接入千问在国行上线，Mac mini 开始在休斯顿组装，Windows 下一版将移除 Legacy BIOS 启动组件。GitHub 涨星榜（不含成人内容仓库）排在最前的是 HeyGen 开源的 AI 视频编辑器 hyperframes。 洞察专家关注桌面 Agent 的执行方式、入口和权限同时在变，建议大桌面在系统层提供后台执行空间和可见进度、多种调用方式，以及按应用、按能力类型的授权。",
+  "closing": "今天 PC 桌面上又多了一家能替人操作电脑的 Agent：Meta 的 Muse 上架 Microsoft Store，Windows 负责人亲自转发欢迎，Google 也把 macOS 版 Gemini 的电脑操作开放给免费账户。洞察专家补充了细节：Gemini 的电脑操作在 Mac 上放到独立虚拟显示器里后台运行，用户的屏幕和光标保持空闲，Windows 版加了 Alt+G 唤出的浮动小窗和窗口共享；Muse 的 Windows 客户端把文件读写和直接操作电脑拆成两项可选权限，花钱、发送消息或分享信息前先征得用户同意。入口也在合并，ChatGPT 把 Chat 和 Work 放进同一段对话，复杂任务时自动提高推理强度，Claude Code 在网页端和桌面端开始支持语音对话。权限方面，macOS 27.3 允许用户限定 Agent 只能控制哪些应用，每个应用可选 Ask First 或 At Any Time；联想 AI 主机 P7 今天在官网首发，可在本地运行 100B 级模型。需求侧的数据也跟上了，OpenAI 说前沿企业用电脑操作 Agent 的概率是普通企业的 7 倍，Anthropic 内部同时在跑约 4.3 万个智能体，英伟达开源了专做选工具、判断动作安全的 8B 决策模型；底层同样在变，Apple 智能接入千问在国行上线，Windows 下一版不再支持 Legacy BIOS，英伟达暂停向中国供应几款合规 AI 芯片。对大桌面来说，系统层可以把三件事接起来：给 Agent 提供后台执行空间和可见的进度，提供浮动入口、窗口共享和语音等多种调用方式，并按应用、按能力类型授权，敏感操作前保留确认；桌边的本地算力设备也可以算进本机和云端之外的执行位置。",
   "reports": [
    {
     "name": "AI 行业简报",
@@ -129,6 +130,10 @@
    {
     "name": "AI 大拿言论",
     "href": "reports/2026-12-16/ai-leaders.html"
+   },
+   {
+    "name": "洞察专家",
+    "href": "reports/2026-12-16/insight.html"
    },
    {
     "name": "GitHub 涨星",
@@ -177,6 +182,13 @@
     "image": "",
     "image_src": "",
     "link": "https://x.com/sama/status/2132863679729144211"
+   },
+   {
+    "topic": "洞察专家",
+    "text": "桌面 Agent 的执行方式、入口和权限在同时变化：Gemini 的电脑操作在独立虚拟显示器里后台运行，Windows 版加了 Alt+G 浮动小窗，macOS 27.3 可按应用限定 Agent 能控制什么；大桌面可以在系统层提供后台执行空间和可见进度、多种调用方式，以及按应用、按能力的授权。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
    },
    {
     "topic": "GitHub 涨星",
