@@ -2399,5 +2399,100 @@
     "link": "https://github.com/heygen-com/hyperframes"
    }
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "X 热门新点子",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "今天的主线是 AI 安全和监管：美国四个州的总检察长起诉 OpenAI、Anthropic、Google 等实验室，要求先暂停高风险模型，Google 发布了只给审核过的防守方使用的网络安全模型 Gemini Titanium，Jeff Dean 等人签公开信反对要求下载开源模型前做身份核验的 TRACE 法案。桌面 Agent 继续推进，OpenAI 的 Skydive 在 macOS 上给 Pro 和 Business 用户实时看屏幕并代为操作，Codex 桌面端把「Approve for me」设为默认审批方式，Claude for Outlook 对所有付费用户开放。PC 侧，联想 Legion 7n 成为第一款用 RTX Spark 的游戏本，Windows 安装程序开始检查 Secure Boot 证书，Windows 搜索可以直接计算、换算和以管理员身份打开终端。Apple 和美光签了 85 亿美元美国产内存协议，Bloomberg 称 Vision Pro 基本只卖库存、不再补货。GitHub 涨星榜（不含成人内容仓库）排在最前的是面向红队的自主黑客智能体 BitterSecurity/Decepticon。",
+  "closing": "今天 AI 安全和监管是主线：美国四个州的总检察长起诉 OpenAI、Anthropic、Google 等实验室，要求先暂停高风险模型，Google 同天发布只给审核过的防守方用的网络安全模型 Gemini Titanium，开源模型这边则在争 TRACE 法案的下载实名要求。桌面 Agent 继续往前走，OpenAI 的 Skydive 在 macOS 上实时看屏幕、自己点击和切应用，Codex 桌面端把「Approve for me」设为默认审批方式，大站对 ChatGPT agent 的拦截率在 11 月降了一半多。办公入口也在变，Claude for Outlook 全面开放，Aravind Srinivas 说文档、表格会在 AI 里被使用，Windows 搜索开始直接做计算、换算和以管理员身份打开终端。硬件和底层上，RTX Spark 机型扩到游戏本和翻转本，Windows 安装程序开始检查 Secure Boot 证书，Apple 和美光签了 85 亿美元美国产内存协议，Vision Pro 基本只卖库存。对大桌面来说，搜索框和助手正在变成能直接执行操作的入口，Agent 审批开始从人工确认转向机器代批，系统层需要把可见的进度、可收回的授权和敏感操作前的确认做好，同时留意网站放行和模型分发这些外部限制。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-17/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-17/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-17/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-17/apple.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-12-17/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-17/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "美国四州总检察长起诉 OpenAI、Anthropic、Google 等 AI 实验室，要求在独立监督员确认安全前暂停训练和发布高风险模型。",
+    "image": "",
+    "image_src": "",
+    "link": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Google 发布只给经审核防守方使用的网络安全模型 Gemini Titanium，同天发布能同时看、听、说的 Gemini Live Duplex 1。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/sundarpichai/status/2133230996388827377"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "联想 Legion 7n 官方图曝光，是第一款用 NVIDIA RTX Spark 的游戏本，RTX Spark 机型从轻薄本扩到游戏本。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.windowslatest.com/2026/12/17/exclusive-lenovo-legion-7n-is-the-first-gaming-laptop-with-nvidia-rtx-spark-and-its-built-on-the-legion-7a-15/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Apple 和美光签 85 亿美元美国产内存协议，美光 2028 年起为 Apple 自研基带生产 LPDDR5X。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "OpenAI 的 Skydive 在 macOS 上给 Pro 和 Business 用户使用，AI 实时看屏幕，自己点击、输入、切应用。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/i/status/2132557293476823050"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "Codex 桌面端把「Approve for me」设为默认审批方式，默认让自动审核替用户批准 agent 的操作。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/OpenAIDevs/status/2133268232807358505"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "不含成人内容仓库，涨星最多的是面向红队的自主黑客智能体 BitterSecurity/Decepticon（当日 +2,615）。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/BitterSecurity/Decepticon"
+   }
+  ]
  }
 ]
