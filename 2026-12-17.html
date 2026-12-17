@@ -518,7 +518,7 @@
     </header>
 
         <div class="map-bar">
-      <h2 class="section-label">资讯 · 7 条线 · 36 条要点</h2>
+      <h2 class="section-label">资讯 · 8 条线 · 42 条要点</h2>
     </div>
 
     <div class="tabs" id="tabs">
@@ -530,7 +530,8 @@
         <button type="button" class="tab" role="tab" id="tab-3" data-topic="3" aria-selected="false" aria-controls="topic-3" tabindex="-1">Apple 洞察</button>
         <button type="button" class="tab" role="tab" id="tab-4" data-topic="4" aria-selected="false" aria-controls="topic-4" tabindex="-1">X 热门新点子</button>
         <button type="button" class="tab" role="tab" id="tab-5" data-topic="5" aria-selected="false" aria-controls="topic-5" tabindex="-1">AI 大拿言论</button>
-        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">GitHub 涨星</button>
+        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">洞察专家</button>
+        <button type="button" class="tab" role="tab" id="tab-7" data-topic="7" aria-selected="false" aria-controls="topic-7" tabindex="-1">GitHub 涨星</button>
       </div>
       <div class="tab-panels">
       <section class="tab-panel is-active" role="tabpanel" id="panel-all" aria-labelledby="tab-all">
@@ -1095,6 +1096,111 @@
             <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-6">
               <span class="dot" aria-hidden="true"></span>
               <span class="topic-copy">
+                <span class="topic-name">洞察专家</span>
+                <span class="topic-meta">大桌面 AI 洞察 · 6 条</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="report" href="reports/2026-12-17/insight.html">查看日报</a></div>
+          </div>
+          <div class="items" id="all-items-6">
+          <article class="item is-open" id="all-t6-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Codex 桌面应用把「Approve for me」设为默认审批方式，由另一个 AI 审查员代为批准</span>
+                </span>
+                <span class="item-sum">独立的 AI 审查员检查待执行操作，批准后 Codex 继续执行；电脑操作按应用授权的提示仍直接交给用户</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i0"><p>事实：OpenAI Developers 官方账号在 X 上于 12 月 16 日 18:29（UTC），即 12 月 17 日 02:29（北京时间）发帖称，从当天起，Codex 桌面应用的默认审批设置改为「Approve for me」。如果用户本人或 ChatGPT Business、Enterprise 管理员此前已经选过审批设置，原设置不变。在「Approve for me」模式下，一个独立的 AI 审查员会检查待执行操作的效果、是否符合用户的请求，以及工作区策略是否允许。审查员批准后 Codex 继续执行；拒绝后，Codex 可以尝试更安全的做法，或停下来请用户输入。想自己逐项审批的用户，可以在输入框下方的权限控件中选择「Ask for approval」。OpenAI 文档说明，在标准工作区设置下，两种模式使用同一个沙箱；需要升级沙箱权限的命令、需要审批的网络请求、允许写入范围之外的文件编辑，以及需要审批的 MCP 或应用工具调用，都可能触发自动审查。电脑操作（Computer Use）按应用授权的提示仍直接交给用户。OpenAI 也写明，审查员可能出错，沙箱和工作区限制仍需保留。通过 ChatGPT 登录时，符合条件的自动审查不计入用量额度。</p><p>推断：审批环节开始由 AI 代劳，目的是减少用户被反复打断。代价是用户对 Agent 行为的直接把关变少。大桌面做系统级 Agent 授权时，可以把「由谁审批」作为一个可选项：用户自己批、AI 代批，或按风险分级，高风险操作仍交给用户，同时把 AI 代批的结果记录下来供用户事后查看。电脑操作的应用授权仍交给用户，说明跨应用控制的授权比命令执行更需要本人确认。</p><ul class="links"><li><a href="https://x.com/OpenAIDevs/status/2133268232807358505" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://developers.openai.com/codex/concepts/sandboxing/auto-review.md" rel="noopener noreferrer" target="_blank">developers.openai.com</a></li><li><a href="https://markenote.jp/article/13007" rel="noopener noreferrer" target="_blank">markenote.jp</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">腾讯 WorkBuddy Code 5.0 引入安全沙箱，AI 在范围内自行执行，无需逐一授权</span>
+                </span>
+                <span class="item-sum">AI 在规定范围内自行读写文件、执行常规命令，修改文件前自动保留备份，涉及风险的操作仍需用户确认</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i1"><p>事实：IT之家 12 月 15 日 15:23 报道，腾讯云当天下午宣布，AI 编程助手 CodeBuddy 更名为 WorkBuddy Code，同时发布 5.0 版本。5.0 引入安全沙箱，AI 可以在规定范围内自行读取文件、修改代码、执行常规命令，无需用户逐一授权；修改文件前 AI 会自动保留备份，涉及风险的操作仍需用户确认。新增的 /Goal 目标模式允许用户直接说明最终想要的结果和完成标准，AI 围绕目标持续编写代码、运行测试、修复问题，直到满足要求或遇到需要用户参与的问题。AI 工作过程中，用户可以直接补充新要求（Steer），或通过 /btw 顺便提问，不必打断当前任务；也可以从任意一轮对话分出新对话（Fork），把两种方案并排比较。WorkBuddy Code 现在可以直接操作浏览器，打开自己开发的网页，点击按钮、填写表单、检查运行效果，用户也可以在网页上选中元素告诉 AI 怎么改。重新设计的工作台可以在同一个窗口里管理不同项目、不同代码分支的任务，并显示哪些在执行、哪些已完成、哪些在等待回应。新增的会话轨迹视图可以查看每次模型调用的耗时和 Token 消耗。</p><p>推断：沙箱把授权从「每次操作都问」改成「先划定范围，范围内自行执行，范围外再确认」，和 Codex 的默认 AI 审查是两种减少打断的思路。大桌面为本地 Agent 提供执行环境时，可以同时提供范围授权和审查记录，并要求修改文件前自动备份，方便回退。同一窗口管理多个任务并区分执行中、已完成、等待回应，可以作为桌面 Agent 任务状态展示的参考。</p><ul class="links"><li><a href="https://www.ithome.com/1/042/121.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">美团 AI 浏览器 Tabbit 2.0 上线，本地任务模式在本机执行，支持一句话搭建桌面小应用</span>
+                </span>
+                <span class="item-sum">系统级沙箱把文件改动限制在用户授权的文件夹内，「妙用」生成的小应用可以保存到桌面</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i2"><p>事实：IT之家 12 月 15 日 10:28 报道，美团 14 日宣布旗下 AI 浏览器 Tabbit 2.0 上线，同时启用中文名「页问」，全功能 Linux 版也正式发布。新版本把 AI 执行环境从云端延伸到本机，推出基于 Codex CLI 的「本地任务模式」和「妙用」应用搭建功能。在本地任务模式下，用户可以指定本地磁盘中的任意文件夹作为项目目录，页问能在本机执行命令行、运行代码，读取并处理本地目录里的大型素材。据 Pandaily 转述雷峰网，该模式把浏览器自身的网页控制接口 Tabbit CLI 和本地文件权限连接起来，AI 处理网页任务时可以复用已登录的状态；系统级沙箱把文件改动限制在用户授权的文件夹内，生成的文档和表格可以在浏览器内预览和编辑。本地任务模式先向专业版会员开放，之后再向普通用户开放。「妙用」允许用户用一句话在本地搭建带独立背景的桌面小应用，记录默认存在本地，应用可以保存到桌面，也可以导出为只包含应用本身、不含个人本地数据的分享包。Linux 客户端支持 Ubuntu、Debian、Fedora、Arch Linux，以及 deepin 和 openKylin，覆盖 x86 和 ARM64。</p><p>推断：浏览器开始承担本地 Agent 的角色：在用户授权的文件夹里执行命令、处理文件，并把生成的小应用放到桌面。大桌面可以从系统层提供文件夹授权、本地执行沙箱和「生成的应用安装到桌面」的统一入口，让浏览器和各类 Agent 共用，避免每个应用各自实现一套。导出的分享包不含个人本地数据，这一点可以参考到桌面小应用的分享规则里。</p><ul class="links"><li><a href="https://www.ithome.com/1/041/919.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li><li><a href="https://pandaily.com/meituan-tabbit-2-0-ai-browser-local-task-mode-linux-client" rel="noopener noreferrer" target="_blank">pandaily.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">Claude 桌面版推出 Broadcast mode 测试版，分享画面时遮住邮箱、API 密钥等敏感信息</span>
+                </span>
+                <span class="item-sum">遮罩只作用于 Claude 界面内显示的内容，终端、浏览器标签页、系统通知和其他应用不在范围内</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i3"><p>事实：Anthropic 开发者官方账号 ClaudeDevs 在 X 上于 12 月 15 日 18:51（UTC），即 12 月 16 日 02:51（北京时间）宣布，Claude 桌面应用的 Broadcast mode 进入测试。它会隐藏屏幕上的敏感信息，包括邮箱、IP、账单信息、最近登录记录和 API 密钥，贴进对话里的密钥也包括在内，并提示可能无法识别所有内容。开启位置在 Settings 的 Desktop app 下。据 AlphaSignal，该功能面向所有个人方案，开关在 Settings &gt; Desktop app &gt; Broadcast mode；官方示范中，密码字段和带有 APIKEY、DBPASSWORD 等标签的代码行也会被遮住。据 Grenade 整理，账单页开启后整页显示「Hidden in broadcast mode」，姓名和概略位置不在遮蔽范围内。遮蔽只作用于 Claude 界面内显示的内容，终端窗口、浏览器标签页、系统通知和其他应用不在范围内；贴进对话的密钥仍是对话内容的一部分。</p><p>推断：Agent 应用越来越多地在对话里处理密钥、账单和客户信息，屏幕分享和录屏时容易泄露。目前这类遮罩由单个应用自己做，只能覆盖自己的窗口。大桌面可以考虑在系统层提供屏幕分享时的敏感信息遮罩，覆盖通知、多个应用窗口和屏幕角落的状态区，并在开始分享前提示用户检查。姓名不在遮蔽范围内，说明识别范围需要向用户讲清楚。</p><ul class="links"><li><a href="https://x.com/ClaudeDevs/status/2132911536733602047" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://alphasignal.ai/news/anthropic-s-claude-desktop-now-hides-api-keys-and-secrets-during-screen-shares" rel="noopener noreferrer" target="_blank">alphasignal.ai</a></li><li><a href="https://grenade.tw/blog/claude-broadcast-mode/" rel="noopener noreferrer" target="_blank">grenade.tw</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">联想 AI 主机 P7 首发，媒体报道售价 17999 元（新进展）</span>
+                </span>
+                <span class="item-sum">80GB 内存和 1TB SSD 版 12 月 16 日官网首发，联想知识库标的参考价是 19999 元，两者关系未核实</span>
+                <span class="badges"><span class="badge">4 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i4"><p>事实：12 月 16 日日报写到，联想 AI 主机 P7 定于 12 月 16 日在官网首发，当时未找到首发后的售价报道。新进展：IT之家 12 月 16 日 16:54 报道，P7 当天在联想官网首发上市，配备 80GB 内存和 1TB PCIe 4.0 SSD，售价 17999 元。P7 搭载此芯 P1 12 核 Arm SoC（32GB 内存）和后摩漫界 M50 独立 NPU（48GB 内存），支持移动电源供电，至高可运行 125B MoE 大模型。快科技同日报道的售价也是 17999 元。什么值得买的文章称，12 月 16 日上午 10 点开售，17999 元为 80G 配置版本的限时首发价。联想知识库页面把该配置的参考价格标为 ¥19,999，并注明实际价格以联想官方渠道为准。17999 元与 19999 元之间的关系（例如是否为原价与限时价）未核实，官网商品页未直接打开。</p><p>推断：专门跑本地大模型和 Agent 的边缘设备已经有了公开售价，接近两万元，面向的是开发者和专业用户，离普通消费者还远。大桌面规划本地执行时，可以把这类设备当作本机、云端之外的执行位置来预留，现阶段更可能先出现在企业和开发者场景。</p><ul class="links"><li><a href="https://www.163.com/dy/article/LE9LAJD00511B8LM.html" rel="noopener noreferrer" target="_blank">163.com</a></li><li><a href="https://finance.sina.com.cn/tech/discovery/2026-12-16/doc-inkeirqq1277257.shtml" rel="noopener noreferrer" target="_blank">finance.sina.com.cn</a></li><li><a href="https://post.smzdm.com/p/a4q6q047/" rel="noopener noreferrer" target="_blank">post.smzdm.com</a></li><li><a href="https://www.lenovo.com.cn/wiki/product-1059538.html" rel="noopener noreferrer" target="_blank">lenovo.com.cn</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">BVIO 完成 2200 万美元种子轮融资，Violoop 插在现有电脑上让 AI 看屏幕并操作电脑</span>
+                </span>
+                <span class="item-sum">Violoop 上有一个专门的物理按键，后果重大或不可逆的操作需要用户明确批准</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i5"><p>事实：PR Newswire 12 月 15 日 09:25（美国东部时间），即 12 月 15 日 22:25（北京时间）发布，BVIO Technology 宣布完成 2200 万美元种子轮融资，由蓝驰创投领投，清科创投、Genesis Capital、中金保时捷基金和奇富资本参投。BVIO 的首款产品 Violoop 是掌上大小的 AI 设备，可插到几乎任何现有电脑上，让 AI 看到、理解并操作用户已有的电脑，结合直接的电脑交互、本地智能、持续记忆和由用户控制的权限。Violoop 此前在 Kickstarter 上获得超过 340 万美元认购，售出超过 8500 台。发布稿称，Violoop 上有一个专门的物理按键，确保后果重大或不可逆的操作需要用户明确批准；个人信息保留在设备本地。BVIO 表示，新融资将用于扩大 Violoop 的生产和交付。</p><p>推断：除了软件 Agent 和边缘算力设备，还有一类外接硬件把 AI 当作电脑的「第二个用户」，用物理按键承担关键操作的确认。这说明用户对 Agent 操作的确认，除了屏幕弹窗外，也可能通过实体按键完成。大桌面可以关注这类外接设备接入系统时的权限和状态展示方式，例如系统如何识别外部设备发起的操作，并在桌面上标明当前是谁在控制电脑。Violoop 的具体连接方式和权限实现细节未核实。</p><ul class="links"><li><a href="https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html" rel="noopener noreferrer" target="_blank">prnewswire.com</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        <section class="topic is-open" id="all-topic-7" style="--branch:#b45309">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-7">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
                 <span class="topic-name">GitHub 涨星</span>
                 <span class="topic-meta">GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-17）</span>
               </span>
@@ -1102,10 +1208,10 @@
             </button>
             <div class="topic-links"><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div>
           </div>
-          <div class="items" id="all-items-6">
-          <article class="item is-open" id="all-t6-i0">
+          <div class="items" id="all-items-7">
+          <article class="item is-open" id="all-t7-i0">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">BitterSecurity/Decepticon 第 1</span>
@@ -1116,11 +1222,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i0"><p>面向红队的自主黑客智能体，Python。前一期也在榜上。 本期榜首涨幅 +2,615，第 50 名 +62；共 31 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i0"><p>面向红队的自主黑客智能体，Python。前一期也在榜上。 本期榜首涨幅 +2,615，第 50 名 +62；共 31 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i1">
+          <article class="item is-open" id="all-t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">heygen-com/hyperframes 第 2</span>
@@ -1131,11 +1237,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i1"><p>HeyGen 开源的 AI 视频编辑器，写 HTML 就能渲染 MP4，可配合 Claude Code、Codex 或免费 Studio 应用剪辑和重制视频，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/heygen-com/hyperframes" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i1"><p>HeyGen 开源的 AI 视频编辑器，写 HTML 就能渲染 MP4，可配合 Claude Code、Codex 或免费 Studio 应用剪辑和重制视频，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/heygen-com/hyperframes" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i2">
+          <article class="item is-open" id="all-t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">mattpocock/skills 第 4</span>
@@ -1146,11 +1252,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i2"><p>Matt Pocock 公开的智能体技能集合，Shell。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/mattpocock/skills" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i2"><p>Matt Pocock 公开的智能体技能集合，Shell。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/mattpocock/skills" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i3">
+          <article class="item is-open" id="all-t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">BaaRai/ARTEX 第 5</span>
@@ -1161,11 +1267,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i3"><p>AI 自主渗透测试系统，可自托管，不绑定模型，结论附证据；是 Autumn-27/ARTEX 的社区延续版本，AGPL-3.0，Go。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/BaaRai/ARTEX" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i3"><p>AI 自主渗透测试系统，可自托管，不绑定模型，结论附证据；是 Autumn-27/ARTEX 的社区延续版本，AGPL-3.0，Go。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/BaaRai/ARTEX" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i4">
+          <article class="item is-open" id="all-t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">horizon-rust/horizon 第 6</span>
@@ -1176,14 +1282,14 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i4"><p>用 Rust 重写的 Minecraft 26.3，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/horizon-rust/horizon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i4"><p>用 Rust 重写的 Minecraft 26.3，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/horizon-rust/horizon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
           </div>
         </section>
         </div>
         <article class="closing-card" id="closing-summary">
           <h2>今日总结</h2>
-          <p>今天 AI 安全和监管是主线：美国四个州的总检察长起诉 OpenAI、Anthropic、Google 等实验室，要求先暂停高风险模型，Google 同天发布只给审核过的防守方用的网络安全模型 Gemini Titanium，开源模型这边则在争 TRACE 法案的下载实名要求。桌面 Agent 继续往前走，OpenAI 的 Skydive 在 macOS 上实时看屏幕、自己点击和切应用，Codex 桌面端把「Approve for me」设为默认审批方式，大站对 ChatGPT agent 的拦截率在 11 月降了一半多。办公入口也在变，Claude for Outlook 全面开放，Aravind Srinivas 说文档、表格会在 AI 里被使用，Windows 搜索开始直接做计算、换算和以管理员身份打开终端。硬件和底层上，RTX Spark 机型扩到游戏本和翻转本，Windows 安装程序开始检查 Secure Boot 证书，Apple 和美光签了 85 亿美元美国产内存协议，Vision Pro 基本只卖库存。对大桌面来说，搜索框和助手正在变成能直接执行操作的入口，Agent 审批开始从人工确认转向机器代批，系统层需要把可见的进度、可收回的授权和敏感操作前的确认做好，同时留意网站放行和模型分发这些外部限制。</p>
+          <p>今天 AI 安全和监管是主线：美国四个州的总检察长起诉 OpenAI、Anthropic、Google 等实验室，要求先暂停高风险模型，Google 同天发布只给审核过的防守方用的网络安全模型 Gemini Titanium，开源模型这边则在争 TRACE 法案的下载实名要求。桌面 Agent 继续往前走，OpenAI 的 Skydive 在 macOS 上实时看屏幕、自己点击和切应用，Codex 桌面端把「Approve for me」设为默认审批方式，大站对 ChatGPT agent 的拦截率在 11 月降了一半多。洞察专家指出，桌面 Agent 的授权方式正在分化：Codex 默认由另一个 AI 审查员代为批准，腾讯 WorkBuddy Code 5.0 用安全沙箱划定范围、范围内自行执行，美团 Tabbit 2.0 把文件改动限制在用户授权的文件夹内，BVIO 的 Violoop 用专门的物理按键确认重大或不可逆的操作；Claude 桌面版的 Broadcast mode 测试版在屏幕分享时遮住邮箱、账单和 API 密钥等敏感信息，目前只覆盖 Claude 自己的界面。办公入口也在变，Claude for Outlook 全面开放，Aravind Srinivas 说文档、表格会在 AI 里被使用，Windows 搜索开始直接做计算、换算和以管理员身份打开终端。硬件和底层上，RTX Spark 机型扩到游戏本和翻转本，联想 AI 主机 P7 首发，媒体报道 80GB 版售价 17999 元，Windows 安装程序开始检查 Secure Boot 证书，Apple 和美光签了 85 亿美元美国产内存协议。对大桌面来说，系统级 Agent 权限可以把授权范围、审批主体和确认方式分开设计：先限定 Agent 能碰哪些文件夹和应用，再决定由用户、AI 还是实体按键来确认，并把代批结果记录下来；屏幕分享和录屏时的敏感信息遮罩适合在系统层统一处理，同时继续留意网站放行和模型分发这些外部限制。</p>
         </article>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-0" aria-labelledby="tab-0">
@@ -1682,11 +1788,106 @@
         </div>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-6" aria-labelledby="tab-6">
-        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-17）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="panel-meta"><p>大桌面 AI 洞察 · 6 条</p><div><a href="reports/2026-12-17/insight.html">查看日报</a></div></div>
         <div class="items">
           <article class="item is-open" id="t6-i0">
             <div class="item-head">
               <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Codex 桌面应用把「Approve for me」设为默认审批方式，由另一个 AI 审查员代为批准</span>
+                </span>
+                <span class="item-sum">独立的 AI 审查员检查待执行操作，批准后 Codex 继续执行；电脑操作按应用授权的提示仍直接交给用户</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i0"><p>事实：OpenAI Developers 官方账号在 X 上于 12 月 16 日 18:29（UTC），即 12 月 17 日 02:29（北京时间）发帖称，从当天起，Codex 桌面应用的默认审批设置改为「Approve for me」。如果用户本人或 ChatGPT Business、Enterprise 管理员此前已经选过审批设置，原设置不变。在「Approve for me」模式下，一个独立的 AI 审查员会检查待执行操作的效果、是否符合用户的请求，以及工作区策略是否允许。审查员批准后 Codex 继续执行；拒绝后，Codex 可以尝试更安全的做法，或停下来请用户输入。想自己逐项审批的用户，可以在输入框下方的权限控件中选择「Ask for approval」。OpenAI 文档说明，在标准工作区设置下，两种模式使用同一个沙箱；需要升级沙箱权限的命令、需要审批的网络请求、允许写入范围之外的文件编辑，以及需要审批的 MCP 或应用工具调用，都可能触发自动审查。电脑操作（Computer Use）按应用授权的提示仍直接交给用户。OpenAI 也写明，审查员可能出错，沙箱和工作区限制仍需保留。通过 ChatGPT 登录时，符合条件的自动审查不计入用量额度。</p><p>推断：审批环节开始由 AI 代劳，目的是减少用户被反复打断。代价是用户对 Agent 行为的直接把关变少。大桌面做系统级 Agent 授权时，可以把「由谁审批」作为一个可选项：用户自己批、AI 代批，或按风险分级，高风险操作仍交给用户，同时把 AI 代批的结果记录下来供用户事后查看。电脑操作的应用授权仍交给用户，说明跨应用控制的授权比命令执行更需要本人确认。</p><ul class="links"><li><a href="https://x.com/OpenAIDevs/status/2133268232807358505" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://developers.openai.com/codex/concepts/sandboxing/auto-review.md" rel="noopener noreferrer" target="_blank">developers.openai.com</a></li><li><a href="https://markenote.jp/article/13007" rel="noopener noreferrer" target="_blank">markenote.jp</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">腾讯 WorkBuddy Code 5.0 引入安全沙箱，AI 在范围内自行执行，无需逐一授权</span>
+                </span>
+                <span class="item-sum">AI 在规定范围内自行读写文件、执行常规命令，修改文件前自动保留备份，涉及风险的操作仍需用户确认</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i1"><p>事实：IT之家 12 月 15 日 15:23 报道，腾讯云当天下午宣布，AI 编程助手 CodeBuddy 更名为 WorkBuddy Code，同时发布 5.0 版本。5.0 引入安全沙箱，AI 可以在规定范围内自行读取文件、修改代码、执行常规命令，无需用户逐一授权；修改文件前 AI 会自动保留备份，涉及风险的操作仍需用户确认。新增的 /Goal 目标模式允许用户直接说明最终想要的结果和完成标准，AI 围绕目标持续编写代码、运行测试、修复问题，直到满足要求或遇到需要用户参与的问题。AI 工作过程中，用户可以直接补充新要求（Steer），或通过 /btw 顺便提问，不必打断当前任务；也可以从任意一轮对话分出新对话（Fork），把两种方案并排比较。WorkBuddy Code 现在可以直接操作浏览器，打开自己开发的网页，点击按钮、填写表单、检查运行效果，用户也可以在网页上选中元素告诉 AI 怎么改。重新设计的工作台可以在同一个窗口里管理不同项目、不同代码分支的任务，并显示哪些在执行、哪些已完成、哪些在等待回应。新增的会话轨迹视图可以查看每次模型调用的耗时和 Token 消耗。</p><p>推断：沙箱把授权从「每次操作都问」改成「先划定范围，范围内自行执行，范围外再确认」，和 Codex 的默认 AI 审查是两种减少打断的思路。大桌面为本地 Agent 提供执行环境时，可以同时提供范围授权和审查记录，并要求修改文件前自动备份，方便回退。同一窗口管理多个任务并区分执行中、已完成、等待回应，可以作为桌面 Agent 任务状态展示的参考。</p><ul class="links"><li><a href="https://www.ithome.com/1/042/121.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">美团 AI 浏览器 Tabbit 2.0 上线，本地任务模式在本机执行，支持一句话搭建桌面小应用</span>
+                </span>
+                <span class="item-sum">系统级沙箱把文件改动限制在用户授权的文件夹内，「妙用」生成的小应用可以保存到桌面</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i2"><p>事实：IT之家 12 月 15 日 10:28 报道，美团 14 日宣布旗下 AI 浏览器 Tabbit 2.0 上线，同时启用中文名「页问」，全功能 Linux 版也正式发布。新版本把 AI 执行环境从云端延伸到本机，推出基于 Codex CLI 的「本地任务模式」和「妙用」应用搭建功能。在本地任务模式下，用户可以指定本地磁盘中的任意文件夹作为项目目录，页问能在本机执行命令行、运行代码，读取并处理本地目录里的大型素材。据 Pandaily 转述雷峰网，该模式把浏览器自身的网页控制接口 Tabbit CLI 和本地文件权限连接起来，AI 处理网页任务时可以复用已登录的状态；系统级沙箱把文件改动限制在用户授权的文件夹内，生成的文档和表格可以在浏览器内预览和编辑。本地任务模式先向专业版会员开放，之后再向普通用户开放。「妙用」允许用户用一句话在本地搭建带独立背景的桌面小应用，记录默认存在本地，应用可以保存到桌面，也可以导出为只包含应用本身、不含个人本地数据的分享包。Linux 客户端支持 Ubuntu、Debian、Fedora、Arch Linux，以及 deepin 和 openKylin，覆盖 x86 和 ARM64。</p><p>推断：浏览器开始承担本地 Agent 的角色：在用户授权的文件夹里执行命令、处理文件，并把生成的小应用放到桌面。大桌面可以从系统层提供文件夹授权、本地执行沙箱和「生成的应用安装到桌面」的统一入口，让浏览器和各类 Agent 共用，避免每个应用各自实现一套。导出的分享包不含个人本地数据，这一点可以参考到桌面小应用的分享规则里。</p><ul class="links"><li><a href="https://www.ithome.com/1/041/919.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li><li><a href="https://pandaily.com/meituan-tabbit-2-0-ai-browser-local-task-mode-linux-client" rel="noopener noreferrer" target="_blank">pandaily.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">Claude 桌面版推出 Broadcast mode 测试版，分享画面时遮住邮箱、API 密钥等敏感信息</span>
+                </span>
+                <span class="item-sum">遮罩只作用于 Claude 界面内显示的内容，终端、浏览器标签页、系统通知和其他应用不在范围内</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i3"><p>事实：Anthropic 开发者官方账号 ClaudeDevs 在 X 上于 12 月 15 日 18:51（UTC），即 12 月 16 日 02:51（北京时间）宣布，Claude 桌面应用的 Broadcast mode 进入测试。它会隐藏屏幕上的敏感信息，包括邮箱、IP、账单信息、最近登录记录和 API 密钥，贴进对话里的密钥也包括在内，并提示可能无法识别所有内容。开启位置在 Settings 的 Desktop app 下。据 AlphaSignal，该功能面向所有个人方案，开关在 Settings &gt; Desktop app &gt; Broadcast mode；官方示范中，密码字段和带有 APIKEY、DBPASSWORD 等标签的代码行也会被遮住。据 Grenade 整理，账单页开启后整页显示「Hidden in broadcast mode」，姓名和概略位置不在遮蔽范围内。遮蔽只作用于 Claude 界面内显示的内容，终端窗口、浏览器标签页、系统通知和其他应用不在范围内；贴进对话的密钥仍是对话内容的一部分。</p><p>推断：Agent 应用越来越多地在对话里处理密钥、账单和客户信息，屏幕分享和录屏时容易泄露。目前这类遮罩由单个应用自己做，只能覆盖自己的窗口。大桌面可以考虑在系统层提供屏幕分享时的敏感信息遮罩，覆盖通知、多个应用窗口和屏幕角落的状态区，并在开始分享前提示用户检查。姓名不在遮蔽范围内，说明识别范围需要向用户讲清楚。</p><ul class="links"><li><a href="https://x.com/ClaudeDevs/status/2132911536733602047" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://alphasignal.ai/news/anthropic-s-claude-desktop-now-hides-api-keys-and-secrets-during-screen-shares" rel="noopener noreferrer" target="_blank">alphasignal.ai</a></li><li><a href="https://grenade.tw/blog/claude-broadcast-mode/" rel="noopener noreferrer" target="_blank">grenade.tw</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">联想 AI 主机 P7 首发，媒体报道售价 17999 元（新进展）</span>
+                </span>
+                <span class="item-sum">80GB 内存和 1TB SSD 版 12 月 16 日官网首发，联想知识库标的参考价是 19999 元，两者关系未核实</span>
+                <span class="badges"><span class="badge">4 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i4"><p>事实：12 月 16 日日报写到，联想 AI 主机 P7 定于 12 月 16 日在官网首发，当时未找到首发后的售价报道。新进展：IT之家 12 月 16 日 16:54 报道，P7 当天在联想官网首发上市，配备 80GB 内存和 1TB PCIe 4.0 SSD，售价 17999 元。P7 搭载此芯 P1 12 核 Arm SoC（32GB 内存）和后摩漫界 M50 独立 NPU（48GB 内存），支持移动电源供电，至高可运行 125B MoE 大模型。快科技同日报道的售价也是 17999 元。什么值得买的文章称，12 月 16 日上午 10 点开售，17999 元为 80G 配置版本的限时首发价。联想知识库页面把该配置的参考价格标为 ¥19,999，并注明实际价格以联想官方渠道为准。17999 元与 19999 元之间的关系（例如是否为原价与限时价）未核实，官网商品页未直接打开。</p><p>推断：专门跑本地大模型和 Agent 的边缘设备已经有了公开售价，接近两万元，面向的是开发者和专业用户，离普通消费者还远。大桌面规划本地执行时，可以把这类设备当作本机、云端之外的执行位置来预留，现阶段更可能先出现在企业和开发者场景。</p><ul class="links"><li><a href="https://www.163.com/dy/article/LE9LAJD00511B8LM.html" rel="noopener noreferrer" target="_blank">163.com</a></li><li><a href="https://finance.sina.com.cn/tech/discovery/2026-12-16/doc-inkeirqq1277257.shtml" rel="noopener noreferrer" target="_blank">finance.sina.com.cn</a></li><li><a href="https://post.smzdm.com/p/a4q6q047/" rel="noopener noreferrer" target="_blank">post.smzdm.com</a></li><li><a href="https://www.lenovo.com.cn/wiki/product-1059538.html" rel="noopener noreferrer" target="_blank">lenovo.com.cn</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">BVIO 完成 2200 万美元种子轮融资，Violoop 插在现有电脑上让 AI 看屏幕并操作电脑</span>
+                </span>
+                <span class="item-sum">Violoop 上有一个专门的物理按键，后果重大或不可逆的操作需要用户明确批准</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i5"><p>事实：PR Newswire 12 月 15 日 09:25（美国东部时间），即 12 月 15 日 22:25（北京时间）发布，BVIO Technology 宣布完成 2200 万美元种子轮融资，由蓝驰创投领投，清科创投、Genesis Capital、中金保时捷基金和奇富资本参投。BVIO 的首款产品 Violoop 是掌上大小的 AI 设备，可插到几乎任何现有电脑上，让 AI 看到、理解并操作用户已有的电脑，结合直接的电脑交互、本地智能、持续记忆和由用户控制的权限。Violoop 此前在 Kickstarter 上获得超过 340 万美元认购，售出超过 8500 台。发布稿称，Violoop 上有一个专门的物理按键，确保后果重大或不可逆的操作需要用户明确批准；个人信息保留在设备本地。BVIO 表示，新融资将用于扩大 Violoop 的生产和交付。</p><p>推断：除了软件 Agent 和边缘算力设备，还有一类外接硬件把 AI 当作电脑的「第二个用户」，用物理按键承担关键操作的确认。这说明用户对 Agent 操作的确认，除了屏幕弹窗外，也可能通过实体按键完成。大桌面可以关注这类外接设备接入系统时的权限和状态展示方式，例如系统如何识别外部设备发起的操作，并在桌面上标明当前是谁在控制电脑。Violoop 的具体连接方式和权限实现细节未核实。</p><ul class="links"><li><a href="https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html" rel="noopener noreferrer" target="_blank">prnewswire.com</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-7" aria-labelledby="tab-7">
+        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-17）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t7-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">BitterSecurity/Decepticon 第 1</span>
@@ -1697,11 +1898,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i0"><p>面向红队的自主黑客智能体，Python。前一期也在榜上。 本期榜首涨幅 +2,615，第 50 名 +62；共 31 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i0"><p>面向红队的自主黑客智能体，Python。前一期也在榜上。 本期榜首涨幅 +2,615，第 50 名 +62；共 31 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i1">
+          <article class="item is-open" id="t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">heygen-com/hyperframes 第 2</span>
@@ -1712,11 +1913,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i1"><p>HeyGen 开源的 AI 视频编辑器，写 HTML 就能渲染 MP4，可配合 Claude Code、Codex 或免费 Studio 应用剪辑和重制视频，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/heygen-com/hyperframes" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i1"><p>HeyGen 开源的 AI 视频编辑器，写 HTML 就能渲染 MP4，可配合 Claude Code、Codex 或免费 Studio 应用剪辑和重制视频，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/heygen-com/hyperframes" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i2">
+          <article class="item is-open" id="t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">mattpocock/skills 第 4</span>
@@ -1727,11 +1928,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i2"><p>Matt Pocock 公开的智能体技能集合，Shell。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/mattpocock/skills" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i2"><p>Matt Pocock 公开的智能体技能集合，Shell。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/mattpocock/skills" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i3">
+          <article class="item is-open" id="t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">BaaRai/ARTEX 第 5</span>
@@ -1742,11 +1943,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i3"><p>AI 自主渗透测试系统，可自托管，不绑定模型，结论附证据；是 Autumn-27/ARTEX 的社区延续版本，AGPL-3.0，Go。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/BaaRai/ARTEX" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i3"><p>AI 自主渗透测试系统，可自托管，不绑定模型，结论附证据；是 Autumn-27/ARTEX 的社区延续版本，AGPL-3.0，Go。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/BaaRai/ARTEX" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i4">
+          <article class="item is-open" id="t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">horizon-rust/horizon 第 6</span>
@@ -1757,7 +1958,7 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i4"><p>用 Rust 重写的 Minecraft 26.3，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/horizon-rust/horizon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i4"><p>用 Rust 重写的 Minecraft 26.3，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/horizon-rust/horizon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
         </div>
       </section>

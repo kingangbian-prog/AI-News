@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/wangcai-dog.png">
+<title>洞察专家 · 2026-12-17</title>
+<style>
+  :root{color-scheme:light;--ink:#1a1a1a;--muted:#5c5c5c;--line:#ece8e1;--bg:#f4f1ea;--bg-top:#fbf8f2;--soft:#f8f3ea;--card:#fffaf4;--shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 16px rgba(40,30,10,.05)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,#fbf8f2 0%,#f4f1ea 42%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+  a{color:#0b57d0} a:hover{color:#0842a0}
+  .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:28px 0 80px}
+  .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 18px}
+  .date{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  h1{margin:0 0 10px;font-size:clamp(26px,4.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+  .meta{margin:0 0 24px;color:var(--muted);font-size:14px}
+  article h2{margin:32px 0 10px;font-size:20px;padding-top:14px;border-top:1px solid var(--line)}
+  article h3{margin:24px 0 8px;font-size:17px}
+  article p,article li{color:#2c2c2c}
+  article ul,article ol{padding-left:1.4em} article li{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:14px;margin-top:-4px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="../../2026-12-17.html">← 返回当天详情</a><a href="../../index.html">全部日期</a></nav>
+    <header>
+      <p class="date">2026-12-17</p>
+      <h1>洞察专家 · 2026-12-17</h1>
+      <p class="meta">大桌面 AI 洞察 2026-12-17（周四）　原文照录，仅整理排版。</p>
+    </header>
+    <article>
+<p>过去两天桌面 AI 的新动态集中在 Agent 的授权和本地执行。OpenAI 把 Codex 桌面应用的默认审批方式改成由另一个 AI 审查员代为批准。腾讯 WorkBuddy Code 5.0 引入安全沙箱，让 AI 在规定范围内自行读写文件和执行常规命令。美团 AI 浏览器 Tabbit 2.0（中文名「页问」）把 AI 执行环境从云端延伸到本机，并支持用一句话搭建桌面小应用。Claude 桌面版推出 Broadcast mode 测试版，在分享画面时遮住屏幕上的敏感信息。硬件方面，联想 AI 主机 P7 于 12 月 16 日首发，媒体报道售价 17999 元；BVIO 为插在现有电脑上的 AI 设备 Violoop 完成 2200 万美元种子轮融资。</p>
+<h3>1. Codex 桌面应用把「Approve for me」设为默认审批方式，由另一个 AI 审查员代为批准</h3>
+<p>【事实】OpenAI Developers 官方账号在 X 上于 12 月 16 日 18:29（UTC），即 12 月 17 日 02:29（北京时间）发帖称，从当天起，Codex 桌面应用的默认审批设置改为「Approve for me」。如果用户本人或 ChatGPT Business、Enterprise 管理员此前已经选过审批设置，原设置不变。在「Approve for me」模式下，一个独立的 AI 审查员会检查待执行操作的效果、是否符合用户的请求，以及工作区策略是否允许。审查员批准后 Codex 继续执行；拒绝后，Codex 可以尝试更安全的做法，或停下来请用户输入。想自己逐项审批的用户，可以在输入框下方的权限控件中选择「Ask for approval」。OpenAI 文档说明，在标准工作区设置下，两种模式使用同一个沙箱；需要升级沙箱权限的命令、需要审批的网络请求、允许写入范围之外的文件编辑，以及需要审批的 MCP 或应用工具调用，都可能触发自动审查。电脑操作（Computer Use）按应用授权的提示仍直接交给用户。OpenAI 也写明，审查员可能出错，沙箱和工作区限制仍需保留。通过 ChatGPT 登录时，符合条件的自动审查不计入用量额度。</p>
+<p>来源：<a href="https://x.com/OpenAIDevs/status/2133268232807358505" target="_blank" rel="noopener noreferrer">https://x.com/OpenAIDevs/status/2133268232807358505</a> ；<a href="https://developers.openai.com/codex/concepts/sandboxing/auto-review.md" target="_blank" rel="noopener noreferrer">https://developers.openai.com/codex/concepts/sandboxing/auto-review.md</a> ；<a href="https://markenote.jp/article/13007" target="_blank" rel="noopener noreferrer">https://markenote.jp/article/13007</a></p>
+<p>【推断】审批环节开始由 AI 代劳，目的是减少用户被反复打断。代价是用户对 Agent 行为的直接把关变少。大桌面做系统级 Agent 授权时，可以把「由谁审批」作为一个可选项：用户自己批、AI 代批，或按风险分级，高风险操作仍交给用户，同时把 AI 代批的结果记录下来供用户事后查看。电脑操作的应用授权仍交给用户，说明跨应用控制的授权比命令执行更需要本人确认。</p>
+<h3>2. 腾讯 WorkBuddy Code 5.0 引入安全沙箱，AI 在范围内自行执行，无需逐一授权</h3>
+<p>【事实】IT之家 12 月 15 日 15:23 报道，腾讯云当天下午宣布，AI 编程助手 CodeBuddy 更名为 WorkBuddy Code，同时发布 5.0 版本。5.0 引入安全沙箱，AI 可以在规定范围内自行读取文件、修改代码、执行常规命令，无需用户逐一授权；修改文件前 AI 会自动保留备份，涉及风险的操作仍需用户确认。新增的 /Goal 目标模式允许用户直接说明最终想要的结果和完成标准，AI 围绕目标持续编写代码、运行测试、修复问题，直到满足要求或遇到需要用户参与的问题。AI 工作过程中，用户可以直接补充新要求（Steer），或通过 /btw 顺便提问，不必打断当前任务；也可以从任意一轮对话分出新对话（Fork），把两种方案并排比较。WorkBuddy Code 现在可以直接操作浏览器，打开自己开发的网页，点击按钮、填写表单、检查运行效果，用户也可以在网页上选中元素告诉 AI 怎么改。重新设计的工作台可以在同一个窗口里管理不同项目、不同代码分支的任务，并显示哪些在执行、哪些已完成、哪些在等待回应。新增的会话轨迹视图可以查看每次模型调用的耗时和 Token 消耗。</p>
+<p>来源：<a href="https://www.ithome.com/1/042/121.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/042/121.htm</a></p>
+<p>【推断】沙箱把授权从「每次操作都问」改成「先划定范围，范围内自行执行，范围外再确认」，和 Codex 的默认 AI 审查是两种减少打断的思路。大桌面为本地 Agent 提供执行环境时，可以同时提供范围授权和审查记录，并要求修改文件前自动备份，方便回退。同一窗口管理多个任务并区分执行中、已完成、等待回应，可以作为桌面 Agent 任务状态展示的参考。</p>
+<h3>3. 美团 AI 浏览器 Tabbit 2.0 上线，本地任务模式在本机执行，支持一句话搭建桌面小应用</h3>
+<p>【事实】IT之家 12 月 15 日 10:28 报道，美团 14 日宣布旗下 AI 浏览器 Tabbit 2.0 上线，同时启用中文名「页问」，全功能 Linux 版也正式发布。新版本把 AI 执行环境从云端延伸到本机，推出基于 Codex CLI 的「本地任务模式」和「妙用」应用搭建功能。在本地任务模式下，用户可以指定本地磁盘中的任意文件夹作为项目目录，页问能在本机执行命令行、运行代码，读取并处理本地目录里的大型素材。据 Pandaily 转述雷峰网，该模式把浏览器自身的网页控制接口 Tabbit CLI 和本地文件权限连接起来，AI 处理网页任务时可以复用已登录的状态；系统级沙箱把文件改动限制在用户授权的文件夹内，生成的文档和表格可以在浏览器内预览和编辑。本地任务模式先向专业版会员开放，之后再向普通用户开放。「妙用」允许用户用一句话在本地搭建带独立背景的桌面小应用，记录默认存在本地，应用可以保存到桌面，也可以导出为只包含应用本身、不含个人本地数据的分享包。Linux 客户端支持 Ubuntu、Debian、Fedora、Arch Linux，以及 deepin 和 openKylin，覆盖 x86 和 ARM64。</p>
+<p>来源：<a href="https://www.ithome.com/1/041/919.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/041/919.htm</a> ；<a href="https://pandaily.com/meituan-tabbit-2-0-ai-browser-local-task-mode-linux-client" target="_blank" rel="noopener noreferrer">https://pandaily.com/meituan-tabbit-2-0-ai-browser-local-task-mode-linux-client</a></p>
+<p>【推断】浏览器开始承担本地 Agent 的角色：在用户授权的文件夹里执行命令、处理文件，并把生成的小应用放到桌面。大桌面可以从系统层提供文件夹授权、本地执行沙箱和「生成的应用安装到桌面」的统一入口，让浏览器和各类 Agent 共用，避免每个应用各自实现一套。导出的分享包不含个人本地数据，这一点可以参考到桌面小应用的分享规则里。</p>
+<h3>4. Claude 桌面版推出 Broadcast mode 测试版，分享画面时遮住邮箱、API 密钥等敏感信息</h3>
+<p>【事实】Anthropic 开发者官方账号 ClaudeDevs 在 X 上于 12 月 15 日 18:51（UTC），即 12 月 16 日 02:51（北京时间）宣布，Claude 桌面应用的 Broadcast mode 进入测试。它会隐藏屏幕上的敏感信息，包括邮箱、IP、账单信息、最近登录记录和 API 密钥，贴进对话里的密钥也包括在内，并提示可能无法识别所有内容。开启位置在 Settings 的 Desktop app 下。据 AlphaSignal，该功能面向所有个人方案，开关在 Settings &gt; Desktop app &gt; Broadcast mode；官方示范中，密码字段和带有 APIKEY、DBPASSWORD 等标签的代码行也会被遮住。据 Grenade 整理，账单页开启后整页显示「Hidden in broadcast mode」，姓名和概略位置不在遮蔽范围内。遮蔽只作用于 Claude 界面内显示的内容，终端窗口、浏览器标签页、系统通知和其他应用不在范围内；贴进对话的密钥仍是对话内容的一部分。</p>
+<p>来源：<a href="https://x.com/ClaudeDevs/status/2132911536733602047" target="_blank" rel="noopener noreferrer">https://x.com/ClaudeDevs/status/2132911536733602047</a> ；<a href="https://alphasignal.ai/news/anthropic-s-claude-desktop-now-hides-api-keys-and-secrets-during-screen-shares" target="_blank" rel="noopener noreferrer">https://alphasignal.ai/news/anthropic-s-claude-desktop-now-hides-api-keys-and-secrets-during-screen-shares</a> ；<a href="https://grenade.tw/blog/claude-broadcast-mode/" target="_blank" rel="noopener noreferrer">https://grenade.tw/blog/claude-broadcast-mode/</a></p>
+<p>【推断】Agent 应用越来越多地在对话里处理密钥、账单和客户信息，屏幕分享和录屏时容易泄露。目前这类遮罩由单个应用自己做，只能覆盖自己的窗口。大桌面可以考虑在系统层提供屏幕分享时的敏感信息遮罩，覆盖通知、多个应用窗口和屏幕角落的状态区，并在开始分享前提示用户检查。姓名不在遮蔽范围内，说明识别范围需要向用户讲清楚。</p>
+<h3>5. 联想 AI 主机 P7 首发，媒体报道售价 17999 元（新进展）</h3>
+<p>【事实】12 月 16 日日报写到，联想 AI 主机 P7 定于 12 月 16 日在官网首发，当时未找到首发后的售价报道。新进展：IT之家 12 月 16 日 16:54 报道，P7 当天在联想官网首发上市，配备 80GB 内存和 1TB PCIe 4.0 SSD，售价 17999 元。P7 搭载此芯 P1 12 核 Arm SoC（32GB 内存）和后摩漫界 M50 独立 NPU（48GB 内存），支持移动电源供电，至高可运行 125B MoE 大模型。快科技同日报道的售价也是 17999 元。什么值得买的文章称，12 月 16 日上午 10 点开售，17999 元为 80G 配置版本的限时首发价。联想知识库页面把该配置的参考价格标为 ¥19,999，并注明实际价格以联想官方渠道为准。17999 元与 19999 元之间的关系（例如是否为原价与限时价）未核实，官网商品页未直接打开。</p>
+<p>来源：<a href="https://www.163.com/dy/article/LE9LAJD00511B8LM.html" target="_blank" rel="noopener noreferrer">https://www.163.com/dy/article/LE9LAJD00511B8LM.html</a> ；<a href="https://finance.sina.com.cn/tech/discovery/2026-12-16/doc-inkeirqq1277257.shtml" target="_blank" rel="noopener noreferrer">https://finance.sina.com.cn/tech/discovery/2026-12-16/doc-inkeirqq1277257.shtml</a> ；<a href="https://post.smzdm.com/p/a4q6q047/" target="_blank" rel="noopener noreferrer">https://post.smzdm.com/p/a4q6q047/</a> ；<a href="https://www.lenovo.com.cn/wiki/product-1059538.html" target="_blank" rel="noopener noreferrer">https://www.lenovo.com.cn/wiki/product-1059538.html</a></p>
+<p>【推断】专门跑本地大模型和 Agent 的边缘设备已经有了公开售价，接近两万元，面向的是开发者和专业用户，离普通消费者还远。大桌面规划本地执行时，可以把这类设备当作本机、云端之外的执行位置来预留，现阶段更可能先出现在企业和开发者场景。</p>
+<h3>6. BVIO 完成 2200 万美元种子轮融资，Violoop 插在现有电脑上让 AI 看屏幕并操作电脑</h3>
+<p>【事实】PR Newswire 12 月 15 日 09:25（美国东部时间），即 12 月 15 日 22:25（北京时间）发布，BVIO Technology 宣布完成 2200 万美元种子轮融资，由蓝驰创投领投，清科创投、Genesis Capital、中金保时捷基金和奇富资本参投。BVIO 的首款产品 Violoop 是掌上大小的 AI 设备，可插到几乎任何现有电脑上，让 AI 看到、理解并操作用户已有的电脑，结合直接的电脑交互、本地智能、持续记忆和由用户控制的权限。Violoop 此前在 Kickstarter 上获得超过 340 万美元认购，售出超过 8500 台。发布稿称，Violoop 上有一个专门的物理按键，确保后果重大或不可逆的操作需要用户明确批准；个人信息保留在设备本地。BVIO 表示，新融资将用于扩大 Violoop 的生产和交付。</p>
+<p>来源：<a href="https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html" target="_blank" rel="noopener noreferrer">https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html</a></p>
+<p>【推断】除了软件 Agent 和边缘算力设备，还有一类外接硬件把 AI 当作电脑的「第二个用户」，用物理按键承担关键操作的确认。这说明用户对 Agent 操作的确认，除了屏幕弹窗外，也可能通过实体按键完成。大桌面可以关注这类外接设备接入系统时的权限和状态展示方式，例如系统如何识别外部设备发起的操作，并在桌面上标明当前是谁在控制电脑。Violoop 的具体连接方式和权限实现细节未核实。</p>
+<h3>今天最值得大桌面关注的一点</h3>
+<p>桌面 Agent 的授权方式正在分化。Codex 桌面应用默认让另一个 AI 审查员代为批准，WorkBuddy Code 5.0 用沙箱划定范围，范围内自行执行，Tabbit 2.0 把文件改动限制在用户授权的文件夹内，Violoop 用物理按键确认重大操作。它们的共同点是减少用户被反复打断，同时保留高风险操作的确认。大桌面做系统级 Agent 权限时，可以把授权范围、审批主体和确认方式分开设计：先限定 Agent 能碰哪些文件夹和应用，再决定由用户、AI 还是实体按键来确认，并把代批结果记录下来。本地执行也在往前走，Tabbit 2.0 在本机处理文件并生成桌面小应用，联想 P7 以接近两万元的价格提供本地大模型算力。Claude 桌面版的 Broadcast mode 则提醒，屏幕上的敏感信息在分享和录屏时需要一层保护，这层保护适合放在系统层统一处理。</p>
+    </article>
+    <footer><a href="../../2026-12-17.html">返回 2026-12-17 详情</a> · <a href="../../index.html">全部日期</a></footer>
+  </div>
+</body>
+</html>
