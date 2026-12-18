@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/wangcai-dog.png">
+<title>洞察专家 · 2026-12-18</title>
+<style>
+  :root{color-scheme:light;--ink:#1a1a1a;--muted:#5c5c5c;--line:#ece8e1;--bg:#f4f1ea;--bg-top:#fbf8f2;--soft:#f8f3ea;--card:#fffaf4;--shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 16px rgba(40,30,10,.05)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,#fbf8f2 0%,#f4f1ea 42%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+  a{color:#0b57d0} a:hover{color:#0842a0}
+  .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:28px 0 80px}
+  .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 18px}
+  .date{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  h1{margin:0 0 10px;font-size:clamp(26px,4.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+  .meta{margin:0 0 24px;color:var(--muted);font-size:14px}
+  article h2{margin:32px 0 10px;font-size:20px;padding-top:14px;border-top:1px solid var(--line)}
+  article h3{margin:24px 0 8px;font-size:17px}
+  article p,article li{color:#2c2c2c}
+  article ul,article ol{padding-left:1.4em} article li{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:14px;margin-top:-4px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="../../2026-12-18.html">← 返回当天详情</a><a href="../../index.html">全部日期</a></nav>
+    <header>
+      <p class="date">2026-12-18</p>
+      <h1>洞察专家 · 2026-12-18</h1>
+      <p class="meta">大桌面 AI 洞察 2026-12-18（周五）　原文照录，仅整理排版。</p>
+    </header>
+    <article>
+<p>过去两天桌面 AI 的新动态集中在语音入口、实时桌面操作和本地执行位置。Claude 桌面版推出 Quick write 测试版，按住快捷键就能在几乎任何应用的光标处听写，或让 Claude 直接起草和修改文字。CyboPal Lab 发布实验性实时桌面操作助手 PauliBot，以 Apache 2.0 开源了 macOS 原生客户端和通信协议。Perplexity for Engineering 在 Mac 应用和命令行上线，任务放在云端协调，工具在连接的机器上执行，合上笔记本后任务可以继续。Signal 总裁 Meredith Whittaker 在访谈中称，系统级 AI Agent 的权限结构类似恶意软件。本地算力方面，谷歌 LiteRT 为桌面端新增英伟达、苹果、英特尔三种硬件加速后端；七彩虹 COLORFIRE 发布灵创 Mini Pro AI 智能体主机，官方定价 59999 元。</p>
+<h3>1. Claude 桌面版推出 Quick write 测试版，在几乎任何应用的光标处听写或让 Claude 起草</h3>
+<p>【事实】The Verge 12 月 17 日 18:12（UTC），即 12 月 18 日 02:12（北京时间）报道，Claude 桌面应用新增测试功能 Quick write，可以在 Windows、Mac 和 Linux 的其他应用里，按用户说的话直接输入文字，不必再从 Claude 应用里复制听写结果。用户在 Claude 设置里开启后，点击其他应用中的文本框，例如邮件草稿框，按住快捷键即可开始听写；也可以用第二个快捷键让 Claude 代为起草。Anthropic 称 Quick write 可在「almost any」其他应用或网站中使用，终端和密码框除外。该功能面向 Free、Pro、Max 和 Ultra 用户。Anthropic 官方说明，Quick write 只在按住快捷键时收音，不截屏；如果 Claude 需要读取窗口中用户未选中的文字，会先询问，除非用户已对该应用或网站选择始终允许。音频不会存储，请求和整理过的听写会以文字形式保存。Anthropic 帮助中心列出的要求是 Claude Desktop 19.28495.0 或更高版本，macOS 14 或更高版本、Windows，或使用 X11 的 Linux（不支持 Wayland）。听写快捷键在 macOS 上是按住右 Command，在 Windows 和 Linux 上是按住右 Ctrl；macOS 上还支持语音下达写作请求（右 Command 加右 Option）和键入请求（右 Option）。Quick write 不会写入终端、密码管理器、安全输入框、用户设定的禁止输入应用列表，以及任何非文本框的位置。用户可以在设置中指定 Claude 永远不输入的应用。同一篇官方文章还提到，语音模式的语言从 15 种增加到 50 种，Pro、Max、Ultra 和 Team 用户可以用语音给 Claude 布置任务，例如做演示文稿、写文档或更新表格，并在任务进行中继续对话。</p>
+<p>来源：<a href="https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation" target="_blank" rel="noopener noreferrer">https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation</a> ；<a href="https://claude.com/resources/articles/talk-instead-of-type" target="_blank" rel="noopener noreferrer">https://claude.com/resources/articles/talk-instead-of-type</a> ；<a href="https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop" target="_blank" rel="noopener noreferrer">https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop</a></p>
+<p>【推断】AI 输入正在从单独的聊天窗口进入用户当前所在的应用，结果直接写在光标位置。这类全局快捷键需要系统级的辅助功能权限和麦克风权限，并会读取当前窗口的文字。大桌面可以考虑在系统层提供统一的「按住说话，原地写入」能力，由系统管理哪些应用允许被写入、何时允许读取窗口内容，并给用户一个禁止列表和应用级开关，避免每个 AI 应用各自申请权限、各自维护规则。语音布置任务并在任务进行中继续对话，也提示语音可以作为多任务 Agent 的调度入口。</p>
+<h3>2. CyboPal Lab 发布实验性实时桌面操作助手 PauliBot，开源 macOS 原生客户端和通信协议</h3>
+<p>【事实】Pandaily 12 月 17 日报道，具身交互公司 CyboPal 旗下研究部门 CyboPal Lab 发布 PauliBot，一个实验性的实时操作助手，面向全球用户开放免费邀请制测试。团队在 GitHub 上以 Apache 2.0 许可证发布了 macOS 原生客户端和开放通信协议，附带中英文文档和测试套件。据 36 氪 12 月 16 日 18:42 的报道，PauliBot 可以接收桌面画面和语音指令，直接在打开的应用里操作，用户开口即可停止。36 氪引用的未加速演示中，用户在 macOS 文本文档里说「replace the second paragraph with Chinese」，约 3 秒后第二段被原地替换为中文，其余段落不变，随后弹出 3 项核验清单；说「organize my desktop」后，PauliBot 调用已沉淀的 Skill，用 2 步、约 2 秒把 42 个混杂文件按项目分进 3 个文件夹，每个 14 个文件，并返回核验回执。另一段演示中，用户口头要求调用本地 Codex 应用起草备忘录，中途轻声说「Stop」，执行立即暂停。演示还包括用同一句语音让桌面机械臂把屏幕抬到视线高度。36 氪称，CyboPal 团队约 80 人，其 Agent 首席工程师是开源项目 Leon 的创始人；GitHub 上的路线图包括后续的 Windows、Linux 和机器人操作适配。这些演示数据来自团队发布的素材，未见第三方独立测试。</p>
+<p>来源：<a href="https://pandaily.com/cybopal-lab-paulibot-real-time-desktop-assistant-macos" target="_blank" rel="noopener noreferrer">https://pandaily.com/cybopal-lab-paulibot-real-time-desktop-assistant-macos</a> ；<a href="https://eu.36kr.com/en/p/4114607440856580" target="_blank" rel="noopener noreferrer">https://eu.36kr.com/en/p/4114607440856580</a></p>
+<p>【推断】12 月 15 日日报写过 OpenAI Skydive 用语音或文字实时操作 Mac。PauliBot 是同一方向上的国内跟进，特点是开源客户端和协议，并强调在原位置直接交付结果、随时可暂停。演示中的核验清单和回执，说明实时操作之后需要让用户快速确认结果。大桌面可以把「原地执行、语音打断、结果回执」作为系统级实时 Agent 交互的参考，并关注开源协议是否会被第三方桌面 Agent 采用。机械臂联动屏幕属于硬件方向，短期内与桌面软件关系较弱。</p>
+<h3>3. Perplexity for Engineering 在 Mac 应用和命令行上线，任务在云端协调，可在其他机器上继续执行</h3>
+<p>【事实】9to5Mac 12 月 17 日 10:02（太平洋时间），即 12 月 18 日 02:02（北京时间）报道，Perplexity for Engineering 当天在 Perplexity Mac 应用和命令行上线。这个编程 Agent 可以在任务中途切换模型，可以同时运行多个编程 Agent，而且它们不必都在同一台电脑上运行。例如用户可以从 MacBook 发起任务，合上电脑后让 Agent 在另一台机器上继续工作。Perplexity 告诉 9to5Mac，在 12 月第一周，公司 80% 的拉取请求通过这个工具产生。Unite.AI 12 月 17 日报道，该产品面向 Pro 和 Max 订阅用户，命令行可在 macOS 和 Linux 上运行，任务可以使用笔记本、工作站、远程 Linux 服务器或 GPU 服务器。所有任务运行在 Code Mode 中，它保存对话、代码库知识和主要决策，因此更换模型提供方不会重置会话；两个模型也可以配对，一个写代码，另一个审查。Connected Devices 会导入已有的 SSH 配置，把本地和远程机器连接到 Mac 应用和命令行。产品架构把任务协调与执行分开，任务位于 Perplexity 云端，工具在连接的机器上运行；从 Mac 应用或命令行发起的任务可以在网页、Slack、iOS 或 Android 上跟踪，包括查看代码差异。Teammates 可以接受长期任务，保留活动历史，并在执行重大操作前要求批准。Perplexity 称其命令行在 Artificial Analysis Coding Agent Index v2.1 中得分 60.2，排名第一，结果日期为 12 月 17 日；该成绩由 Gemini 4 Carbon 写代码、Claude Opus 5.5 审查组成。成本和通过率的对比来自 Perplexity 自己的测试。</p>
+<p>来源：<a href="https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/" target="_blank" rel="noopener noreferrer">https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/</a> ；<a href="https://www.unite.ai/perplexity-launches-multi-model-coding-agent-for-engineers/" target="_blank" rel="noopener noreferrer">https://www.unite.ai/perplexity-launches-multi-model-coding-agent-for-engineers/</a></p>
+<p>【推断】编程 Agent 的任务状态开始和发起任务的那台电脑分离，任务在云端保留，执行可以落在笔记本、工作站或远程服务器上，用户换设备后仍能查看和介入。大桌面如果要支持跨设备的 Agent 任务，需要处理任务归属、执行机器的连接与授权，以及在手机或网页上查看进度和审批。一个模型写代码、另一个模型审查的配对方式，也和前两天日报中 Codex 由 AI 审查员代批的思路相近。</p>
+<h3>4. Signal 总裁 Whittaker：系统级 AI Agent 的权限结构类似恶意软件</h3>
+<p>【事实】The Verge 12 月 17 日 15:00（UTC），即 12 月 17 日 23:00（北京时间）发布 Decoder 播客访谈，嘉宾是 Signal Foundation 总裁 Meredith Whittaker。访谈介绍中写道，她称这种情况打破了操作系统与应用之间的界限，如果没有改变，Signal 可能在一两年内无法再为用户提供有意义的隐私保护。Whittaker 在访谈中说，这类 Agent 拥有非常广泛的权限，对熟悉 Unix 的人来说是 root 级别的权限，能够读取文件系统中的多个数据源，按自己的需要使用这些数据，把数据发送到外部，而且不会明确征求用户许可。她认为从软件架构角度看，这种系统「looks a lot like malware」。她还提到，Signal 已经在 iOS 和 Android 上采取措施阻止截屏，以防 Siri、Gemini 等 Agent 获取内容。这些是 Whittaker 的观点，访谈中没有给出具体的系统实现细节。</p>
+<p>来源：<a href="https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption" target="_blank" rel="noopener noreferrer">https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption</a></p>
+<p>【推断】桌面 Agent 要读取屏幕、文件和其他应用的数据，权限范围往往大于单个应用。应用开发者开始用阻止截屏等方式保护自己的内容，操作系统和应用之间的数据边界会成为争议点。大桌面设计系统级 AI 时，可以把 Agent 能读取哪些应用的屏幕和数据做成可见、可撤销的授权，并为注重隐私的应用提供声明自己内容不可被 Agent 读取的机制，同时记录 Agent 访问过哪些数据。</p>
+<h3>5. 谷歌 LiteRT 为桌面端新增加速后端，Gemma 4 在英伟达、苹果、英特尔硬件上本地运行提速</h3>
+<p>【事实】谷歌开发者博客 12 月 17 日发布文章，介绍端侧推理运行时 LiteRT 新增三个桌面加速后端，开发者通过同一套 LiteRT API 调用，不需要针对厂商改写代码。IT之家 12 月 18 日 07:24 也作了报道。第一，NVIDIA TensorRT RTX 后端在 Windows 和 Linux 上运行，GeForce RTX 5080 处理 64k 上下文时，Gemma 4 26B-A4B 的预填充速度比 llama.cpp 快 1.6 倍，解码快 1.4 倍，首字等待时间从 15.1 秒降到 9.0 秒；这张 16GB 显存的显卡可支持 256k 上下文。第二，Apple Core AI 后端在搭载 M4 Pro 的 MacBook Pro 上，用神经网络引擎运行 Gemma 4 E2B 做文档摘要，比 LiteRT 的 GPU 后端快 1.5 倍，能耗低 13.2 倍。第三，OpenVINO 后端让 Gemma 4 12B 在英特尔酷睿 Ultra 系列 3 的 NPU 上运行，与集成显卡相比解码快约 1.3 倍，每个 token 的 SoC 解码能耗约为一半。谷歌称，这些数据来自 2026 年 12 月的内部基准测试。文章还提到，TensorRT RTX 后端也可用于搭载 NVIDIA RTX Spark 的 Microsoft Surface Laptop Ultra 等笔记本。</p>
+<p>来源：<a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/" target="_blank" rel="noopener noreferrer">https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</a> ；<a href="https://www.ithome.com/1/043/801.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/043/801.htm</a></p>
+<p>【推断】桌面本地模型的运行时开始统一调用不同厂商的 GPU 和 NPU，应用开发者不必分别适配。对大桌面来说，这意味着本地模型可以更多地跑在 NPU 上，降低后台 AI 功能的能耗。系统可以考虑提供统一的本地模型运行服务，让多个应用共享模型，并按任务类型把推理分配到 NPU、GPU 或 CPU。</p>
+<h3>6. 七彩虹 COLORFIRE 发布灵创 Mini Pro AI 智能体主机，192GB 统一内存，官方定价 59999 元</h3>
+<p>【事实】快科技 12 月 17 日 15:36 报道，七彩虹旗下 COLORFIRE 当天联合京东、AMD 发布灵创 Mini Pro。首发配置为 192GB 内存加 4TB 存储，官方定价 59999 元，首发立减 2000 元，到手价 57999 元，晒单另赠 500 元京东 E 卡；12 月 17 日 18 点开售，首发优惠持续到 12 月 22 日。玩亦可及 12 月 17 日报道，该机处理器为 AMD 锐龙 AI Max+ PRO 495，配备 192GB LPDDR5X 统一内存，官方给出的显存划拨上限为 160GB，机身体积约 3.79L，官方称单机最高可运行 3000 亿参数级的本地大模型。配套软件是七彩虹自研的 ORiLY 本地智能体，可自动识别本机配置并一键完成适配模型的下载、配置与调参，现场演示了用自然语言调节屏幕、性能、风扇、扬声器、氛围灯等。官方公布的推理数据为单用户、单会话口径。</p>
+<p>来源：<a href="https://post.smzdm.com/p/a4q6376k/" target="_blank" rel="noopener noreferrer">https://post.smzdm.com/p/a4q6376k/</a> ；<a href="https://wanyr.com/2026/12/colorfire-mini-pro-ai-192gb.html" target="_blank" rel="noopener noreferrer">https://wanyr.com/2026/12/colorfire-mini-pro-ai-192gb.html</a></p>
+<p>【推断】继联想 AI 主机 P7 之后，又有厂商推出面向本地大模型和智能体的主机，价格接近 6 万元，定位企业和重度开发者。配套的本地智能体已经能用自然语言调节风扇、灯光等整机设置，说明本地 Agent 开始承担系统设置的控制。大桌面可以关注这类主机上本地 Agent 调用系统设置的接口和权限方式，以及本地模型在多大程度上能承担桌面助手的日常任务。多智能体并发时的实际表现仍待实测。</p>
+<h3>今天最值得大桌面关注的一点</h3>
+<p>桌面 AI 的入口、执行位置和权限边界同时在变化。入口上，Claude Quick write 让用户在当前应用里按住快捷键说话，结果直接写在光标处；PauliBot 用语音指令在原位置操作桌面，并允许用户随时叫停。执行位置上，Perplexity for Engineering 把任务协调放在云端，执行放在连接的机器上，合上笔记本后任务继续；LiteRT 让本地模型在各家 GPU 和 NPU 上更快运行，七彩虹灵创 Mini Pro 则提供大内存的本地智能体主机。权限边界上，Whittaker 对系统级 Agent 权限的批评，指向 Agent 读取屏幕和其他应用数据时缺少明确授权。大桌面可以在系统层统一处理这几件事：为全局语音输入和实时操作提供应用级的写入与读取授权，为跨设备任务提供可见的状态和审批入口，为本地模型提供共享的运行服务，并让用户随时看到 Agent 访问了什么、在哪台机器上执行。</p>
+    </article>
+    <footer><a href="../../2026-12-18.html">返回 2026-12-18 详情</a> · <a href="../../index.html">全部日期</a></footer>
+  </div>
+</body>
+</html>
