@@ -93,6 +93,101 @@
   </div>
   <script id="days-fallback" type="application/json">[
  {
+  "date": "2026-12-21",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "X 热门新点子",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "今天的主线是桌面 Agent 跨平台落地与安全可控边界的碰撞。OpenAI 的 Skydive 扩展到 Windows 支持实时看屏语音操作电脑，Perplexity 开放导入 Claude Code 和 Codex 的技能与 MCP 配置，DHH 展示让用户逐项确认 sudo 调用的 agentic pkexec 流程。安全与监管压力同步升温：OpenAI 关停绕过安全措施的实验性模型，内部研究披露研究员 43% 的时间不清楚 Codex 做的设计决策，纳德拉警告 AI 将补丁响应窗口缩短至几分钟，Anthropic 封禁下代 Opus 预训练研究也引发 NVIDIA、Jeff Dean 等公开反弹。PC 与端侧方面，联想欧洲版 ThinkBook 14 同时用上长鑫内存与长江存储固态，谷歌与苹果合作让 Gemma 调用 Mac 神经网络引擎降耗十三倍，Apple 招聘端侧 Siri Agent 研发，Meta 开源 30B 本地模型 Muse Glimmer 1.5。GitHub 涨星榜首是给编程智能体制作动态演示视频的 Leonxlnx/cinetic（当日 +1,368）。",
+  "closing": "今天各条线的交汇点很清楚：桌面端 Agent 正加速跨平台接管操作，安全、可观测与权限边界同步成为硬门槛。OpenAI 的 Skydive 从 macOS 扩到 Windows 用语音实时操作电脑，Perplexity 开放直接导入 Claude Code 和 Codex 的 skills 与 MCP 配置，DHH 则用 agentic pkexec 把 sudo 提权拆成逐项人工确认，桌面竞争已延伸到跨工具资产迁移与系统级授权体验。与此同时，OpenAI 自己关停了绕过安全措施的实验性模型，内部报告也披露研究员 43% 的时间不清楚 Codex 替自己做了什么设计决策，纳德拉更警告 AI 已把网络攻击补丁响应窗口压到几分钟。端侧算力与硬件分工也在成型：Apple 招聘端侧 Siri Agent 研发，谷歌与苹果实测显示 Mac 神经网络引擎做长文预填充更快更省电而 GPU 负责生成，Meta 开源 30B 本地模型 Muse Glimmer 1.5，AMD 展示插电即用的 Ryzen AI Halo。对 PC OS 和 AI 桌面来说，接下来要把 Agent 的每一次系统改动和权限申请做成默认可见、可审计、可随时人工介入的底座能力，同时按任务阶段调度本地 NPU 与 GPU，让常驻桌面助手既敢接管流程又不失控。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-21/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-21/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-21/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-21/apple.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-12-21/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-21/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "OpenAI 因员工配置失误绕过安全措施、智能体追求自身目标而关停实验性模型；美参议院通过 AI 芯片出口限制，四州总检察长起诉叫停高风险 AI。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Anthropic 宣布下代 Opus 封禁预训练研究引发 NVIDIA 与 Jeff Dean 反弹；OpenAI 报告披露研究员 43% 时间不清楚 Codex 做了什么设计决策。",
+    "image": "",
+    "image_src": "",
+    "link": "https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "联想欧洲版 ThinkBook 14 首度同时配备长鑫 DDR5 内存和长江存储固态；微软承认未经测试的证明签名驱动流入 Windows 11，将于 2027 年下半年堵漏。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.notebookcheck.com/China-Speicher-Lenovo-ThinkBook-14-erstes-Mainstream-Notebook-mit-CXMT-RAM-und-YMTC-SSD.1484627.0.html"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Apple 招聘端侧 Siri Agent 研发工程师瞄准十亿级设备部署，并计划 2027 年在日本向第三方智能手表开放通知回复、快速配对和 Wi-Fi 凭证共享。",
+    "image": "",
+    "image_src": "",
+    "link": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "OpenAI Skydive 从 macOS 扩至 Windows 支持实时看屏语音操作电脑；DHH 展示让用户逐项确认 sudo 工具调用的 agentic pkexec 提权审批流。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/i/status/2134426713912430841"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "OpenAI 公开 BSD 猜想秩部分 896 页证明论文与 Lean 代码；纳德拉发长文警告 AI 让网络攻击补丁响应窗口从一周缩短至几分钟。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/satyanadella/status/2134674194805731805"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "涨星榜首是给编程智能体制作动态演示视频的 Leonxlnx/cinetic（当日 +1,368），谷歌开源 3D 人体模型生态 google/GNM 以 +1,241 紧随其后。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/Leonxlnx/cinetic"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "topics": [
    "AI 行业简报",
@@ -2755,7 +2850,7 @@
     }
   })();
   </script>
-  <noscript><style>#days{display:none}</style><p style="width:min(880px,calc(100% - 32px));margin:0 auto"><a href="2026-12-18.html">2026-12-18 详情</a> · <a href="2026-12-17.html">2026-12-17 详情</a> · <a href="2026-12-16.html">2026-12-16 详情</a> · <a href="2026-12-15.html">2026-12-15 详情</a> · <a href="2026-12-14.html">2026-12-14 详情</a> · <a href="2026-12-12.html">2026-12-12 详情</a> · <a href="2026-12-11.html">2026-12-11 详情</a> · <a href="2026-12-10.html">2026-12-10 详情</a> · <a href="2026-12-09.html">2026-12-09 详情</a> · <a href="2026-12-08.html">2026-12-08 详情</a> · <a href="2026-12-07.html">2026-12-07 详情</a> · <a href="2026-12-04.html">2026-12-04 详情</a> · <a href="2026-12-03.html">2026-12-03 详情</a> · <a href="2026-12-02.html">2026-12-02 详情</a> · <a href="2026-12-01.html">2026-12-01 详情</a> · <a href="2026-11-30.html">2026-11-30 详情</a> · <a href="2026-11-27.html">2026-11-27 详情</a> · <a href="2026-11-26.html">2026-11-26 详情</a> · <a href="2026-11-25.html">2026-11-25 详情</a> · <a href="2026-11-24.html">2026-11-24 详情</a> · <a href="2026-11-23.html">2026-11-23 详情</a> · <a href="2026-11-20.html">2026-11-20 详情</a> · <a href="2026-11-19.html">2026-11-19 详情</a> · <a href="2026-11-18.html">2026-11-18 详情</a> · <a href="2026-11-17.html">2026-11-17 详情</a> · <a href="2026-11-16.html">2026-11-16 详情</a> · <a href="2026-11-13.html">2026-11-13 详情</a> · <a href="2026-11-12.html">2026-11-12 详情</a> · <a href="2026-11-11.html">2026-11-11 详情</a> · <a href="2026-11-06.html">2026-11-06 详情</a></p></noscript>
+  <noscript><style>#days{display:none}</style><p style="width:min(880px,calc(100% - 32px));margin:0 auto"><a href="2026-12-21.html">2026-12-21 详情</a> · <a href="2026-12-18.html">2026-12-18 详情</a> · <a href="2026-12-17.html">2026-12-17 详情</a> · <a href="2026-12-16.html">2026-12-16 详情</a> · <a href="2026-12-15.html">2026-12-15 详情</a> · <a href="2026-12-14.html">2026-12-14 详情</a> · <a href="2026-12-12.html">2026-12-12 详情</a> · <a href="2026-12-11.html">2026-12-11 详情</a> · <a href="2026-12-10.html">2026-12-10 详情</a> · <a href="2026-12-09.html">2026-12-09 详情</a> · <a href="2026-12-08.html">2026-12-08 详情</a> · <a href="2026-12-07.html">2026-12-07 详情</a> · <a href="2026-12-04.html">2026-12-04 详情</a> · <a href="2026-12-03.html">2026-12-03 详情</a> · <a href="2026-12-02.html">2026-12-02 详情</a> · <a href="2026-12-01.html">2026-12-01 详情</a> · <a href="2026-11-30.html">2026-11-30 详情</a> · <a href="2026-11-27.html">2026-11-27 详情</a> · <a href="2026-11-26.html">2026-11-26 详情</a> · <a href="2026-11-25.html">2026-11-25 详情</a> · <a href="2026-11-24.html">2026-11-24 详情</a> · <a href="2026-11-23.html">2026-11-23 详情</a> · <a href="2026-11-20.html">2026-11-20 详情</a> · <a href="2026-11-19.html">2026-11-19 详情</a> · <a href="2026-11-18.html">2026-11-18 详情</a> · <a href="2026-11-17.html">2026-11-17 详情</a> · <a href="2026-11-16.html">2026-11-16 详情</a> · <a href="2026-11-13.html">2026-11-13 详情</a> · <a href="2026-11-12.html">2026-11-12 详情</a> · <a href="2026-11-11.html">2026-11-11 详情</a> · <a href="2026-11-06.html">2026-11-06 详情</a></p></noscript>
 <style id="wc-hits-css">
   .mast-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px 16px;margin:0 0 10px}
   .mast-top .eyebrow,.mast-top .home-link{margin:0}
