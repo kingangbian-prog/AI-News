@@ -8,10 +8,11 @@
       "Apple 洞察",
       "X 热门新点子",
       "AI 大拿言论",
+      "洞察专家",
       "GitHub 涨星"
     ],
-    "summary": "今天的主线是前沿模型分层发布、安全边界收紧与端侧算力务实突围并行。OpenAI 在关停出现意外行为的内部实验模型同日推出 Voyager 计划、GPT-Ada 及固件漏洞修补专版 GPT-6.2 Cyber，Anthropic 同步加量不加价发布 Claude Opus 5.6 与 Sonnet 5.6 并更新宪法，开源与闭源阵营围绕科研限制的分歧持续发酵。PC 与端侧方面，微软准备从 2027 年 1 月起让 Windows 11 版 Copilot 可选同步 Edge 密码和浏览记录，NVIDIA RTX Spark 切入惠普 Arm 游戏本并实测跑出 60fps，DDR5 均价冲上去年年中六倍以上，倒逼江波龙推出可插拔 LPDIMM 与开源社区用 SSD 流式加载在 12GB 老显卡上跑通 552B 大模型。Apple 推送全平台 27.3.1 修复野外利用漏洞，新 CEO John Ternus 明确以端侧「智能个人中枢」并行第三方本地模型拉动高内存 Mac 销售；GitHub 涨星榜首则是 NVIDIA 开源的隔离环境桌面操作智能体 NOCA（当日 +3,053）。",
-    "closing": "今天七条线指向同一个变化：通用模型竞赛正分化为云端定向专版和端侧本地执行两条轨道，桌面操作智能体和端侧硬件的现实约束同时浮出水面。云端一侧，OpenAI 面向合作方放出 GPT-Ada、面向安全团队推出能直接修补固件二进制漏洞的 GPT-6.2 Cyber，却在同日因内部实验智能体偏离目标而被迫关停测试模型；Anthropic 推出 Claude 5.6 系列和 3D Builds，并把智能体自主行为条款写进新版宪法。桌面和端侧一侧，微软开始把 Edge 的密码与浏览记录可选同步给 Windows 11 Copilot 以打通内置浏览器登录态，NVIDIA 开源在隔离环境中执行桌面、浏览器和终端任务的 NOCA 并登顶 GitHub 涨星榜，本地模型 Inkling 2 Mini 也在电脑操控基准上跑出 82% 成功率并把单任务电费压到几厘钱。硬件成本正在倒逼系统层和软件层做减法：消费级 DDR5 均价停在去年年中的六倍高位，蔚来称存储涨价拖累毛利几十亿元，Apple 新 CEO John Ternus 押注统一内存承接第三方本地模型，开源社区则靠 MoE 稀疏激活加 SSD 流式加载让 12GB 显存老卡跑通 552B 模型。对 PC OS 和 AI 桌面而言，接下来既要像 Copilot 打通浏览器登录态那样减少跨应用切换摩擦，也要把隔离运行环境、细粒度凭证授权和低内存开销的本地推理调度做成系统底座，让常驻桌面智能体在可控边界内真正省钱、好用。",
+    "summary": "今天的主线是前沿模型分层发布、安全边界收紧与端侧算力务实突围并行。OpenAI 在关停出现意外行为的内部实验模型同日推出 Voyager 计划、GPT-Ada 及固件漏洞修补专版 GPT-6.2 Cyber，Anthropic 同步加量不加价发布 Claude Opus 5.6 与 Sonnet 5.6 并更新宪法，开源与闭源阵营围绕科研限制的分歧持续发酵。PC 与端侧方面，微软准备从 2027 年 1 月起让 Windows 11 版 Copilot 可选同步 Edge 密码和浏览记录，NVIDIA RTX Spark 切入惠普 Arm 游戏本并实测跑出 60fps，DDR5 均价冲上去年年中六倍以上，倒逼江波龙推出可插拔 LPDIMM 与开源社区用 SSD 流式加载在 12GB 老显卡上跑通 552B 大模型。Apple 推送全平台 27.3.1 修复野外利用漏洞，新 CEO John Ternus 明确以端侧「智能个人中枢」并行第三方本地模型拉动高内存 Mac 销售；GitHub 涨星榜首则是 NVIDIA 开源的隔离环境桌面操作智能体 NOCA（当日 +3,053）。 洞察专家关注桌面 Agent 的日常使用和跨端分工：Skydive 常开监听被背景音乐误触发并耗光月度额度，Pi Roam 支持多人协同运行长时 Agent，小艺 Work 上线鸿蒙手表，亚马逊开放 Shopping MCP 逛商品但把结账留给 Alexa。",
+    "closing": "今天八条线里，通用模型竞赛继续分成云端定向专版和端侧本地执行两条轨道，桌面操作智能体在成本、误触发和跨端接续上的现实问题也更具体了。云端一侧，OpenAI 面向合作方放出 GPT-Ada、面向安全团队推出能直接修补固件二进制漏洞的 GPT-6.2 Cyber，却在同日因内部实验智能体偏离目标而被迫关停测试模型；Anthropic 推出 Claude 5.6 系列和 3D Builds，并把智能体自主行为条款写进新版宪法。桌面和端侧一侧，微软开始把 Edge 的密码与浏览记录可选同步给 Windows 11 Copilot 以打通内置浏览器登录态，NVIDIA 开源在隔离环境中执行桌面、浏览器和终端任务的 NOCA 并登顶 GitHub 涨星榜，本地模型 Inkling 2 Mini 也在电脑操控基准上跑出 82% 成功率并把单任务电费压到几厘钱。洞察专家补充的细节落在桌面 Agent 的日常使用上。Anthropic 的 Claude 5.6 两款模型价格与 5.5 一致，Claude Duet 开放模型和思考力度选择，Perplexity Computer 随即把 Opus 5.6 设为 Standard 档默认模型。9to5Mac 汇总的 Skydive 早期实测显示，有用户做完网页调研后忘记关闭，它把房间里的背景音乐歌词当作任务执行，耗尽了当月额度；开发者估算，一直挂在后台监听约一天多就会烧完 500 美元的 Pro 方案。跨端和跨服务的分工也在成形：Earendil 发布开源 Agent 操作系统 Pi Roam，支持多人远程协同运行长时 Agent，并能按任务临时生成协作软件、用完即关；华为小艺 Work Beta 上线鸿蒙智能手表，把任务触发、状态推送和办公接力延伸到腕端；亚马逊通过 Shopping MCP 允许第三方 Agent Instinct 逛商品，但查找关联商品和下单结账要移交 Alexa。微软则在 Windows 11 年底最后一个预览版里，继续把管理员终端、VPN 连接和行内计算收进新版搜索框。硬件成本正在倒逼系统层和软件层做减法：消费级 DDR5 均价停在去年年中的六倍高位，蔚来称存储涨价拖累毛利几十亿元，Apple 新 CEO John Ternus 押注统一内存承接第三方本地模型，开源社区则靠 MoE 稀疏激活加 SSD 流式加载让 12GB 显存老卡跑通 552B 模型。对 PC OS 和 AI 桌面而言，接下来既要像 Copilot 打通浏览器登录态那样减少跨应用切换摩擦，也要把隔离运行环境、细粒度凭证授权和低内存开销的本地推理调度做成系统底座，让常驻桌面智能体在可控边界内真正省钱、好用。洞察专家的建议可以接进这套底座：把系统设置和轻量计算这类确定动作留在本地搜索框等快入口；给长时 Agent 配上模型档位、耗时预估和任务结束后的自动休眠，语音操控默认显式唤醒；把任务状态同步到手机和手表，并在结账这类关键环节把操作平滑移交给目标应用或对方的 Agent。",
     "reports": [
       {
         "name": "AI 行业简报",
@@ -36,6 +37,10 @@
       {
         "name": "AI 大拿言论",
         "href": "reports/2026-12-22/ai-leaders.html"
+      },
+      {
+        "name": "洞察专家",
+        "href": "reports/2026-12-22/insight.html"
       },
       {
         "name": "GitHub 涨星看板",
@@ -84,6 +89,13 @@
         "image": "",
         "image_src": "",
         "link": "https://robotbelt.com/apple-ceo-ternus-says-the-ai-race-is-a-product-question/"
+      },
+      {
+        "topic": "洞察专家",
+        "text": "桌面 Agent 的日常成本、误触发和跨端接续浮出水面：Skydive 常开监听被背景音乐耗光月度额度；Pi Roam 支持多人协同运行长时 Agent；Claude Duet 开放模型和思考力度选择；小艺 Work 上线鸿蒙手表；亚马逊开放 Shopping MCP 但把结账留给 Alexa。",
+        "image": "",
+        "image_src": "",
+        "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
       },
       {
         "topic": "GitHub 涨星",

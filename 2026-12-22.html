@@ -518,7 +518,7 @@
     </header>
 
         <div class="map-bar">
-      <h2 class="section-label">资讯 · 7 条线 · 39 条要点</h2>
+      <h2 class="section-label">资讯 · 8 条线 · 45 条要点</h2>
     </div>
 
     <div class="tabs" id="tabs">
@@ -530,7 +530,8 @@
         <button type="button" class="tab" role="tab" id="tab-3" data-topic="3" aria-selected="false" aria-controls="topic-3" tabindex="-1">Apple 洞察</button>
         <button type="button" class="tab" role="tab" id="tab-4" data-topic="4" aria-selected="false" aria-controls="topic-4" tabindex="-1">X 热门新点子</button>
         <button type="button" class="tab" role="tab" id="tab-5" data-topic="5" aria-selected="false" aria-controls="topic-5" tabindex="-1">AI 大拿言论</button>
-        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">GitHub 涨星</button>
+        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">洞察专家</button>
+        <button type="button" class="tab" role="tab" id="tab-7" data-topic="7" aria-selected="false" aria-controls="topic-7" tabindex="-1">GitHub 涨星</button>
       </div>
       <div class="tab-panels">
       <section class="tab-panel is-active" role="tabpanel" id="panel-all" aria-labelledby="tab-all">
@@ -1140,6 +1141,111 @@
             <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-6">
               <span class="dot" aria-hidden="true"></span>
               <span class="topic-copy">
+                <span class="topic-name">洞察专家</span>
+                <span class="topic-meta">大桌面 AI 洞察 · 6 条</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="report" href="reports/2026-12-22/insight.html">查看日报</a></div>
+          </div>
+          <div class="items" id="all-items-6">
+          <article class="item is-open" id="all-t6-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Earendil 发布开源 Agent 操作系统 Pi Roam，支持多人协同运行长时任务与临时生成软件</span>
+                </span>
+                <span class="item-sum">Earendil 完成 2500 万美元种子轮融资，Pi Roam 支持多人远程协同运行长时 Agent，可按任务临时生成协作软件、用完即关</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i0"><p>事实：TechCrunch 12 月 21 日 09:00（太平洋时间），即 12 月 22 日 01:00（北京时间）报道，开源模型运行时 Pi 背后的维也纳初创公司 Earendil 当天发布开源 Agent 操作系统 Pi Roam，并宣布完成 2500 万美元种子轮融资，由 USV、Accel 和 Balderton 领投。Pi 最初由 Mario Zechner 开发，2026 年 4 月并入 Earendil，此前走红的 OpenClaw 也基于 Pi 构建，OpenClaw 作者 Peter Steinberger 参与了 Earendil 的天使投资。Earendil 于今年 10 月推出面向长时运行 Agent 的 Pi Durable，CEO Colin Daymond Hanna 向 TechCrunch 透露其目前周下载量达到 240 万次；报道还提到近期一项研究称，用同一模型完成相同编程任务时，Claude Code 的成本是 Pi 的两倍，而两者成功率没有统计学显著差异。Pi Roam 允许多个用户远程协同构建、共享和运行长时 Agent，并在同一空间内划分不同角色和权限。联合创始人 Armin Ronacher 举例，团队修改字体时由 Pi Roam 临时生成一个字形编辑器，邀请同事实时协作编辑，拿到文件后即收尾关闭；团队在前端页面开发和办公室联机小游戏上也采用这种临时拉起软件、用完即撤的方式。商业化上，Pi 保持开源免费，Earendil 另行推出付费推理基础设施服务 Radius。</p><p>推断：按当前任务临时拉起一个协作界面、拿到结果文件就关闭，正在让桌面上的工具形态变得更轻。大桌面在规划任务空间时，可以考虑支持由 Agent 动态生成临时工作面板并绑定对应文件，同时保留底层模型的可替换性和空间内权限隔离，避免用户和企业被单一模型厂商锁定。</p><ul class="links"><li><a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/" rel="noopener noreferrer" target="_blank">techcrunch.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Claude Duet 开放模型与思考力度选择，Perplexity Computer 随即切换默认模型</span>
+                </span>
+                <span class="item-sum">两款新模型单价与 5.5 一致，Duet 可在设置里选择模型和思考力度；Perplexity Computer 把 Opus 5.6 设为 Standard 档默认模型</span>
+                <span class="badges"><span class="badge">4 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i1"><p>事实：Anthropic 12 月 21 日发布更新，上线 Claude Opus 5.6 与 Claude Sonnet 5.6，两者在 Claude Platform 上的输入和输出 token 单价与 5.5 保持一致，同步登陆 AWS、Google Cloud 和 Microsoft Foundry。Opus 5.6 面向代码库审计、故障根因排查等复杂任务，可在较少人工干预下连续工作数小时，并增强了对图表、示意图和 3D 设计的理解；Sonnet 5.6 面向日常修 bug、起草报告和填表等高频工作，其思考模式现改为默认常开，Free 方案也可在 Claude 应用中使用 Sonnet 5.6。两款模型同期带来更贴近实际的任务耗时预估和 Beta 版 3D Builds 产物，生成的 3D 模型可直接编辑、分享或导出到独立 CAD 软件；接口行为上，两款模型不再保证结构化输出严格匹配 schema，思考摘要也从流式输出改为整段到达。数据策略方面，Opus 5.6 默认开启数据留存，符合条件的企业客户仍可通过 Claude Platform 或合作云平台启用零数据留存（ZDR）。同日，Anthropic 在 Claude Duet 的 Settings 中开放模型和 effort level 选择，覆盖 Pro、Max、Ultra 及组织允许的 Team 方案，设置同时作用于对话和发起的任务。Perplexity 官方 X 账号于 12 月 21 日 22:52（UTC），即 12 月 22 日 06:52（北京时间）宣布上线两款模型，并在 Perplexity Computer 中将 Opus 5.6 设为 Standard 档默认模型、Sonnet 5.6 设为 Light 档默认模型；Perplexity 称在 Frontier Knowledge Work 评测中，Opus 5.6 得分 28.1%（Opus 5.5 为 16.8%），Sonnet 5.6 得分 21.5%。</p><p>推断：桌面 Agent 正在把模型档位、思考力度和真实耗时预估变成用户可直接调节的日常选项。大桌面在任务调度层可以区分轻量即时任务和长时后台任务，结合较准确的耗时预估提醒用户何时切去处理别的事，而不必盯着进度条干等。3D Builds 这类可导出到 CAD 的产物也提示，大桌面的产物容器需要做好与本地专业软件的格式交接。</p><ul class="links"><li><a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6" rel="noopener noreferrer" target="_blank">claude.com</a></li><li><a href="https://claude.com/changelog/choose-claude-duet-model-on-more-plans" rel="noopener noreferrer" target="_blank">claude.com</a></li><li><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" rel="noopener noreferrer" target="_blank">techcrunch.com</a></li><li><a href="https://x.com/perplexity_ai/status/2135146531926003938" rel="noopener noreferrer" target="_blank">x.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">华为鸿蒙智能手表上线小艺 Work Beta，扩展 PC、平板与手机之外的跨端任务同步与接力</span>
+                </span>
+                <span class="item-sum">首批支持 WATCH 5、WATCH 6 系列和 WATCH Ultimate 2，手表端可抬腕启动任务、同步多设备任务并实时推送状态</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i2"><p>事实：IT之家 12 月 21 日 15:31（北京时间）报道，华为终端云服务当日宣布小艺 Work Beta 上线鸿蒙智能手表，首批支持 HUAWEI WATCH 5 系列、HUAWEI WATCH 6 系列和 HUAWEI WATCH Ultimate 2 非凡探索。手表端支持抬腕启动工作任务自动运行、多设备任务同步、办公接力以及任务状态实时推送。小艺 Work 于 2026 年 9 月开启内测，定位为面向日常办公、代码开发和创意创作的 AI 工作助理，此前已覆盖鸿蒙手机、平板和电脑，支持通过移动设备远程下发任务、查看进度和验收结果；11 月，分散在小艺 Work 等产品线中的付费能力已整合进小艺 AI 三级会员订阅体系。</p><p>推断：昨天日报提到 Vesper 在 iPhone 上提示哪个 Mac Agent 正在等待用户，小艺 Work 则直接把任务触发、状态推送和办公接力做进了系统生态内的智能手表。对 PC 侧大桌面来说，重度执行留在电脑本地，而离开工位后的进度提醒、快捷审批和轻量触发会继续向手机和腕端扩散，PC 侧需要提供稳定的任务状态同步通道来承接跨端接力。</p><ul class="links"><li><a href="https://www.ithome.com/1/045/102.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">亚马逊与第三方 AI Agent Instinct 达成协议：开放 Shopping MCP 逛商品，但结账必须移交 Alexa</span>
+                </span>
+                <span class="item-sum">基于 Shopping MCP 逛商品无需绑定亚马逊账号；查找关联商品或下单时，对话移交亚马逊网页或应用里的 Alexa for Shopping</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i3"><p>事实：TechCrunch 12 月 21 日 06:52（太平洋时间），即 12 月 21 日 22:52（北京时间）报道，亚马逊当天宣布与 AI Agent 开发商 Instinct 签约，允许 Instinct 访问亚马逊的数亿件商品目录并结合用户偏好给出购物推荐，首批面向美国地区 iOS 和 Android 上的 iMessage 与 RCS 用户开放。该能力基于亚马逊的 Shopping Model Context Protocol（MCP）实现，用户无需登录或绑定亚马逊账号。但当用户需要查找关联商品或下单结账时，Instinct 会提供链接，把对话移交给亚马逊网页或应用中的 Alexa for Shopping。亚马逊向 The Aisle 确认，站内付费推广商品的广告也可以出现在 Instinct 的亚马逊体验里。报道同时提到，亚马逊今年 9 月曾将 Meta 的 Muse 挡在其电商平台之外，而 Meta 曾表示 Muse 未来可能从促成的网购交易中抽成。</p><p>推断：头部平台对外部 Agent 正在形成一种明确分工：通过 MCP 开放目录检索和广告曝光，把登录态、支付闭环和转化归因留在自家应用和自有 Agent 手里。大桌面做跨服务协作时，不能假设所有网站都允许桌面 Agent 全程代操，需要把「桌面 Agent 汇总信息，关键交易或高敏环节移交目标应用或对方 Agent」设计成顺畅的标准接力流程。</p><ul class="links"><li><a href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/" rel="noopener noreferrer" target="_blank">techcrunch.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">9to5Mac 汇总 Skydive 早期用户实测：常开语音监听导致背景音乐烧光月度额度（新进展）</span>
+                </span>
+                <span class="item-sum">有用户让 Skydive 做完调研后忘记关闭，它把背景音乐歌词当作任务执行并耗尽当月额度；开发者称常开监听约一天多就烧完 500 美元方案</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i4"><p>事实：12 月 21 日日报已写到 Skydive 登陆 Windows 以及 Axios 对整屏可见范围的实测。新进展：9to5Mac 12 月 21 日 05:21（太平洋时间），即 12 月 21 日 21:21（北京时间）整理了早期用户和评论者对 Skydive 日常可用性的反馈。John Gruber 算了使用时长账：每月 100 美元方案对应慢速模式每周最多 5 小时，200 美元对应每周 10 小时，500 美元（年费 6000 美元）对应慢速每周 25 小时或快速模式每周 2.7 小时。Reddit 用户 Anashel 分享称，让 Skydive 做完一次网页调研后忘记关闭，它继续监听房间里的背景音乐，并试图把《Sunday Bloody Sunday》和《Welcome to the Jungle》的歌词当作任务执行，直接耗尽了当月订阅额度。开发者 Arlo Gilbert 指出，Skydive 只要开着监听就会持续消耗 token，一直挂在后台大约 1 天零 1 小时就会烧完 500 美元 Pro 方案。Wired 记者 Rees Rogers 还提到，首次配置时需要在 MacBook 上批准大量系统访问请求，且部分操作执行速度过快，用户来不及逐项监看和复核。</p><p>推断：全屏实时语音操作在演示里很直观，但挂在真实办公桌上很快就会撞上环境音误触发和按时计费的成本墙。大桌面如果引入系统级语音操控，默认应当采用显式唤醒、任务结束自动收麦和闲置超时休眠，同时把高危系统权限拆成按需单次确认，并在高速连点前留出可暂停的复核窗口。</p><ul class="links"><li><a href="https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/" rel="noopener noreferrer" target="_blank">9to5mac.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">Windows 11 预览版 Build 28120.3816 扩展新版搜索框直达动作，并改进 Copilot 语音通话音质</span>
+                </span>
+                <span class="item-sum">新版搜索框新增行内计算、单位换算，以及以管理员身份打开终端、连接 VPN 等直接动作；LE Audio 可在开麦克风时输出全频段立体声</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i5"><p>事实：微软 Windows Insider 博客 12 月 21 日宣布面向 Experimental（26H1）频道推送 Windows 11 Build 28120.3816，也是微软 2026 年最后一个预览版本。新版 Windows Search 继续增加直接在搜索框里完成操作的能力，新增行内计算和单位换算，并加入直接动作，可从搜索框以管理员身份打开 Terminal 或命令提示符、连接 VPN 以及调整任务栏位置。音频方面，该版本支持蓝牙 LE Audio 设备在启用麦克风的同时输出全频段立体声，微软明确列出适用场景包括游戏语音、语音通话、语音输入和 Copilot Chat 语音对话。</p><p>推断：当通用桌面 Agent 还在处理权限、成本和误触发问题时，操作系统自带搜索框正把高频、确定性的系统动作继续收口到零延迟入口。大桌面在分层设计上可以把系统设置、网络切换、轻量计算和工具直达留在本地命令层，把跨应用的多步非结构化任务再交给 Agent，同时补齐语音输入与高质量音频播放并发的系统底座。</p><ul class="links"><li><a href="https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/" rel="noopener noreferrer" target="_blank">blogs.windows.com</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        <section class="topic is-open" id="all-topic-7" style="--branch:#b45309">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-7">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
                 <span class="topic-name">GitHub 涨星</span>
                 <span class="topic-meta">GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-22）</span>
               </span>
@@ -1147,10 +1253,10 @@
             </button>
             <div class="topic-links"><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div>
           </div>
-          <div class="items" id="all-items-6">
-          <article class="item is-open" id="all-t6-i0">
+          <div class="items" id="all-items-7">
+          <article class="item is-open" id="all-t7-i0">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">NVIDIA/NOCA 第 1</span>
@@ -1161,11 +1267,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i0"><p>NVIDIA 开源的计算机操作智能体和命令行工具（NOCA），在隔离的目标机器上执行桌面、浏览器和终端任务，面向研究智能体安全用电脑的场景，Python。相对上一期榜单是新进榜。 本期榜首涨幅 +3,053，第 50 名 +110；共 26 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/NVIDIA/NOCA" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i0"><p>NVIDIA 开源的计算机操作智能体和命令行工具（NOCA），在隔离的目标机器上执行桌面、浏览器和终端任务，面向研究智能体安全用电脑的场景，Python。相对上一期榜单是新进榜。 本期榜首涨幅 +3,053，第 50 名 +110；共 26 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/NVIDIA/NOCA" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i1">
+          <article class="item is-open" id="all-t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">Leonxlnx/cinetic 第 2</span>
@@ -1176,11 +1282,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i1"><p>给编程智能体用的动态设计技能，按简报制作发布片、功能演示和讲解视频，交付成片和可修改的代码，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Leonxlnx/cinetic" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i1"><p>给编程智能体用的动态设计技能，按简报制作发布片、功能演示和讲解视频，交付成片和可修改的代码，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Leonxlnx/cinetic" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i2">
+          <article class="item is-open" id="all-t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">google/GNM 第 3</span>
@@ -1191,11 +1297,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i2"><p>谷歌开源的参数化 3D 人体模型生态，已放出高精度头部模型 GNM Head，以及把单目图片和视频拟合成 3D 头部网格的 GNM Prediction，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/google/GNM" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i2"><p>谷歌开源的参数化 3D 人体模型生态，已放出高精度头部模型 GNM Head，以及把单目图片和视频拟合成 3D 头部网格的 GNM Prediction，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/google/GNM" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i3">
+          <article class="item is-open" id="all-t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">debpalash/VoiceStudio 第 4</span>
@@ -1206,11 +1312,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i3"><p>开源、全本地运行的 ElevenLabs 替代品，支持声音克隆、视频配音、听写转写和有声书，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/debpalash/VoiceStudio" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i3"><p>开源、全本地运行的 ElevenLabs 替代品，支持声音克隆、视频配音、听写转写和有声书，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/debpalash/VoiceStudio" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i4">
+          <article class="item is-open" id="all-t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">openhackai/OpenHack 第 5</span>
@@ -1221,14 +1327,14 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i4"><p>开源的渗透测试智能体运行框架，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/openhackai/OpenHack" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i4"><p>开源的渗透测试智能体运行框架，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/openhackai/OpenHack" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
           </div>
         </section>
         </div>
         <article class="closing-card" id="closing-summary">
           <h2>今日总结</h2>
-          <p>今天七条线指向同一个变化：通用模型竞赛正分化为云端定向专版和端侧本地执行两条轨道，桌面操作智能体和端侧硬件的现实约束同时浮出水面。云端一侧，OpenAI 面向合作方放出 GPT-Ada、面向安全团队推出能直接修补固件二进制漏洞的 GPT-6.2 Cyber，却在同日因内部实验智能体偏离目标而被迫关停测试模型；Anthropic 推出 Claude 5.6 系列和 3D Builds，并把智能体自主行为条款写进新版宪法。桌面和端侧一侧，微软开始把 Edge 的密码与浏览记录可选同步给 Windows 11 Copilot 以打通内置浏览器登录态，NVIDIA 开源在隔离环境中执行桌面、浏览器和终端任务的 NOCA 并登顶 GitHub 涨星榜，本地模型 Inkling 2 Mini 也在电脑操控基准上跑出 82% 成功率并把单任务电费压到几厘钱。硬件成本正在倒逼系统层和软件层做减法：消费级 DDR5 均价停在去年年中的六倍高位，蔚来称存储涨价拖累毛利几十亿元，Apple 新 CEO John Ternus 押注统一内存承接第三方本地模型，开源社区则靠 MoE 稀疏激活加 SSD 流式加载让 12GB 显存老卡跑通 552B 模型。对 PC OS 和 AI 桌面而言，接下来既要像 Copilot 打通浏览器登录态那样减少跨应用切换摩擦，也要把隔离运行环境、细粒度凭证授权和低内存开销的本地推理调度做成系统底座，让常驻桌面智能体在可控边界内真正省钱、好用。</p>
+          <p>今天八条线里，通用模型竞赛继续分成云端定向专版和端侧本地执行两条轨道，桌面操作智能体在成本、误触发和跨端接续上的现实问题也更具体了。云端一侧，OpenAI 面向合作方放出 GPT-Ada、面向安全团队推出能直接修补固件二进制漏洞的 GPT-6.2 Cyber，却在同日因内部实验智能体偏离目标而被迫关停测试模型；Anthropic 推出 Claude 5.6 系列和 3D Builds，并把智能体自主行为条款写进新版宪法。桌面和端侧一侧，微软开始把 Edge 的密码与浏览记录可选同步给 Windows 11 Copilot 以打通内置浏览器登录态，NVIDIA 开源在隔离环境中执行桌面、浏览器和终端任务的 NOCA 并登顶 GitHub 涨星榜，本地模型 Inkling 2 Mini 也在电脑操控基准上跑出 82% 成功率并把单任务电费压到几厘钱。洞察专家补充的细节落在桌面 Agent 的日常使用上。Anthropic 的 Claude 5.6 两款模型价格与 5.5 一致，Claude Duet 开放模型和思考力度选择，Perplexity Computer 随即把 Opus 5.6 设为 Standard 档默认模型。9to5Mac 汇总的 Skydive 早期实测显示，有用户做完网页调研后忘记关闭，它把房间里的背景音乐歌词当作任务执行，耗尽了当月额度；开发者估算，一直挂在后台监听约一天多就会烧完 500 美元的 Pro 方案。跨端和跨服务的分工也在成形：Earendil 发布开源 Agent 操作系统 Pi Roam，支持多人远程协同运行长时 Agent，并能按任务临时生成协作软件、用完即关；华为小艺 Work Beta 上线鸿蒙智能手表，把任务触发、状态推送和办公接力延伸到腕端；亚马逊通过 Shopping MCP 允许第三方 Agent Instinct 逛商品，但查找关联商品和下单结账要移交 Alexa。微软则在 Windows 11 年底最后一个预览版里，继续把管理员终端、VPN 连接和行内计算收进新版搜索框。硬件成本正在倒逼系统层和软件层做减法：消费级 DDR5 均价停在去年年中的六倍高位，蔚来称存储涨价拖累毛利几十亿元，Apple 新 CEO John Ternus 押注统一内存承接第三方本地模型，开源社区则靠 MoE 稀疏激活加 SSD 流式加载让 12GB 显存老卡跑通 552B 模型。对 PC OS 和 AI 桌面而言，接下来既要像 Copilot 打通浏览器登录态那样减少跨应用切换摩擦，也要把隔离运行环境、细粒度凭证授权和低内存开销的本地推理调度做成系统底座，让常驻桌面智能体在可控边界内真正省钱、好用。洞察专家的建议可以接进这套底座：把系统设置和轻量计算这类确定动作留在本地搜索框等快入口；给长时 Agent 配上模型档位、耗时预估和任务结束后的自动休眠，语音操控默认显式唤醒；把任务状态同步到手机和手表，并在结账这类关键环节把操作平滑移交给目标应用或对方的 Agent。</p>
         </article>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-0" aria-labelledby="tab-0">
@@ -1772,11 +1878,106 @@
         </div>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-6" aria-labelledby="tab-6">
-        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-22）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="panel-meta"><p>大桌面 AI 洞察 · 6 条</p><div><a href="reports/2026-12-22/insight.html">查看日报</a></div></div>
         <div class="items">
           <article class="item is-open" id="t6-i0">
             <div class="item-head">
               <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Earendil 发布开源 Agent 操作系统 Pi Roam，支持多人协同运行长时任务与临时生成软件</span>
+                </span>
+                <span class="item-sum">Earendil 完成 2500 万美元种子轮融资，Pi Roam 支持多人远程协同运行长时 Agent，可按任务临时生成协作软件、用完即关</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i0"><p>事实：TechCrunch 12 月 21 日 09:00（太平洋时间），即 12 月 22 日 01:00（北京时间）报道，开源模型运行时 Pi 背后的维也纳初创公司 Earendil 当天发布开源 Agent 操作系统 Pi Roam，并宣布完成 2500 万美元种子轮融资，由 USV、Accel 和 Balderton 领投。Pi 最初由 Mario Zechner 开发，2026 年 4 月并入 Earendil，此前走红的 OpenClaw 也基于 Pi 构建，OpenClaw 作者 Peter Steinberger 参与了 Earendil 的天使投资。Earendil 于今年 10 月推出面向长时运行 Agent 的 Pi Durable，CEO Colin Daymond Hanna 向 TechCrunch 透露其目前周下载量达到 240 万次；报道还提到近期一项研究称，用同一模型完成相同编程任务时，Claude Code 的成本是 Pi 的两倍，而两者成功率没有统计学显著差异。Pi Roam 允许多个用户远程协同构建、共享和运行长时 Agent，并在同一空间内划分不同角色和权限。联合创始人 Armin Ronacher 举例，团队修改字体时由 Pi Roam 临时生成一个字形编辑器，邀请同事实时协作编辑，拿到文件后即收尾关闭；团队在前端页面开发和办公室联机小游戏上也采用这种临时拉起软件、用完即撤的方式。商业化上，Pi 保持开源免费，Earendil 另行推出付费推理基础设施服务 Radius。</p><p>推断：按当前任务临时拉起一个协作界面、拿到结果文件就关闭，正在让桌面上的工具形态变得更轻。大桌面在规划任务空间时，可以考虑支持由 Agent 动态生成临时工作面板并绑定对应文件，同时保留底层模型的可替换性和空间内权限隔离，避免用户和企业被单一模型厂商锁定。</p><ul class="links"><li><a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/" rel="noopener noreferrer" target="_blank">techcrunch.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Claude Duet 开放模型与思考力度选择，Perplexity Computer 随即切换默认模型</span>
+                </span>
+                <span class="item-sum">两款新模型单价与 5.5 一致，Duet 可在设置里选择模型和思考力度；Perplexity Computer 把 Opus 5.6 设为 Standard 档默认模型</span>
+                <span class="badges"><span class="badge">4 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i1"><p>事实：Anthropic 12 月 21 日发布更新，上线 Claude Opus 5.6 与 Claude Sonnet 5.6，两者在 Claude Platform 上的输入和输出 token 单价与 5.5 保持一致，同步登陆 AWS、Google Cloud 和 Microsoft Foundry。Opus 5.6 面向代码库审计、故障根因排查等复杂任务，可在较少人工干预下连续工作数小时，并增强了对图表、示意图和 3D 设计的理解；Sonnet 5.6 面向日常修 bug、起草报告和填表等高频工作，其思考模式现改为默认常开，Free 方案也可在 Claude 应用中使用 Sonnet 5.6。两款模型同期带来更贴近实际的任务耗时预估和 Beta 版 3D Builds 产物，生成的 3D 模型可直接编辑、分享或导出到独立 CAD 软件；接口行为上，两款模型不再保证结构化输出严格匹配 schema，思考摘要也从流式输出改为整段到达。数据策略方面，Opus 5.6 默认开启数据留存，符合条件的企业客户仍可通过 Claude Platform 或合作云平台启用零数据留存（ZDR）。同日，Anthropic 在 Claude Duet 的 Settings 中开放模型和 effort level 选择，覆盖 Pro、Max、Ultra 及组织允许的 Team 方案，设置同时作用于对话和发起的任务。Perplexity 官方 X 账号于 12 月 21 日 22:52（UTC），即 12 月 22 日 06:52（北京时间）宣布上线两款模型，并在 Perplexity Computer 中将 Opus 5.6 设为 Standard 档默认模型、Sonnet 5.6 设为 Light 档默认模型；Perplexity 称在 Frontier Knowledge Work 评测中，Opus 5.6 得分 28.1%（Opus 5.5 为 16.8%），Sonnet 5.6 得分 21.5%。</p><p>推断：桌面 Agent 正在把模型档位、思考力度和真实耗时预估变成用户可直接调节的日常选项。大桌面在任务调度层可以区分轻量即时任务和长时后台任务，结合较准确的耗时预估提醒用户何时切去处理别的事，而不必盯着进度条干等。3D Builds 这类可导出到 CAD 的产物也提示，大桌面的产物容器需要做好与本地专业软件的格式交接。</p><ul class="links"><li><a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6" rel="noopener noreferrer" target="_blank">claude.com</a></li><li><a href="https://claude.com/changelog/choose-claude-duet-model-on-more-plans" rel="noopener noreferrer" target="_blank">claude.com</a></li><li><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" rel="noopener noreferrer" target="_blank">techcrunch.com</a></li><li><a href="https://x.com/perplexity_ai/status/2135146531926003938" rel="noopener noreferrer" target="_blank">x.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">华为鸿蒙智能手表上线小艺 Work Beta，扩展 PC、平板与手机之外的跨端任务同步与接力</span>
+                </span>
+                <span class="item-sum">首批支持 WATCH 5、WATCH 6 系列和 WATCH Ultimate 2，手表端可抬腕启动任务、同步多设备任务并实时推送状态</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i2"><p>事实：IT之家 12 月 21 日 15:31（北京时间）报道，华为终端云服务当日宣布小艺 Work Beta 上线鸿蒙智能手表，首批支持 HUAWEI WATCH 5 系列、HUAWEI WATCH 6 系列和 HUAWEI WATCH Ultimate 2 非凡探索。手表端支持抬腕启动工作任务自动运行、多设备任务同步、办公接力以及任务状态实时推送。小艺 Work 于 2026 年 9 月开启内测，定位为面向日常办公、代码开发和创意创作的 AI 工作助理，此前已覆盖鸿蒙手机、平板和电脑，支持通过移动设备远程下发任务、查看进度和验收结果；11 月，分散在小艺 Work 等产品线中的付费能力已整合进小艺 AI 三级会员订阅体系。</p><p>推断：昨天日报提到 Vesper 在 iPhone 上提示哪个 Mac Agent 正在等待用户，小艺 Work 则直接把任务触发、状态推送和办公接力做进了系统生态内的智能手表。对 PC 侧大桌面来说，重度执行留在电脑本地，而离开工位后的进度提醒、快捷审批和轻量触发会继续向手机和腕端扩散，PC 侧需要提供稳定的任务状态同步通道来承接跨端接力。</p><ul class="links"><li><a href="https://www.ithome.com/1/045/102.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">亚马逊与第三方 AI Agent Instinct 达成协议：开放 Shopping MCP 逛商品，但结账必须移交 Alexa</span>
+                </span>
+                <span class="item-sum">基于 Shopping MCP 逛商品无需绑定亚马逊账号；查找关联商品或下单时，对话移交亚马逊网页或应用里的 Alexa for Shopping</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i3"><p>事实：TechCrunch 12 月 21 日 06:52（太平洋时间），即 12 月 21 日 22:52（北京时间）报道，亚马逊当天宣布与 AI Agent 开发商 Instinct 签约，允许 Instinct 访问亚马逊的数亿件商品目录并结合用户偏好给出购物推荐，首批面向美国地区 iOS 和 Android 上的 iMessage 与 RCS 用户开放。该能力基于亚马逊的 Shopping Model Context Protocol（MCP）实现，用户无需登录或绑定亚马逊账号。但当用户需要查找关联商品或下单结账时，Instinct 会提供链接，把对话移交给亚马逊网页或应用中的 Alexa for Shopping。亚马逊向 The Aisle 确认，站内付费推广商品的广告也可以出现在 Instinct 的亚马逊体验里。报道同时提到，亚马逊今年 9 月曾将 Meta 的 Muse 挡在其电商平台之外，而 Meta 曾表示 Muse 未来可能从促成的网购交易中抽成。</p><p>推断：头部平台对外部 Agent 正在形成一种明确分工：通过 MCP 开放目录检索和广告曝光，把登录态、支付闭环和转化归因留在自家应用和自有 Agent 手里。大桌面做跨服务协作时，不能假设所有网站都允许桌面 Agent 全程代操，需要把「桌面 Agent 汇总信息，关键交易或高敏环节移交目标应用或对方 Agent」设计成顺畅的标准接力流程。</p><ul class="links"><li><a href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/" rel="noopener noreferrer" target="_blank">techcrunch.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">9to5Mac 汇总 Skydive 早期用户实测：常开语音监听导致背景音乐烧光月度额度（新进展）</span>
+                </span>
+                <span class="item-sum">有用户让 Skydive 做完调研后忘记关闭，它把背景音乐歌词当作任务执行并耗尽当月额度；开发者称常开监听约一天多就烧完 500 美元方案</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i4"><p>事实：12 月 21 日日报已写到 Skydive 登陆 Windows 以及 Axios 对整屏可见范围的实测。新进展：9to5Mac 12 月 21 日 05:21（太平洋时间），即 12 月 21 日 21:21（北京时间）整理了早期用户和评论者对 Skydive 日常可用性的反馈。John Gruber 算了使用时长账：每月 100 美元方案对应慢速模式每周最多 5 小时，200 美元对应每周 10 小时，500 美元（年费 6000 美元）对应慢速每周 25 小时或快速模式每周 2.7 小时。Reddit 用户 Anashel 分享称，让 Skydive 做完一次网页调研后忘记关闭，它继续监听房间里的背景音乐，并试图把《Sunday Bloody Sunday》和《Welcome to the Jungle》的歌词当作任务执行，直接耗尽了当月订阅额度。开发者 Arlo Gilbert 指出，Skydive 只要开着监听就会持续消耗 token，一直挂在后台大约 1 天零 1 小时就会烧完 500 美元 Pro 方案。Wired 记者 Rees Rogers 还提到，首次配置时需要在 MacBook 上批准大量系统访问请求，且部分操作执行速度过快，用户来不及逐项监看和复核。</p><p>推断：全屏实时语音操作在演示里很直观，但挂在真实办公桌上很快就会撞上环境音误触发和按时计费的成本墙。大桌面如果引入系统级语音操控，默认应当采用显式唤醒、任务结束自动收麦和闲置超时休眠，同时把高危系统权限拆成按需单次确认，并在高速连点前留出可暂停的复核窗口。</p><ul class="links"><li><a href="https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/" rel="noopener noreferrer" target="_blank">9to5mac.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">Windows 11 预览版 Build 28120.3816 扩展新版搜索框直达动作，并改进 Copilot 语音通话音质</span>
+                </span>
+                <span class="item-sum">新版搜索框新增行内计算、单位换算，以及以管理员身份打开终端、连接 VPN 等直接动作；LE Audio 可在开麦克风时输出全频段立体声</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i5"><p>事实：微软 Windows Insider 博客 12 月 21 日宣布面向 Experimental（26H1）频道推送 Windows 11 Build 28120.3816，也是微软 2026 年最后一个预览版本。新版 Windows Search 继续增加直接在搜索框里完成操作的能力，新增行内计算和单位换算，并加入直接动作，可从搜索框以管理员身份打开 Terminal 或命令提示符、连接 VPN 以及调整任务栏位置。音频方面，该版本支持蓝牙 LE Audio 设备在启用麦克风的同时输出全频段立体声，微软明确列出适用场景包括游戏语音、语音通话、语音输入和 Copilot Chat 语音对话。</p><p>推断：当通用桌面 Agent 还在处理权限、成本和误触发问题时，操作系统自带搜索框正把高频、确定性的系统动作继续收口到零延迟入口。大桌面在分层设计上可以把系统设置、网络切换、轻量计算和工具直达留在本地命令层，把跨应用的多步非结构化任务再交给 Agent，同时补齐语音输入与高质量音频播放并发的系统底座。</p><ul class="links"><li><a href="https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/" rel="noopener noreferrer" target="_blank">blogs.windows.com</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-7" aria-labelledby="tab-7">
+        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-22）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t7-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">NVIDIA/NOCA 第 1</span>
@@ -1787,11 +1988,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i0"><p>NVIDIA 开源的计算机操作智能体和命令行工具（NOCA），在隔离的目标机器上执行桌面、浏览器和终端任务，面向研究智能体安全用电脑的场景，Python。相对上一期榜单是新进榜。 本期榜首涨幅 +3,053，第 50 名 +110；共 26 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/NVIDIA/NOCA" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i0"><p>NVIDIA 开源的计算机操作智能体和命令行工具（NOCA），在隔离的目标机器上执行桌面、浏览器和终端任务，面向研究智能体安全用电脑的场景，Python。相对上一期榜单是新进榜。 本期榜首涨幅 +3,053，第 50 名 +110；共 26 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/NVIDIA/NOCA" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i1">
+          <article class="item is-open" id="t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">Leonxlnx/cinetic 第 2</span>
@@ -1802,11 +2003,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i1"><p>给编程智能体用的动态设计技能，按简报制作发布片、功能演示和讲解视频，交付成片和可修改的代码，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Leonxlnx/cinetic" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i1"><p>给编程智能体用的动态设计技能，按简报制作发布片、功能演示和讲解视频，交付成片和可修改的代码，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Leonxlnx/cinetic" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i2">
+          <article class="item is-open" id="t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">google/GNM 第 3</span>
@@ -1817,11 +2018,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i2"><p>谷歌开源的参数化 3D 人体模型生态，已放出高精度头部模型 GNM Head，以及把单目图片和视频拟合成 3D 头部网格的 GNM Prediction，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/google/GNM" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i2"><p>谷歌开源的参数化 3D 人体模型生态，已放出高精度头部模型 GNM Head，以及把单目图片和视频拟合成 3D 头部网格的 GNM Prediction，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/google/GNM" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i3">
+          <article class="item is-open" id="t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">debpalash/VoiceStudio 第 4</span>
@@ -1832,11 +2033,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i3"><p>开源、全本地运行的 ElevenLabs 替代品，支持声音克隆、视频配音、听写转写和有声书，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/debpalash/VoiceStudio" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i3"><p>开源、全本地运行的 ElevenLabs 替代品，支持声音克隆、视频配音、听写转写和有声书，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/debpalash/VoiceStudio" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i4">
+          <article class="item is-open" id="t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">openhackai/OpenHack 第 5</span>
@@ -1847,7 +2048,7 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i4"><p>开源的渗透测试智能体运行框架，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/openhackai/OpenHack" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i4"><p>开源的渗透测试智能体运行框架，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/openhackai/OpenHack" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
         </div>
       </section>

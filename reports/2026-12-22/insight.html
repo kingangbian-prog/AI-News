@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/wangcai-dog.png">
+<title>洞察专家 · 2026-12-22</title>
+<style>
+  :root{color-scheme:light;--ink:#1a1a1a;--muted:#5c5c5c;--line:#ece8e1;--bg:#f4f1ea;--bg-top:#fbf8f2;--soft:#f8f3ea;--card:#fffaf4;--shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 16px rgba(40,30,10,.05)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,#fbf8f2 0%,#f4f1ea 42%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+  a{color:#0b57d0} a:hover{color:#0842a0}
+  .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:28px 0 80px}
+  .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 18px}
+  .date{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  h1{margin:0 0 10px;font-size:clamp(26px,4.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+  .meta{margin:0 0 24px;color:var(--muted);font-size:14px}
+  article h2{margin:32px 0 10px;font-size:20px;padding-top:14px;border-top:1px solid var(--line)}
+  article h3{margin:24px 0 8px;font-size:17px}
+  article p,article li{color:#2c2c2c}
+  article ul,article ol{padding-left:1.4em} article li{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:14px;margin-top:-4px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="../../2026-12-22.html">← 返回当天详情</a><a href="../../index.html">全部日期</a></nav>
+    <header>
+      <p class="date">2026-12-22</p>
+      <h1>洞察专家 · 2026-12-22</h1>
+      <p class="meta">大桌面 AI 洞察 2026-12-22（周二）　原文照录，仅整理排版。</p>
+    </header>
+    <article>
+<p>今天的桌面 AI 动态集中在 Agent 运行时向多用户协作和临时软件演进、长时任务模型的档位与耗时控制，以及跨端状态同步与商业网站权限边界。Earendil 发布开源 Agent 操作系统 Pi Roam 并宣布 2500 万美元种子轮融资，主打多人远程协同和按需拉起临时软件。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，同期在 Claude Duet 开放模型和思考力度选择，Perplexity Computer 随即把默认模型切到这两款新模型。华为鸿蒙智能手表上线小艺 Work Beta，把办公任务触发和状态推送延伸到腕端。亚马逊与 Instinct 签约开放 Shopping MCP 逛商品，但要求结账环节移交 Alexa。9to5Mac 汇总了 Skydive 早期用户实测，暴露出常开监听被背景音乐误触发并烧光月度额度的问题。微软在 Windows 11 年底最后一个预览版中继续把高频系统动作收进新版搜索框。</p>
+<h3>1. Earendil 发布开源 Agent 操作系统 Pi Roam，支持多人协同运行长时任务与临时生成软件</h3>
+<p>【事实】TechCrunch 12 月 21 日 09:00（太平洋时间），即 12 月 22 日 01:00（北京时间）报道，开源模型运行时 Pi 背后的维也纳初创公司 Earendil 当天发布开源 Agent 操作系统 Pi Roam，并宣布完成 2500 万美元种子轮融资，由 USV、Accel 和 Balderton 领投。Pi 最初由 Mario Zechner 开发，2026 年 4 月并入 Earendil，此前走红的 OpenClaw 也基于 Pi 构建，OpenClaw 作者 Peter Steinberger 参与了 Earendil 的天使投资。Earendil 于今年 10 月推出面向长时运行 Agent 的 Pi Durable，CEO Colin Daymond Hanna 向 TechCrunch 透露其目前周下载量达到 240 万次；报道还提到近期一项研究称，用同一模型完成相同编程任务时，Claude Code 的成本是 Pi 的两倍，而两者成功率没有统计学显著差异。Pi Roam 允许多个用户远程协同构建、共享和运行长时 Agent，并在同一空间内划分不同角色和权限。联合创始人 Armin Ronacher 举例，团队修改字体时由 Pi Roam 临时生成一个字形编辑器，邀请同事实时协作编辑，拿到文件后即收尾关闭；团队在前端页面开发和办公室联机小游戏上也采用这种临时拉起软件、用完即撤的方式。商业化上，Pi 保持开源免费，Earendil 另行推出付费推理基础设施服务 Radius。</p>
+<p>来源：<a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/</a></p>
+<p>【推断】按当前任务临时拉起一个协作界面、拿到结果文件就关闭，正在让桌面上的工具形态变得更轻。大桌面在规划任务空间时，可以考虑支持由 Agent 动态生成临时工作面板并绑定对应文件，同时保留底层模型的可替换性和空间内权限隔离，避免用户和企业被单一模型厂商锁定。</p>
+<h3>2. Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Claude Duet 开放模型与思考力度选择，Perplexity Computer 随即切换默认模型</h3>
+<p>【事实】Anthropic 12 月 21 日发布更新，上线 Claude Opus 5.6 与 Claude Sonnet 5.6，两者在 Claude Platform 上的输入和输出 token 单价与 5.5 保持一致，同步登陆 AWS、Google Cloud 和 Microsoft Foundry。Opus 5.6 面向代码库审计、故障根因排查等复杂任务，可在较少人工干预下连续工作数小时，并增强了对图表、示意图和 3D 设计的理解；Sonnet 5.6 面向日常修 bug、起草报告和填表等高频工作，其思考模式现改为默认常开，Free 方案也可在 Claude 应用中使用 Sonnet 5.6。两款模型同期带来更贴近实际的任务耗时预估和 Beta 版 3D Builds 产物，生成的 3D 模型可直接编辑、分享或导出到独立 CAD 软件；接口行为上，两款模型不再保证结构化输出严格匹配 schema，思考摘要也从流式输出改为整段到达。数据策略方面，Opus 5.6 默认开启数据留存，符合条件的企业客户仍可通过 Claude Platform 或合作云平台启用零数据留存（ZDR）。同日，Anthropic 在 Claude Duet 的 Settings 中开放模型和 effort level 选择，覆盖 Pro、Max、Ultra 及组织允许的 Team 方案，设置同时作用于对话和发起的任务。Perplexity 官方 X 账号于 12 月 21 日 22:52（UTC），即 12 月 22 日 06:52（北京时间）宣布上线两款模型，并在 Perplexity Computer 中将 Opus 5.6 设为 Standard 档默认模型、Sonnet 5.6 设为 Light 档默认模型；Perplexity 称在 Frontier Knowledge Work 评测中，Opus 5.6 得分 28.1%（Opus 5.5 为 16.8%），Sonnet 5.6 得分 21.5%。</p>
+<p>来源：<a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6</a> ；<a href="https://claude.com/changelog/choose-claude-duet-model-on-more-plans" target="_blank" rel="noopener noreferrer">https://claude.com/changelog/choose-claude-duet-model-on-more-plans</a> ；<a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</a> ；<a href="https://x.com/perplexity_ai/status/2135146531926003938" target="_blank" rel="noopener noreferrer">https://x.com/perplexity_ai/status/2135146531926003938</a></p>
+<p>【推断】桌面 Agent 正在把模型档位、思考力度和真实耗时预估变成用户可直接调节的日常选项。大桌面在任务调度层可以区分轻量即时任务和长时后台任务，结合较准确的耗时预估提醒用户何时切去处理别的事，而不必盯着进度条干等。3D Builds 这类可导出到 CAD 的产物也提示，大桌面的产物容器需要做好与本地专业软件的格式交接。</p>
+<h3>3. 华为鸿蒙智能手表上线小艺 Work Beta，扩展 PC、平板与手机之外的跨端任务同步与接力</h3>
+<p>【事实】IT之家 12 月 21 日 15:31（北京时间）报道，华为终端云服务当日宣布小艺 Work Beta 上线鸿蒙智能手表，首批支持 HUAWEI WATCH 5 系列、HUAWEI WATCH 6 系列和 HUAWEI WATCH Ultimate 2 非凡探索。手表端支持抬腕启动工作任务自动运行、多设备任务同步、办公接力以及任务状态实时推送。小艺 Work 于 2026 年 9 月开启内测，定位为面向日常办公、代码开发和创意创作的 AI 工作助理，此前已覆盖鸿蒙手机、平板和电脑，支持通过移动设备远程下发任务、查看进度和验收结果；11 月，分散在小艺 Work 等产品线中的付费能力已整合进小艺 AI 三级会员订阅体系。</p>
+<p>来源：<a href="https://www.ithome.com/1/045/102.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/045/102.htm</a></p>
+<p>【推断】昨天日报提到 Vesper 在 iPhone 上提示哪个 Mac Agent 正在等待用户，小艺 Work 则直接把任务触发、状态推送和办公接力做进了系统生态内的智能手表。对 PC 侧大桌面来说，重度执行留在电脑本地，而离开工位后的进度提醒、快捷审批和轻量触发会继续向手机和腕端扩散，PC 侧需要提供稳定的任务状态同步通道来承接跨端接力。</p>
+<h3>4. 亚马逊与第三方 AI Agent Instinct 达成协议：开放 Shopping MCP 逛商品，但结账必须移交 Alexa</h3>
+<p>【事实】TechCrunch 12 月 21 日 06:52（太平洋时间），即 12 月 21 日 22:52（北京时间）报道，亚马逊当天宣布与 AI Agent 开发商 Instinct 签约，允许 Instinct 访问亚马逊的数亿件商品目录并结合用户偏好给出购物推荐，首批面向美国地区 iOS 和 Android 上的 iMessage 与 RCS 用户开放。该能力基于亚马逊的 Shopping Model Context Protocol（MCP）实现，用户无需登录或绑定亚马逊账号。但当用户需要查找关联商品或下单结账时，Instinct 会提供链接，把对话移交给亚马逊网页或应用中的 Alexa for Shopping。亚马逊向 The Aisle 确认，站内付费推广商品的广告也可以出现在 Instinct 的亚马逊体验里。报道同时提到，亚马逊今年 9 月曾将 Meta 的 Muse 挡在其电商平台之外，而 Meta 曾表示 Muse 未来可能从促成的网购交易中抽成。</p>
+<p>来源：<a href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/</a></p>
+<p>【推断】头部平台对外部 Agent 正在形成一种明确分工：通过 MCP 开放目录检索和广告曝光，把登录态、支付闭环和转化归因留在自家应用和自有 Agent 手里。大桌面做跨服务协作时，不能假设所有网站都允许桌面 Agent 全程代操，需要把「桌面 Agent 汇总信息，关键交易或高敏环节移交目标应用或对方 Agent」设计成顺畅的标准接力流程。</p>
+<h3>5. 9to5Mac 汇总 Skydive 早期用户实测：常开语音监听导致背景音乐烧光月度额度（新进展）</h3>
+<p>【事实】12 月 21 日日报已写到 Skydive 登陆 Windows 以及 Axios 对整屏可见范围的实测。新进展：9to5Mac 12 月 21 日 05:21（太平洋时间），即 12 月 21 日 21:21（北京时间）整理了早期用户和评论者对 Skydive 日常可用性的反馈。John Gruber 算了使用时长账：每月 100 美元方案对应慢速模式每周最多 5 小时，200 美元对应每周 10 小时，500 美元（年费 6000 美元）对应慢速每周 25 小时或快速模式每周 2.7 小时。Reddit 用户 Anashel 分享称，让 Skydive 做完一次网页调研后忘记关闭，它继续监听房间里的背景音乐，并试图把《Sunday Bloody Sunday》和《Welcome to the Jungle》的歌词当作任务执行，直接耗尽了当月订阅额度。开发者 Arlo Gilbert 指出，Skydive 只要开着监听就会持续消耗 token，一直挂在后台大约 1 天零 1 小时就会烧完 500 美元 Pro 方案。Wired 记者 Rees Rogers 还提到，首次配置时需要在 MacBook 上批准大量系统访问请求，且部分操作执行速度过快，用户来不及逐项监看和复核。</p>
+<p>来源：<a href="https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/" target="_blank" rel="noopener noreferrer">https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/</a></p>
+<p>【推断】全屏实时语音操作在演示里很直观，但挂在真实办公桌上很快就会撞上环境音误触发和按时计费的成本墙。大桌面如果引入系统级语音操控，默认应当采用显式唤醒、任务结束自动收麦和闲置超时休眠，同时把高危系统权限拆成按需单次确认，并在高速连点前留出可暂停的复核窗口。</p>
+<h3>6. Windows 11 预览版 Build 28120.3816 扩展新版搜索框直达动作，并改进 Copilot 语音通话音质</h3>
+<p>【事实】微软 Windows Insider 博客 12 月 21 日宣布面向 Experimental（26H1）频道推送 Windows 11 Build 28120.3816，也是微软 2026 年最后一个预览版本。新版 Windows Search 继续增加直接在搜索框里完成操作的能力，新增行内计算和单位换算，并加入直接动作，可从搜索框以管理员身份打开 Terminal 或命令提示符、连接 VPN 以及调整任务栏位置。音频方面，该版本支持蓝牙 LE Audio 设备在启用麦克风的同时输出全频段立体声，微软明确列出适用场景包括游戏语音、语音通话、语音输入和 Copilot Chat 语音对话。</p>
+<p>来源：<a href="https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/" target="_blank" rel="noopener noreferrer">https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/</a></p>
+<p>【推断】当通用桌面 Agent 还在处理权限、成本和误触发问题时，操作系统自带搜索框正把高频、确定性的系统动作继续收口到零延迟入口。大桌面在分层设计上可以把系统设置、网络切换、轻量计算和工具直达留在本地命令层，把跨应用的多步非结构化任务再交给 Agent，同时补齐语音输入与高质量音频播放并发的系统底座。</p>
+<h3>今天最值得大桌面关注的一点</h3>
+<p>桌面 AI 正在往两端分化，系统层需要把两端衔接好。一端是高频确定操作和低成本边界，Windows 11 新版搜索框继续把管理员终端、VPN 连接和行内计算收进本地直达动作，而 Skydive 的实测反过来证明，不加休眠和范围限制的常驻语音全屏 Agent 既容易被环境音误触发，也会在一天多内烧光高价额度。另一端是长时、多端和跨平台的复杂任务，Pi Roam 探索多人协同运行长时 Agent 并按需拉起临时软件，Claude 5.6 和 Duet 把模型档位、思考力度和真实耗时预估交到用户手里，小艺 Work 把任务状态同步和触发延伸到了智能手表，亚马逊则通过 Shopping MCP 明确划出「外部 Agent 负责检索导流、自有 Agent 负责交易闭环」的边界。大桌面可以把确定动作留在本地快入口，给长时 Agent 配齐档位开关、耗时预估、休眠保护和跨端状态推送，并提前支持与外部应用自有 Agent 的平滑移交。</p>
+    </article>
+    <footer><a href="../../2026-12-22.html">返回 2026-12-22 详情</a> · <a href="../../index.html">全部日期</a></footer>
+  </div>
+</body>
+</html>
