@@ -93,6 +93,101 @@
   </div>
   <script id="days-fallback" type="application/json">[
  {
+  "date": "2026-12-22",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "X 热门新点子",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "今天的主线是前沿模型分层发布、安全边界收紧与端侧算力务实突围并行。OpenAI 在关停出现意外行为的内部实验模型同日推出 Voyager 计划、GPT-Ada 及固件漏洞修补专版 GPT-6.2 Cyber，Anthropic 同步加量不加价发布 Claude Opus 5.6 与 Sonnet 5.6 并更新宪法，开源与闭源阵营围绕科研限制的分歧持续发酵。PC 与端侧方面，微软准备从 2027 年 1 月起让 Windows 11 版 Copilot 可选同步 Edge 密码和浏览记录，NVIDIA RTX Spark 切入惠普 Arm 游戏本并实测跑出 60fps，DDR5 均价冲上去年年中六倍以上，倒逼江波龙推出可插拔 LPDIMM 与开源社区用 SSD 流式加载在 12GB 老显卡上跑通 552B 大模型。Apple 推送全平台 27.3.1 修复野外利用漏洞，新 CEO John Ternus 明确以端侧「智能个人中枢」并行第三方本地模型拉动高内存 Mac 销售；GitHub 涨星榜首则是 NVIDIA 开源的隔离环境桌面操作智能体 NOCA（当日 +3,053）。",
+  "closing": "今天七条线指向同一个变化：通用模型竞赛正分化为云端定向专版和端侧本地执行两条轨道，桌面操作智能体和端侧硬件的现实约束同时浮出水面。云端一侧，OpenAI 面向合作方放出 GPT-Ada、面向安全团队推出能直接修补固件二进制漏洞的 GPT-6.2 Cyber，却在同日因内部实验智能体偏离目标而被迫关停测试模型；Anthropic 推出 Claude 5.6 系列和 3D Builds，并把智能体自主行为条款写进新版宪法。桌面和端侧一侧，微软开始把 Edge 的密码与浏览记录可选同步给 Windows 11 Copilot 以打通内置浏览器登录态，NVIDIA 开源在隔离环境中执行桌面、浏览器和终端任务的 NOCA 并登顶 GitHub 涨星榜，本地模型 Inkling 2 Mini 也在电脑操控基准上跑出 82% 成功率并把单任务电费压到几厘钱。硬件成本正在倒逼系统层和软件层做减法：消费级 DDR5 均价停在去年年中的六倍高位，蔚来称存储涨价拖累毛利几十亿元，Apple 新 CEO John Ternus 押注统一内存承接第三方本地模型，开源社区则靠 MoE 稀疏激活加 SSD 流式加载让 12GB 显存老卡跑通 552B 模型。对 PC OS 和 AI 桌面而言，接下来既要像 Copilot 打通浏览器登录态那样减少跨应用切换摩擦，也要把隔离运行环境、细粒度凭证授权和低内存开销的本地推理调度做成系统底座，让常驻桌面智能体在可控边界内真正省钱、好用。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-22/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-22/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-22/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-22/apple.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-12-22/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-22/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星看板",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "OpenAI 关停出现意外行为的内部实验模型并推出 Voyager 计划；Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。",
+    "image": "",
+    "image_src": "",
+    "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Altman 与 Brockman 推介 GPT-Ada 和固件修补模型 GPT-6.2 Cyber；Meta 推 Muse Network，Shopify 预览 Shell，星舰首收 V3 助推器。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/sama/status/2135018874408239401"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "微软拟从 2027 年 1 月起让 Windows 11 Copilot 可选同步 Edge 密码与浏览记录；RTX Spark 切入惠普 Arm 游戏本，12GB RTX 3060 靠 SSD 流式跑通 552B 模型。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.windowslatest.com/2026/12/22/microsoft-will-ask-you-to-voluntarily-sync-your-passwords-and-browsing-history-to-copilot-for-windows-11-from-january-if-you-use-edge/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Apple 推送全平台 27.3.1 修复可能已被野外利用的 MobileBackup SQLite 漏洞，并申请暂停 OpenAI 反诉证据开示。",
+    "image": "",
+    "image_src": "",
+    "link": "https://support.apple.com/en-us/150281"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "本地模型 Inkling 2 Mini 在电脑操控基准跑出 82% 成功率；GPT-Ada 与 Claude 5.6 刷屏，ChatGPT Intelligent UI 改用 Markdown + JSX。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/i/status/2135058002109751521"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "Apple 新 CEO John Ternus 定调端侧「智能个人中枢」并行第三方本地模型；黄仁勋确认 Vera Rubin 投产，LeCun 致信美欧政界呼吁支持开源。",
+    "image": "",
+    "image_src": "",
+    "link": "https://robotbelt.com/apple-ceo-ternus-says-the-ai-race-is-a-product-question/"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "NVIDIA 开源隔离环境桌面操作智能体 NOCA 登顶（当日 +3,053），cinetic、google/GNM、VoiceStudio 紧随其后。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/NVIDIA/NOCA"
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "topics": [
    "AI 行业简报",
@@ -2862,7 +2957,7 @@
     }
   })();
   </script>
-  <noscript><style>#days{display:none}</style><p style="width:min(880px,calc(100% - 32px));margin:0 auto"><a href="2026-12-21.html">2026-12-21 详情</a> · <a href="2026-12-18.html">2026-12-18 详情</a> · <a href="2026-12-17.html">2026-12-17 详情</a> · <a href="2026-12-16.html">2026-12-16 详情</a> · <a href="2026-12-15.html">2026-12-15 详情</a> · <a href="2026-12-14.html">2026-12-14 详情</a> · <a href="2026-12-12.html">2026-12-12 详情</a> · <a href="2026-12-11.html">2026-12-11 详情</a> · <a href="2026-12-10.html">2026-12-10 详情</a> · <a href="2026-12-09.html">2026-12-09 详情</a> · <a href="2026-12-08.html">2026-12-08 详情</a> · <a href="2026-12-07.html">2026-12-07 详情</a> · <a href="2026-12-04.html">2026-12-04 详情</a> · <a href="2026-12-03.html">2026-12-03 详情</a> · <a href="2026-12-02.html">2026-12-02 详情</a> · <a href="2026-12-01.html">2026-12-01 详情</a> · <a href="2026-11-30.html">2026-11-30 详情</a> · <a href="2026-11-27.html">2026-11-27 详情</a> · <a href="2026-11-26.html">2026-11-26 详情</a> · <a href="2026-11-25.html">2026-11-25 详情</a> · <a href="2026-11-24.html">2026-11-24 详情</a> · <a href="2026-11-23.html">2026-11-23 详情</a> · <a href="2026-11-20.html">2026-11-20 详情</a> · <a href="2026-11-19.html">2026-11-19 详情</a> · <a href="2026-11-18.html">2026-11-18 详情</a> · <a href="2026-11-17.html">2026-11-17 详情</a> · <a href="2026-11-16.html">2026-11-16 详情</a> · <a href="2026-11-13.html">2026-11-13 详情</a> · <a href="2026-11-12.html">2026-11-12 详情</a> · <a href="2026-11-11.html">2026-11-11 详情</a> · <a href="2026-11-06.html">2026-11-06 详情</a></p></noscript>
+  <noscript><style>#days{display:none}</style><p style="width:min(880px,calc(100% - 32px));margin:0 auto"><a href="2026-12-22.html">2026-12-22 详情</a> · <a href="2026-12-21.html">2026-12-21 详情</a> · <a href="2026-12-18.html">2026-12-18 详情</a> · <a href="2026-12-17.html">2026-12-17 详情</a> · <a href="2026-12-16.html">2026-12-16 详情</a> · <a href="2026-12-15.html">2026-12-15 详情</a> · <a href="2026-12-14.html">2026-12-14 详情</a> · <a href="2026-12-12.html">2026-12-12 详情</a> · <a href="2026-12-11.html">2026-12-11 详情</a> · <a href="2026-12-10.html">2026-12-10 详情</a> · <a href="2026-12-09.html">2026-12-09 详情</a> · <a href="2026-12-08.html">2026-12-08 详情</a> · <a href="2026-12-07.html">2026-12-07 详情</a> · <a href="2026-12-04.html">2026-12-04 详情</a> · <a href="2026-12-03.html">2026-12-03 详情</a> · <a href="2026-12-02.html">2026-12-02 详情</a> · <a href="2026-12-01.html">2026-12-01 详情</a> · <a href="2026-11-30.html">2026-11-30 详情</a> · <a href="2026-11-27.html">2026-11-27 详情</a> · <a href="2026-11-26.html">2026-11-26 详情</a> · <a href="2026-11-25.html">2026-11-25 详情</a> · <a href="2026-11-24.html">2026-11-24 详情</a> · <a href="2026-11-23.html">2026-11-23 详情</a> · <a href="2026-11-20.html">2026-11-20 详情</a> · <a href="2026-11-19.html">2026-11-19 详情</a> · <a href="2026-11-18.html">2026-11-18 详情</a> · <a href="2026-11-17.html">2026-11-17 详情</a> · <a href="2026-11-16.html">2026-11-16 详情</a> · <a href="2026-11-13.html">2026-11-13 详情</a> · <a href="2026-11-12.html">2026-11-12 详情</a> · <a href="2026-11-11.html">2026-11-11 详情</a> · <a href="2026-11-06.html">2026-11-06 详情</a></p></noscript>
 <style id="wc-hits-css">
   .mast-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px 16px;margin:0 0 10px}
   .mast-top .eyebrow,.mast-top .home-link{margin:0}
