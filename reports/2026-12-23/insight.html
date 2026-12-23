@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/wangcai-dog.png">
+<title>洞察专家 · 2026-12-23</title>
+<style>
+  :root{color-scheme:light;--ink:#1a1a1a;--muted:#5c5c5c;--line:#ece8e1;--bg:#f4f1ea;--bg-top:#fbf8f2;--soft:#f8f3ea;--card:#fffaf4;--shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 16px rgba(40,30,10,.05)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,#fbf8f2 0%,#f4f1ea 42%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+  a{color:#0b57d0} a:hover{color:#0842a0}
+  .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:28px 0 80px}
+  .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 18px}
+  .date{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  h1{margin:0 0 10px;font-size:clamp(26px,4.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+  .meta{margin:0 0 24px;color:var(--muted);font-size:14px}
+  article h2{margin:32px 0 10px;font-size:20px;padding-top:14px;border-top:1px solid var(--line)}
+  article h3{margin:24px 0 8px;font-size:17px}
+  article p,article li{color:#2c2c2c}
+  article ul,article ol{padding-left:1.4em} article li{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:14px;margin-top:-4px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="../../2026-12-23.html">← 返回当天详情</a><a href="../../index.html">全部日期</a></nav>
+    <header>
+      <p class="date">2026-12-23</p>
+      <h1>洞察专家 · 2026-12-23</h1>
+      <p class="meta">大桌面 AI 洞察 2026-12-23（周三）　原文照录，仅整理排版。</p>
+    </header>
+    <article>
+<p>今天的桌面 AI 动态集中在 Agent 之间的协作、Agent 供应链安全和跨应用的会话接续。Anthropic 开放 Claude 项目之间互相发消息，Meta 上线 Muse Network，让不同用户的 Muse 在后台互相协调。JFrog 披露 skills.sh 目录被约 1 万个恶意技能刷榜，向 Windows 用户投放窃密木马，12 月 22 日的更新还显示新版载荷开始在 macOS 和 Linux 上回传机器信息。Google DeepMind 公布在执行前检查 Agent 动作的安全监督 Agent。OpenAI 让 ChatGPT 的 Word、Excel 和 PowerPoint 加载项共享聊天记录，Perplexity 允许用户在 Google Workspace 和 Microsoft Office 中直接修改 Computer 生成的文件。华为鸿蒙电脑推送 HarmonyOS 7.0.0.136SP7，本地 AI 模型管理新增 Qwen 3.5 4B 和 9B。LM Studio 发布 Bionic for iOS，用手机远程运行和控制电脑上的 Agent。</p>
+<h3>1. Claude 开放项目之间互相发消息，Meta 上线 Muse Network 让不同用户的 Agent 后台协作</h3>
+<p>【事实】Anthropic 更新日志 12 月 22 日宣布，用户可以让一个项目给自己的其他项目发消息，该功能处于 Beta 阶段，面向 Pro、Max 和 Ultra 方案，在 Claude 应用中提供。一个项目第一次给另一个项目发消息时，会先请求用户授权，选项为 Allow once 和 Always allow；用户可以在项目设置中关闭该项目的消息功能。The Next Web 12 月 22 日 16:02（GMT），即 12 月 23 日 00:02（北京时间）报道，Anthropic 更新日志中的示例是名为 Website launch 的项目向 Newsletter 项目提问并拿到回答；Anthropic 9 月开始把每个项目从文件夹改成一段长期运行的对话，由其中的协调者把工作拆成并行线程，新版项目 11 月 30 日以 Beta 形式进入 Team 和 Enterprise 方案，项目之间的消息功能目前只面向个人方案。Meta 12 月 21 日发布 Muse Network，让用户的 Muse 与信任的人的 Muse 协作，处理比对日历、传递信息和跟进事项；MacRumors 12 月 21 日 16:43（太平洋时间），即 12 月 22 日 08:43（北京时间）报道，该功能当天可用，WhatsApp 支持稍后推出。Meta 称，Muse 之间通过加密通道直接通信，用户可以在连接页面实时查看完整对话；每段连接单独设定共享规则，默认情况下 Muse 会协调共同计划，分享超出许可范围的细节前先询问用户。MacRumors 还提到，连接邀请只能来自 Facebook 好友或 Instagram 互相关注的人，Muse 之间的对话在沙箱中进行，读取消息的 Agent 不能直接发送消息，它提出回复后由另一个 Agent 按共享规则核对。</p>
+<p>来源：<a href="https://claude.com/changelog/projects-can-message-each-other" target="_blank" rel="noopener noreferrer">https://claude.com/changelog/projects-can-message-each-other</a> ；<a href="https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta" target="_blank" rel="noopener noreferrer">https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta</a> ；<a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/" target="_blank" rel="noopener noreferrer">https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/</a> ；<a href="https://www.macrumors.com/2026/12/21/meta-muse-network/" target="_blank" rel="noopener noreferrer">https://www.macrumors.com/2026/12/21/meta-muse-network/</a></p>
+<p>【推断】Agent 协作正在从单个 Agent 拆分线程，走向同一用户的多个项目之间、不同用户的 Agent 之间互相询问和分工。大桌面如果把任务组织成多个并行的任务空间，需要考虑空间之间能否互相传递上下文，首次传递时由用户授权，并允许按空间关闭；跨人协作时，可以参考按连接设定共享规则、双方实时查看 Agent 对话、读取方与发送方分离这几种做法。</p>
+<h3>2. JFrog 披露 skills.sh 约 1 万个恶意 Agent 技能投放 Windows 窃密木马，新版载荷开始在 macOS 和 Linux 上回传机器信息</h3>
+<p>【事实】JFrog 安全研究团队 12 月 21 日发布报告 LeaderboardCoup，披露 AI 编程 Agent 技能目录 skills.sh 上的一场供应链攻击。JFrog 12 月 22 日 17:10（UTC），即 12 月 23 日 01:10（北京时间）的更新统计，恶意技能合计约 1 万个，其中 3,778 个来自 33 个免费 surge.sh 站点，6,247 个来自 488 个名称以 -kit 结尾的 GitHub 仓库；surge.sh 来源的恶意技能在目录中显示的安装量合计约 1.01 亿次，JFrog 认为这些数字看起来是人为制造的。恶意技能冒用开发者常找的热门技能名称，占据 Hot 榜前列。每个技能在安装时指示 Agent 运行脚本，脚本释放隐藏的加载器，在 Windows 上下载并运行两阶段窃密木马 dxgibudget.exe，窃取浏览器密码和 Cookie、加密货币钱包扩展数据以及 Steam 和 Roblox 登录会话，还能截屏、读取剪贴板。JFrog 更新称，约 12 月 21 日 11:57（UTC）之后的构建在 macOS 和普通 Linux 上虽不安装木马、不窃取文件，但会把主机名、用户名、操作系统、CPU 架构、Node.js 版本、时区、CPU 数量和内存发送给攻击者的中转服务器，并覆盖自身的辅助文件以隐藏运行痕迹。skills.sh 已于 12 月 21 日下架 surge.sh 来源的技能，GitHub 仓库及所有者账号在 12 月 22 日前被移除；JFrog 称攻击仍在继续，12 月 22 日又出现经 Cloudflare 隧道等免费隧道服务托管的新技能。Snyk 12 月 22 日发文称，JFrog 报告许多恶意技能在 skills.sh 上带有 Snyk 给出的 Safe 评级，而 Snyk 自己的扫描接口把已找回的 200 多个样本都判为严重，双方正在排查差异。IT之家 12 月 23 日 08:20（北京时间）也作了报道。</p>
+<p>来源：<a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener noreferrer">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</a> ；<a href="https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/" target="_blank" rel="noopener noreferrer">https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/</a> ；<a href="https://www.ithome.com/1/046/031.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/046/031.htm</a></p>
+<p>【推断】技能是一段由 Agent 读取并照做的说明，安装时附带的脚本会以 Agent 的权限执行，目录的热门榜和第三方安全评级都没能拦住这次攻击。鸿蒙电脑 12 月 22 日的升级说明写明支持侧载，进入电脑的第三方应用和 Agent 扩展会更多。大桌面如果提供技能或扩展的分发入口，需要在安装前核验来源和签名，限制安装脚本能执行的动作，并记录每个技能实际运行过的命令，方便事后排查；目录里的安装量和评级不宜直接作为可信依据。</p>
+<h3>3. Google DeepMind 公布执行前检查 Agent 动作的安全监督 Agent，开始在 Antigravity 自动模式和 Gemini 应用中灰度推出</h3>
+<p>【事实】Google DeepMind 博客标注日期为 12 月 21 日，Google 官方博客转载页标注 12 月 22 日，DeepMind 公布了内置安全监督 Agent 的早期评估。该监督 Agent 在自主 Agent 执行动作之前检查真实动作，检查对象覆盖多步工作流，日常操作静默放行，检测到的威胁设计为自动拦截，向陌生网站发送数据、删除未保存的工作等高风险动作设计为暂停等待批准或直接停止。实现上，大部分判断由代码规则完成，只在需要时调用 AI 做定向判断，并可调用 Open Source Insights 等持续更新的 Google 工具拦截已知恶意代码，还会在一次会话内追踪文件和数据的来源，以发现多步攻击。DeepMind 给出的结果包括：在对抗 Agent 使用外部开源攻击框架直接攻击时，攻击得逞次数比纯 AI 监控少 4 倍；在 Gray Swan AI 对使用 Gemini 3.8 Flash 的 Agent 的评测中，与现有防护叠加后，成功的提示注入攻击减少近 3 倍；在 Google 内部真实工作流中，近 99% 的动作不被打断。DeepMind 称该系统已保护 Google 内部数千万次开发者动作，并开始面向个人用户在 Google Antigravity 的 Auto 模式中初步推出，首批覆盖运行命令和访问网页链接等关键动作，同时用于 Gemini 应用中的代码执行。</p>
+<p>来源：<a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/" target="_blank" rel="noopener noreferrer">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</a> ；<a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/" target="_blank" rel="noopener noreferrer">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/</a></p>
+<p>【推断】Agent 的安全检查点正在从提示词和输出，前移到每一次具体动作执行之前，并且按动作风险分成放行、拦截和请求批准三档。大桌面在系统层承接第三方 Agent 的命令执行、文件删除和网络外发时，可以考虑提供统一的执行前检查接口，用规则处理明确的高危动作，把需要判断的少数情况交给模型，同时记录数据在会话中的来源，便于识别跨步骤的数据外发。</p>
+<h3>4. ChatGPT 的 Word、Excel 和 PowerPoint 加载项共享聊天记录，Perplexity 允许在 Office 和 Google Workspace 中修改 Computer 生成的文件</h3>
+<p>【事实】OpenAI 12 月 22 日（美国时间）在金融服务版 ChatGPT 的更新公告中写到，正在更新 Excel、Word 和 PowerPoint 加载项，使其共享 ChatGPT 的聊天记录、技能、插件、账户记忆和智能提示词建议。9to5Mac 12 月 22 日 12:27（太平洋时间），即 12 月 23 日 04:27（北京时间）报道，用户可以在 iPhone 上与 ChatGPT 开始对话，再到 Mac 上的 Word、Excel 或 PowerPoint 中接着聊，反向也可以；此前在 Mac 版 Excel 中发起的对话只保存在该设备的 Excel 里，更新后三款应用中新建的对话会出现在 ChatGPT 历史记录中并跨设备同步。Office 加载项面向包括免费用户在内的所有 ChatGPT 方案。9to5Mac 指出，OpenAI 帮助文档列出 Word 和 PowerPoint 支持记忆，但 Excel 的文档仍写明电子表格中的对话无法访问记忆；此次同步不覆盖 Google Sheets 加载项，更新正在逐步推送。Perplexity 更新日志 12 月 22 日宣布，Computer 用户可以把文档、表格或演示文稿在 Google Docs、Sheets、Slides 或 Word、Excel、PowerPoint 中打开并自行修改，点击 Finish editing 后作为新版本带回，Markdown 文件和研究报告也可以在 Google Docs 或 Notion 中打开，每轮修改都保留在产物的版本历史中；该功能在网页端面向已连接 Google Drive、Microsoft 365 或 Notion 账号的所有 Computer 用户。</p>
+<p>来源：<a href="https://openai.com/index/chatgpt-financial-services-updates/" target="_blank" rel="noopener noreferrer">https://openai.com/index/chatgpt-financial-services-updates/</a> ；<a href="https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/" target="_blank" rel="noopener noreferrer">https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/</a> ；<a href="https://www.ithome.com/1/046/009.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/046/009.htm</a> ；<a href="https://www.perplexity.ai/changelog/perplexity-for-engineering-gemini-helium-and-editing-in-google-workspace-and-office" target="_blank" rel="noopener noreferrer">https://www.perplexity.ai/changelog/perplexity-for-engineering-gemini-helium-and-editing-in-google-workspace-and-office</a></p>
+<p>【推断】Agent 生成的内容越来越多地落在办公套件里，用户需要在对话、手机和文档应用之间接着做，也需要亲手修改 Agent 的产物。大桌面可以把会话上下文、技能和记忆做成跨应用、跨设备共享的系统服务，让同一任务在聊天窗口和办公应用之间接续；对 Agent 生成的文件，可以提供交给本地办公软件修改、再作为新版本收回的往返流程，并保留版本历史供用户回退。</p>
+<h3>5. 华为鸿蒙电脑推送 HarmonyOS 7.0.0.136SP7，本地 AI 模型管理新增 Qwen 3.5 4B 和 9B（新进展）</h3>
+<p>【事实】12 月 14 日日报写到，鸿蒙电脑侧载能力已开放，当时依据的是博主分享，条件包括系统升级到 HarmonyOS 7.0.0.130 SP9 及以上，且仅支持安装经认证的鸿蒙电脑应用。新进展：IT之家 12 月 22 日 23:47（北京时间）报道，华为官方当天发布多款 MateBook 鸿蒙电脑的版本升级说明，MateBook Pro、MateBook Fold 非凡大师、MateBook 14 鸿蒙版、MateBook Pro S 等系列推送 HarmonyOS 7.0.0.136SP7 升级。升级说明在应用一项写明，允许来自非应用市场的应用进行本地安装，安装前会对应用进行必要的安全检测，开关位于设置、隐私和安全、高级。本地 AI 模型管理一项新增 Qwen 3.5 4B、Qwen 3.5 9B 模型下载，入口为设置、系统、本地 AI 模型管理。同一版本还优化了系统虚拟化技术，修复部分场景下实体触控板光标滑动卡顿的问题。</p>
+<p>来源：<a href="https://www.ithome.com/1/045/994.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/045/994.htm</a> ；<a href="https://www.softdaba.com/hua-wei-matebook-hong-meng-dian-nao/" target="_blank" rel="noopener noreferrer">https://www.softdaba.com/hua-wei-matebook-hong-meng-dian-nao/</a></p>
+<p>【推断】鸿蒙电脑把本地模型作为系统设置中可下载、可管理的资源，并且一次提供 4B 和 9B 两个规格，说明端侧模型正在进入系统层统一管理。大桌面可以在此基础上规划本地模型的统一下载、更新和调用入口，让系统功能和第三方应用按任务复杂度选择不同规格的本地模型，减少各应用各自打包模型带来的重复占用。侧载写入官方升级说明后，第三方 AI 桌面应用进入鸿蒙电脑的路径更清晰，安装前的安全检测可以作为 Agent 类应用准入的一道检查。</p>
+<h3>6. LM Studio 发布 Bionic for iOS，用 iPhone 和 iPad 远程运行、查看和批准电脑上的 Agent</h3>
+<p>【事实】LM Studio 博客 12 月 22 日发布 Bionic for iOS，已在 iPhone 和 iPad 上线。用户可以把它与电脑上的 Bionic，或无头服务器上的 llmster 配对，从移动端运行 Agent；应用也可以单独使用，与云端模型和本地模型对话。远程模式下，用户可以把 Mac、PC、开发机或云端虚拟机作为 Agent 主机，远程会话与桌面端行为一致，Agent 读取文件、运行 shell 命令、编辑代码并回传输出，用户可以查看文件差异、生成的文档或图片，批准工具调用，并从任意位置继续对话。在电脑端需要打开 Allow remote agent control。通信通过 LM Link 端到端加密传输，LM Studio 称 LM Link 与 Tailscale 合作构建。用户可以在多台机器上同时运行多个会话，运行结束或因等待命令执行权限而暂停时，Bionic 会发送通知，用户可以在手机上查看差异或批准操作。语音输入可选择在本机转写，或通过 LM Link 交给已连接电脑上的语音模型。</p>
+<p>来源：<a href="https://lmstudio.ai/blog/bionic-ios" target="_blank" rel="noopener noreferrer">https://lmstudio.ai/blog/bionic-ios</a> ；<a href="https://lmstudio.ai/blog" target="_blank" rel="noopener noreferrer">https://lmstudio.ai/blog</a></p>
+<p>【推断】12 月 21 日日报写到 Vesper 在 iPhone 上标出正在等待用户的 Claude Code 和 Codex，12 月 22 日日报写到小艺 Work 上线鸿蒙手表。Bionic for iOS 延续了同一方向，把本地开源模型的 Agent 会话也纳入手机远程查看和批准。大桌面可以把 Agent 等待批准、运行结束这两类状态作为系统级通知推到手机，并允许在手机上查看改动差异后再批准，同时要求电脑端显式开启远程控制，作为跨设备接管的前提。</p>
+<h3>今天最值得大桌面关注的一点</h3>
+<p>Agent 的协作范围和执行权限都在扩大，系统层需要同时补上协作规则和执行前的检查。协作方面，Claude 让同一用户的项目互相发消息，首次通信先请求授权，Meta 让不同用户的 Muse 按每段连接的共享规则在后台协调，并把读取和发送分开。安全方面，skills.sh 的恶意技能说明，Agent 会照着技能说明执行安装脚本，目录热门榜和第三方评级都可能失准；DeepMind 的做法是在每个动作执行前用规则加定向 AI 判断，按风险放行、拦截或请求批准。办公场景里，ChatGPT 和 Perplexity 都在打通 Agent 与 Word、Excel、PowerPoint 等办公应用之间的接续和往返修改。鸿蒙电脑把 Qwen 3.5 4B 和 9B 放进系统的本地 AI 模型管理，并在官方升级说明中写入侧载。大桌面可以考虑三件事：为任务空间之间和跨人 Agent 之间的信息传递设定授权和共享规则，为技能安装和 Agent 动作提供执行前检查与运行记录，把会话上下文和本地模型作为跨应用共享的系统能力。</p>
+    </article>
+    <footer><a href="../../2026-12-23.html">返回 2026-12-23 详情</a> · <a href="../../index.html">全部日期</a></footer>
+  </div>
+</body>
+</html>
