@@ -1,5 +1,100 @@
 [
   {
+    "date": "2026-12-23",
+    "topics": [
+      "AI 行业简报",
+      "科技高管观点",
+      "PC 行业动向",
+      "Apple 洞察",
+      "X 热门新点子",
+      "AI 大拿言论",
+      "GitHub 涨星"
+    ],
+    "summary": "今天桌面操作智能体明显提速，安全治理与存量硬件适配同时收紧。OpenAI 推出面向 macOS 的语音与屏幕桌面控制工具 Skydive，Claude 上线经用户批准自动保存并填写网站登录信息的测试功能，Perplexity Computer 加入按需云端 GPU，苹果招聘启事也露出端侧多步骤 Siri 智能体方向。安全层面，Anthropic、OpenAI 与 Google DeepMind 同日公开 14 天自我改进限速、强制安全论证和实时安全监督代理，而驻场评估机构 METR 预警仅靠人类已难全面监控 AI 智能体，围绕科研封禁的开源反弹同步升温。PC 与端侧方面，内存高价促使微软把 Windows 11 游戏优化重心放回存量 PC 并将预编译着色器扩至 Steam 与 Epic，微星推出全靠 Panther Lake 核显的无独显游戏本，华擎重推 DDR4+PCIe 5.0 主板，SteamOS 3.10 与 Aurora Silicon 则继续拓宽 Linux 在显卡和 M6 Mac 上的可用面。GitHub 涨星榜由多编码智能体编排工具 stablyai/orca（当日 +2,978）登顶，NVIDIA 隔离桌面智能体 NOCA 紧随其后，用 Rust 与 GPUI Kit 写的 Windows 任务管理器 Ray-lea/Argus 冲进前五。",
+    "closing": "今天七条线同时指向一个趋势：AI 正在加速接管操作系统的界面、登录态和后台算力，但系统级安全拦截与硬件成本约束也在同步收紧。桌面侧的动作非常密集，OpenAI 放出支持屏幕与语音实时操控 macOS 的 Skydive，Claude 开始保存网站登录凭证并在每次自动登录前请求批准，苹果的招聘信息指向本地多步骤 Siri 智能体，开源社区则把 16MB 桌面代理 DeskDive、多编码智能体编排工具 stablyai/orca 和隔离桌面操作工具 NOCA 推上热度前列。能力越靠近真实桌面，失控风险越直接：Google DeepMind 不得不把混合安全监督代理嵌进执行链路拦截提示词注入，METR 预警纯人工已难盯住大规模智能体，纳德拉也直言补丁窗口已从一周压缩到几分钟。硬件与系统底层则在现实成本里务实求稳，内存涨价让微软把 Windows 11 优化重心转回存量 PC，微星尝试去掉入门游戏本独显全靠 Panther Lake 核显，Intel 也在 Mesa 27.0 提前为下代核显补齐原生 FP8 本地推理支持。落到 PC OS 和 AI 桌面设计上，接下来拼的已不只是接多少大模型，而是操作系统能否在登录态托管、高危动作实时拦截、权限审批与低开销本地核显调度上搭出可靠底座，让常驻桌面的多智能体既能顺手跨应用干活，又能被用户看得住、控得牢。",
+    "reports": [
+      {
+        "name": "AI 行业简报",
+        "href": "reports/2026-12-23/brief.html"
+      },
+      {
+        "name": "科技高管观点",
+        "href": "reports/2026-12-23/exec.html"
+      },
+      {
+        "name": "PC 行业动向",
+        "href": "reports/2026-12-23/pc.html"
+      },
+      {
+        "name": "Apple 洞察",
+        "href": "reports/2026-12-23/apple.html"
+      },
+      {
+        "name": "X 热门新点子",
+        "href": "reports/2026-12-23/x-ideas.html"
+      },
+      {
+        "name": "AI 大拿言论",
+        "href": "reports/2026-12-23/ai-leaders.html"
+      },
+      {
+        "name": "GitHub 涨星看板",
+        "href": "github-trend/index.html"
+      }
+    ],
+    "lines": [
+      {
+        "topic": "AI 行业简报",
+        "text": "Databricks 估值 2360 亿美元融资 40 亿美元，月之暗面发布 Kimi K3.2 Flash；DeepMind 推安全监督智能体，METR 预警纯人工难监控 AI。",
+        "image": "",
+        "image_src": "",
+        "link": "https://portal.dailyaibrief.com/newsletters/ai-funding-brief/2026-12-22-databricks-raises-4-billion-at-a-236-billion-valuation-ramp-raises-3-billion-and-more-ai-funding-brief-96"
+      },
+      {
+        "topic": "科技高管观点",
+        "text": "科研开放争议下 Mistral 推 Mistral Discovery，三家实验室同日公开安全工程；星舰首现整箭完整回收，Figure AI 建 400 台真机闭环基地。",
+        "image": "",
+        "image_src": "",
+        "link": "https://www.anthropic.com/news/piloting-a-speed-limit"
+      },
+      {
+        "topic": "PC 行业动向",
+        "text": "内存高价促使微软将 Win11 游戏优化重心放回存量 PC；微星推出无独显 Panther Lake 游戏本，铭凡泄露 Zen 6 迷你主机，Intel 为 Mesa 合并 Xe3P FP8 补丁。",
+        "image": "",
+        "image_src": "",
+        "link": "https://www.windowslatest.com/2026/12/22/given-where-we-are-with-ram-prices-microsoft-says-windows-11-gaming-upgrades-will-target-your-current-pc-and-steam-games-could-load-faster-next-year/"
+      },
+      {
+        "topic": "Apple 洞察",
+        "text": "招聘启事透露苹果研发端侧多步骤 Siri 智能体；推送全平台 27.4 修订版 Beta 1 并疑停 iOS 26 安全更新，在韩国官网挂出 App Store 违法公示。",
+        "image": "",
+        "image_src": "",
+        "link": "https://www.androidheadlines.com/2026/12/apple-job-listing-on-device-siri-ai-agents.html"
+      },
+      {
+        "topic": "X 热门新点子",
+        "text": "OpenAI 推出 macOS 桌面控制工具 Skydive，Claude 支持经批准自动保存并填写网站登录信息，Perplexity Computer 可按需加挂云端 GPU。",
+        "image": "",
+        "image_src": "",
+        "link": "https://x.com/i/status/2135457865817039297"
+      },
+      {
+        "topic": "AI 大拿言论",
+        "text": "纳德拉警告 AI 压缩补丁窗口，黄仁勋称应由免费开源模型承担 99% 防御并披露芯片保留所有权追踪方案；Kimi K3.2 Flash 完成昇腾 950DT 适配。",
+        "image": "",
+        "image_src": "",
+        "link": "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/"
+      },
+      {
+        "topic": "GitHub 涨星",
+        "text": "多编码智能体编排工具 stablyai/orca 当日 +2,978 登顶，NVIDIA 隔离桌面智能体 NOCA 居第二，Rust 写的 Windows 任务管理器 Ray-lea/Argus 进前五。",
+        "image": "",
+        "image_src": "",
+        "link": "https://github.com/stablyai/orca"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "topics": [
       "AI 行业简报",
