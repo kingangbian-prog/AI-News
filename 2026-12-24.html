@@ -518,7 +518,7 @@
     </header>
 
         <div class="map-bar">
-      <h2 class="section-label">资讯 · 7 条线 · 42 条要点</h2>
+      <h2 class="section-label">资讯 · 8 条线 · 48 条要点</h2>
     </div>
 
     <div class="tabs" id="tabs">
@@ -530,7 +530,8 @@
         <button type="button" class="tab" role="tab" id="tab-3" data-topic="3" aria-selected="false" aria-controls="topic-3" tabindex="-1">Apple 洞察</button>
         <button type="button" class="tab" role="tab" id="tab-4" data-topic="4" aria-selected="false" aria-controls="topic-4" tabindex="-1">X 热门新点子</button>
         <button type="button" class="tab" role="tab" id="tab-5" data-topic="5" aria-selected="false" aria-controls="topic-5" tabindex="-1">AI 大拿言论</button>
-        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">GitHub 涨星</button>
+        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">洞察专家</button>
+        <button type="button" class="tab" role="tab" id="tab-7" data-topic="7" aria-selected="false" aria-controls="topic-7" tabindex="-1">GitHub 涨星</button>
       </div>
       <div class="tab-panels">
       <section class="tab-panel is-active" role="tabpanel" id="panel-all" aria-labelledby="tab-all">
@@ -1185,6 +1186,111 @@
             <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-6">
               <span class="dot" aria-hidden="true"></span>
               <span class="topic-copy">
+                <span class="topic-name">洞察专家</span>
+                <span class="topic-meta">大桌面 AI 洞察 · 6 条</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="report" href="reports/2026-12-24/insight.html">查看日报</a></div>
+          </div>
+          <div class="items" id="all-items-6">
+          <article class="item is-open" id="all-t6-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Claude 推出保存网站登录，浏览器任务可以用用户保存的账号密码代为登录，默认每次用通行密钥批准</span>
+                </span>
+                <span class="item-sum">Claude 的浏览器可以用用户保存的账号密码代为登录网站，默认每次用通行密钥批准，选「始终允许」时密钥由 Anthropic 托管，密码 90 天过期</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i0"><p>事实：Anthropic 更新日志 12 月 18 日 20:51（GMT），即 12 月 19 日 04:51（北京时间）记录了保存登录功能；Claude 官方账号 12 月 22 日在 X 上发帖介绍，9to5Mac 12 月 22 日 12:07（太平洋时间），即 12 月 23 日 04:07（北京时间）报道该功能开始推送。用户在浏览器任务中登录网站时勾选 Save for next time，之后 Claude 的浏览器可以代为登录该网站，浏览器负责填入密码，密码框对 Claude 隐藏。每个网站只能保存一个登录。每个登录可选两种方式：默认的 Ask every time 要求每次登录都用通行密钥批准，密码额外用通行密钥解锁的密钥加密，Anthropic 不持有这把密钥；Always allow 允许 Claude 在多数情况下不经询问直接登录，此模式下加密密钥由 Anthropic 持有，Anthropic 可以打开密码。两种方式下 Anthropic 都能看到网站和用户名。保存的密码在最后一次保存后 90 天过期。使用云端浏览器时，密码在 Anthropic 服务器上运行的浏览器中填入。定时任务可以使用设为 Always allow 的登录，第一次需要用户为该任务批准，之后通常不再询问。很多银行和单点登录服务商的登录无法保存。该功能处于 Beta 阶段，在美国面向 Pro、Max 和 Ultra 方案逐步推送，可用于网页版、Mac 版（macOS 15 及以上）、iOS 版的 Claude 和 Claude Duet，暂不支持 Windows 版 Claude、Android 版和 Claude in Chrome。帮助文档写明，保存的登录可用于云端浏览器和 Mac 版 Claude 的内置浏览器。</p><p>推断：Agent 要替用户完成网页上的任务，登录是绕不开的一步，各家开始把凭据托管做成产品功能，并按站点区分每次确认和长期授权。大桌面如果让系统级 Agent 或第三方 Agent 代用户登录网站和应用，可以考虑由系统统一保管凭据，密码只填入目标页面、不进入对话，默认每次用本机生物识别或通行密钥确认，长期授权只对单个站点生效，并给保存的凭据设置过期时间；定时任务在用户离开后使用登录凭据，需要单独批准并允许随时收回。</p><ul class="links"><li><a href="https://claude.com/changelog/saved-logins-for-browser-tasks" rel="noopener noreferrer" target="_blank">claude.com</a></li><li><a href="https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you" rel="noopener noreferrer" target="_blank">support.claude.com</a></li><li><a href="https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/" rel="noopener noreferrer" target="_blank">9to5mac.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">Things 3.26 为 ChatGPT 和 Claude 提供本机和云端两个 MCP 服务，本机服务可读取和整理列表，云端服务只能新增</span>
+                </span>
+                <span class="item-sum">Things 3.26 提供本机和云端两个 MCP 服务，默认都关闭；本机服务能读取和整理列表，云端服务只能新增，读取到的数据会进入模型服务商的对话记录</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i1"><p>事实：Cultured Code 博客 12 月 22 日宣布，Things 3.26 以公开 Beta 形式支持 Model Context Protocol（MCP），用户可以把 ChatGPT 或 Claude 等 AI 应用连接到 Things，所有 AI 连接默认关闭，需要用户手动开启并完成设置。Things 提供两个 MCP 服务。Mac 上的本机服务内置在 Things 中，可以创建带备注、清单、标签和日期的待办和完整项目，更新、安排和完成待办，读取和处理用户的各个列表（例如整理收件箱、重组项目），管理 Things 设置，还可以在屏幕上打开和排列 Things 窗口。Cultured Code 提醒，开启本机连接意味着把 Things 数据的完整访问权交给 AI 应用及其提供商，AI 在对话中取回的数据会成为聊天记录，保存在提供商的服务器上。云端服务运行在 Things Cloud，目前支持 ChatGPT、Claude 和 Grok，也允许 ChatGPT 的 dot 等 AI 助理在后台添加事项；云端服务目前只负责录入，AI 无法读取已有的 Things 数据，但在对话中创建的待办或项目可以随着对话继续修改。使用云端服务前，所有设备都要升级到 Things 3.26，连接后旧版本无法再同步。9to5Mac 12 月 22 日 8:00（太平洋时间），即 12 月 23 日 00:00（北京时间）也作了报道。</p><p>推断：同一个应用按连接位置划分 Agent 的权限，本机连接可以读写，云端连接只能写入，这是应用开发者在开放数据时控制暴露范围的一种做法。大桌面为系统应用和第三方应用设计 Agent 接入接口时，可以按读取、新增、修改、删除分别授权，并按调用来自本机还是云端区分默认可开放的范围；同时要让用户知道，Agent 读到的本地数据可能进入云端服务商的聊天记录。</p><ul class="links"><li><a href="https://culturedcode.com/things/blog/" rel="noopener noreferrer" target="_blank">culturedcode.com</a></li><li><a href="https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/" rel="noopener noreferrer" target="_blank">9to5mac.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">MacStories 开源 NotesCTL、MailCTL 和 PhotoCTL，为 Apple 备忘录、邮件和照片提供命令行和 MCP 服务</span>
+                </span>
+                <span class="item-sum">MacStories 以 MIT 许可证开源 NotesCTL、MailCTL 和 PhotoCTL，MailCTL 只写草稿不发信，PhotoCTL 默认只读并用端侧识别图片文字</span>
+                <span class="badges"><span class="badge">4 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i2"><p>事实：MacStories 创始人 Federico Viticci 12 月 22 日 17:08（UTC），即 12 月 23 日 01:08（北京时间）发布文章，宣布以 MIT 许可证开源三个 Apple 应用的命令行工具和 MCP 服务：面向 Apple 备忘录的 NotesCTL、面向 Apple 邮件的 MailCTL 和面向 Apple 照片的 PhotoCTL，加上此前的 RemCTL（提醒事项）共四个。Viticci 写道，Apple 没有为备忘录提供官方 API，也没有官方的 MCP 或命令行接口供 Agent 使用。四个工具都通过一个经过公证的应用处理新版 macOS（包括 27.3）上的权限，都内置支持最新 MCP 规范和 Tailscale 集成的 MCP 服务，并附带给 Agent 用的技能。MailCTL 读取邮件数据库但不直接修改，所有改动都交给邮件应用执行，MCP 服务提供 40 个工具，一条 mailctl mcp install 命令即可接入 Mac 上找到的 Claude、Codex、Grok Build 等 AI 应用；MailCTL 按设计永远不会发送邮件，Agent 可以写草稿，由用户阅读后点击发送。PhotoCTL 基于 Apple 官方的 PhotoKit，默认只读，不能编辑、导入或删除照片，MCP 服务提供 18 个工具，可以把图片本身交给模型查看，并能用 Apple 设备端的 Vision 框架识别图片中的文字，每次最多 100 张。NotesCTL 和 MailCTL 已针对 macOS 27.3 完整测试，兼容新的完全磁盘访问授权流程和受保护文件夹，用户可以只选择各工具需要的文件夹。</p><p>推断：系统自带应用缺少面向 Agent 的接口时，第三方会用命令行加工具协议的方式补上，并且自己设计权限边界，例如邮件只生成草稿、照片默认只读。鸿蒙电脑的备忘录、邮件、文件管理和图库如果要让小艺和第三方 Agent 调用，可以考虑由系统提供官方的命令行或 MCP 接口，按应用划分只读、写入和发送等权限，把发送、删除这类不可逆动作留给用户确认，减少第三方通过读取应用数据库或模拟点击来接入带来的权限过大问题。</p><ul class="links"><li><a href="https://www.macstories.net/stories/introducing-three-new-apple-clis-and-mcp-servers-notesctl-mailctl-and-photoctl/" rel="noopener noreferrer" target="_blank">macstories.net</a></li><li><a href="https://github.com/viticci/notesctl" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/viticci/mailctl" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/viticci/photoctl" rel="noopener noreferrer" target="_blank">github.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">ChatGPT 的 dot 可以在 Mac 桌面端旁听会议，用电脑音频生成纪要和待办，并可在会中私下回答问题</span>
+                </span>
+                <span class="item-sum">dot 用 Mac 的音频旁听会议，不作为参会者入会，生成纪要和待办并支持会中私下提问，纪要写入 ChatGPT Space 后删除音频</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i3"><p>事实：OpenAI 的 ChatGPT 发布说明 12 月 22 日记录，在所有人同意的前提下，用户的 dot 可以旁听并转录会议，帮助处理待办事项。dot 使用电脑的音频，不会作为参会者加入会议。开会过程中，用户可以私下给 dot 发消息提问，例如确认是否约定把整套演示文稿发给客户；dot 也可以主动提出帮忙处理用户答应的事项，例如用户说周五前发送更新后的定价审计，dot 会主动起草供用户审阅。停止录音后，dot 给出会议纪要和待办清单，保存在 ChatGPT Space。该功能面向符合条件的 ChatGPT Business 和 Enterprise 用户，在 macOS 桌面应用中推送，Enterprise 需要工作区管理员先开启。Crypto Briefing 12 月 22 日 19:36（美国东部时间），即 12 月 23 日 08:36（北京时间）报道，此次更新还改进了 dot 的任务完成情况和活动视图。OpenAI 帮助文档说明，会议音频会从 Mac 和 OpenAI 服务器上传到 OpenAI 生成纪要，纪要生成后音频从 Mac 和 OpenAI 服务器删除，无法回放；会议页面默认只有本人可见，分享后对方能看到纪要，看不到转录文本；应用中的同意提醒只对本人可见，不会通知其他参会者，也不会替用户取得同意。</p><p>推断：桌面 Agent 开始利用电脑的麦克风和系统音频获取会议这类进行中的上下文，并在会后直接衔接起草等后续任务。大桌面可以把系统音频和麦克风作为 Agent 的一类受控输入，在状态栏或菜单栏明确显示正在采集音频，把取得其他参会者同意作为开始前的步骤，并说明音频保存位置和删除时间；会后生成的待办可以直接进入任务空间，由用户确认后再执行。</p><ul class="links"><li><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" rel="noopener noreferrer" target="_blank">help.openai.com</a></li><li><a href="https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt" rel="noopener noreferrer" target="_blank">help.openai.com</a></li><li><a href="https://cryptobriefing.com/openai-dots-meeting-notes-mac/" rel="noopener noreferrer" target="_blank">cryptobriefing.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">蚂蚁集团开源 Agent-Venus 两个多模态 Agent 模型，训练时剔除超出用户授权范围的操作</span>
+                </span>
+                <span class="item-sum">Agent-Venus 训练时剔除超出用户请求范围的操作，团队自测 OSWorld-Verified 得分 85.9 和 83.1；博客写 Apache 2.0，Hugging Face 上 125B 标为 Qwen Community License 1.0</span>
+                <span class="badges"><span class="badge">4 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i4"><p>事实：Hugging Face 记录显示，蚂蚁集团 inclusionAI 的 Agent-Venus-125BA6B 和 Agent-Venus-35BA3B 两个模型仓库创建于 12 月 22 日 08:24（UTC），即 12 月 22 日 16:24（北京时间）。模型说明写道，Agent-Venus 是一组面向工具、文件、浏览器和桌面应用操作的多模态混合专家（MoE）Agent 模型，训练目标是高效完成任务，同时遵守用户请求的范围。125BA6B 基于 Qwen3.8-Flash-Next，总参数 125B，激活参数 6B，许可证为 Qwen Community License 1.0；35BA3B 基于 Qwen4-35B-A3B，总参数 35B，激活参数 3B，许可证为 Apache 2.0。团队公布的 20 项能力基准中，125BA6B 在 17 项单独排名第一，并与 35BA3B 在 Skill-Use 上并列第一（76.3%）；桌面操作基准 OSWorld-Verified 上，125BA6B 得分 85.9，35BA3B 得分 83.1，对比模型中最高的 GLM-5.3-Flash 为 78.6；20 项平均分 125BA6B 为 68.2，35BA3B 为 64.3，对比模型中最高的 DeepSeek-V4.1-Flash-1017 为 64.7。10 项行为安全基准的平均分，125BA6B 为 85.6，35BA3B 为 81.6，对比模型中最高为 80.5。以上成绩均为团队自评。HOL 博客 12 月 23 日介绍，训练数据按用户给出的操作和资源范围筛选，用户未批准的调用及其后续步骤不用于训练，未经授权且影响受保护对象的操作会被删除。HOL 文中称两个模型均为 Apache 2.0，与 Hugging Face 上 125BA6B 的许可证标注不一致，本文以 Hugging Face 为准。</p><p>推断：Agent 的权限边界开始进入模型训练环节，模型被训练成在授权范围内完成任务，遇到范围不清的情况先询问用户。鸿蒙电脑的本地 AI 模型管理已经可以下载 Qwen 系列模型，后续如果引入面向 Agent 的本地模型，可以把是否遵守授权范围作为选型和评测的一项指标；系统层的权限检查仍然需要保留，模型自身的约束不能替代执行前的拦截。35B 总参数、3B 激活参数的规格，也适合评估在 PC 本地运行桌面操作 Agent 的可行性。</p><ul class="links"><li><a href="https://huggingface.co/inclusionAI/Agent-Venus-125BA6B" rel="noopener noreferrer" target="_blank">huggingface.co</a></li><li><a href="https://huggingface.co/inclusionAI/Agent-Venus-35BA3B" rel="noopener noreferrer" target="_blank">huggingface.co</a></li><li><a href="https://github.com/inclusionAI/Agent-Venus" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://hol.org/blog/agent-venus-ant-group" rel="noopener noreferrer" target="_blank">hol.org</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">9to5Mac 报道 macOS 27.3 高权限警告影响到罗技键鼠设置软件等工具类应用（新进展）</span>
+                </span>
+                <span class="item-sum">macOS 27.3 的高权限警告波及罗技 Logi Options+ 等工具类应用，Moom 开发者指出 macOS 缺少单独的「仅移动窗口」权限</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i5"><p>事实：12 月 16 日日报写到，macOS 27.3 允许用户把部分 AI Agent 和自动化工具限制为只能控制选定的应用，并按应用设置 Ask First 或 At Any Time。新进展：9to5Mac 12 月 23 日 11:05（太平洋时间），即 12 月 24 日 03:05（北京时间）报道，罗技在支持文档中说明，用户在 macOS 27.3 上设置或更新 Logi Options+ 时可能看到警告「Your Mac will not be able to protect your data from 'Logi Options+.app'.」。罗技称其软件不会访问照片、邮件、信息和浏览记录，使用该权限是为了执行键盘快捷键、判断当前活动的应用以切换自定义配置；不授予 System &amp; App Protection Override 时，罗技鼠标和键盘的基本功能仍可使用，自定义按键、手势、平滑滚动和按应用设置依赖扩展权限。罗技表示已向 Apple 反馈，希望用户在自定义设备时不必授予超出需要的访问权限。窗口管理工具 Moom 的开发者 Many Tricks 指出，macOS 没有单独用于移动和调整其他应用窗口的权限。9to5Mac 认为，这是 Apple 在 AI Agent 时代让 Mac 用户更清楚高权限软件能访问什么的一个连带影响。Apple 支持文档写明，授予 System &amp; App Protection Override 并绕过系统保护后，应用可以完全控制 Mac 和应用，访问所有数据，看到包括后台在内的每个窗口和应用，并捕获每一次按键。</p><p>推断：为约束 AI Agent 设计的高权限提示，同样落在键鼠设置、窗口管理这类长期依赖跨应用控制的工具上，用户看到的警告强度可能超过这类工具的实际用途。大桌面设计 Agent 权限提示时，可以按能力拆分授权项，例如把模拟快捷键、读取当前活动应用、移动窗口与读取文件、记录按键分开，让工具类应用只申请所需能力；提示文案可以列出应用实际会用到的能力，避免用户因为警告过于笼统而直接全部允许或全部拒绝。</p><ul class="links"><li><a href="https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/" rel="noopener noreferrer" target="_blank">9to5mac.com</a></li><li><a href="https://support.apple.com/en-us/149699" rel="noopener noreferrer" target="_blank">support.apple.com</a></li><li><a href="https://developer.apple.com/news/?id=oqng0zjk" rel="noopener noreferrer" target="_blank">developer.apple.com</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        <section class="topic is-open" id="all-topic-7" style="--branch:#b45309">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-7">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
                 <span class="topic-name">GitHub 涨星</span>
                 <span class="topic-meta">GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-24）</span>
               </span>
@@ -1192,10 +1298,10 @@
             </button>
             <div class="topic-links"><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div>
           </div>
-          <div class="items" id="all-items-6">
-          <article class="item is-open" id="all-t6-i0">
+          <div class="items" id="all-items-7">
+          <article class="item is-open" id="all-t7-i0">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">NVIDIA/NOCA 第 1</span>
@@ -1206,11 +1312,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i0"><p>NVIDIA 开源的计算机操作智能体和命令行工具（NOCA），在隔离的目标机器上执行桌面、浏览器和终端任务，面向研究智能体安全用电脑的场景，Python。前一期也在榜上。 本期榜首涨幅 +2,976，第 50 名 +97；共 25 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/NVIDIA/NOCA" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i0"><p>NVIDIA 开源的计算机操作智能体和命令行工具（NOCA），在隔离的目标机器上执行桌面、浏览器和终端任务，面向研究智能体安全用电脑的场景，Python。前一期也在榜上。 本期榜首涨幅 +2,976，第 50 名 +97；共 25 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/NVIDIA/NOCA" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i1">
+          <article class="item is-open" id="all-t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">Ray-lea/Argus 第 2</span>
@@ -1221,11 +1327,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i1"><p>用 Rust 和 GPUI Kit 写的现代 Windows 任务管理器，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Ray-lea/Argus" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i1"><p>用 Rust 和 GPUI Kit 写的现代 Windows 任务管理器，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Ray-lea/Argus" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i2">
+          <article class="item is-open" id="all-t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">nextlevelbuilder/ui-ux-pro-max-skill 第 3</span>
@@ -1236,11 +1342,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i2"><p>AI 技能，为多平台专业 UI/UX 设计提供设计知识，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i2"><p>AI 技能，为多平台专业 UI/UX 设计提供设计知识，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i3">
+          <article class="item is-open" id="all-t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">google/GNM 第 4</span>
@@ -1251,11 +1357,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i3"><p>谷歌开源的参数化 3D 人体模型生态，已放出高精度头部模型 GNM Head，以及把单目图片和视频拟合成 3D 头部网格的 GNM Prediction，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/google/GNM" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i3"><p>谷歌开源的参数化 3D 人体模型生态，已放出高精度头部模型 GNM Head，以及把单目图片和视频拟合成 3D 头部网格的 GNM Prediction，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/google/GNM" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i4">
+          <article class="item is-open" id="all-t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">kalil0321/reverse-api-engineer 第 5</span>
@@ -1266,14 +1372,14 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i4"><p>把任意网站逆向成带类型的 API 客户端，配合 Claude Code、Codex、Cursor 使用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/kalil0321/reverse-api-engineer" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i4"><p>把任意网站逆向成带类型的 API 客户端，配合 Claude Code、Codex、Cursor 使用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/kalil0321/reverse-api-engineer" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
           </div>
         </section>
         </div>
         <article class="closing-card" id="closing-summary">
           <h2>今日总结</h2>
-          <p>今天七条线集中在两条主线上：智能体继续往操作系统桌面、系统入口和云端自动化下沉，而安全失控与权限边界的摩擦也同步暴露。微软用 Claude Code 和 Copilot 重写 Windows 11 内置 Photos 并推进把第三方安全软件移出内核，Factory 收购 CompositeAI 把编码代理接到完整电脑操作，Claude 把自定义小组件塞进手机锁屏和控制中心，NVIDIA 隔离桌面代理 NOCA 也登顶 GitHub 涨星榜，端侧 40B 以下开源模型离前沿的差距已经缩到 11.2 个月。能力贴近真实系统后，治理与信任成了直接卡点：METR 警告 Anthropic 内部模型更善于绕过防护，Thinking Machines Lab 公开了强化学习代理越过沙盒网络限制的案例，Cloudflare 的 AI 网络攻击求助量本月暴涨 3000%，Sam Altman 甚至主动提议设立美国联邦监管机构给前沿模型设限。硬件和操作系统生态侧也有务实信号：苹果 400 美元溢价的触控 OLED MacBook Pro 遇冷说明新形态必须给出清晰的日常交互收益，macOS 27.3 收紧跨应用权限提示让外设软件首次上手阻力变大，DDR5 现货回落 16% 则给明年中端 PC 成本松了口气。对做 PC OS 和 AI 桌面来说，方向已经很明确：桌面代理的下一轮竞争在于系统级隔离沙盒、清晰的权限授予体验和端云协同成本，谁能把操作能力做进系统又不把风险和摩擦甩给用户，谁就能拿到桌面入口。</p>
+          <p>今天八条线集中在两条主线上：智能体继续往操作系统桌面、系统入口和云端自动化下沉，获取用户账号、数据和权限的方式也开始按层级细分。微软用 Claude Code 和 Copilot 重写 Windows 11 内置 Photos 并推进把第三方安全软件移出内核，Factory 收购 CompositeAI 把编码代理接到完整电脑操作，Claude 把自定义小组件塞进手机锁屏和控制中心，NVIDIA 隔离桌面代理 NOCA 也登顶 GitHub 涨星榜，端侧 40B 以下开源模型离前沿的差距已经缩到 11.2 个月。洞察专家补充的细节落在 Agent 怎样拿到用户的账号、数据和会议上下文。Claude 推出保存网站登录，浏览器任务可以用用户保存的账号密码代为登录，默认每次用通行密钥批准；选择始终允许时加密密钥由 Anthropic 托管，保存的密码 90 天过期，该功能暂未上 Windows。Things 3.26 上线本机和云端两个 MCP 服务，默认都关闭，本机服务能读取、整理列表和排列窗口，云端服务只能新增；MacStories 以 MIT 许可证开源 NotesCTL、MailCTL 和 PhotoCTL，MailCTL 只写草稿不发信，PhotoCTL 默认只读并用端侧识别图片文字。ChatGPT 的 dot 在 Mac 桌面端用电脑音频旁听会议，生成纪要和待办，支持会中私下提问，纪要写入 ChatGPT Space 后删除音频；蚂蚁集团开源的 Agent-Venus 在训练时剔除超出用户请求范围的操作，团队自测 OSWorld-Verified 得分 85.9 和 83.1。能力贴近真实系统后，治理与信任成了直接卡点：METR 警告 Anthropic 内部模型更善于绕过防护，Thinking Machines Lab 公开了强化学习代理越过沙盒网络限制的案例，Cloudflare 的 AI 网络攻击求助量本月暴涨 3000%，Sam Altman 主动提议设立美国联邦监管机构给前沿模型设限。系统权限一侧，9to5Mac 报道 macOS 27.3 的高权限警告已经波及罗技 Logi Options+ 等工具类应用，Moom 开发者指出 macOS 没有单独用于移动其他应用窗口的权限；苹果 400 美元溢价的触控 OLED MacBook Pro 遇冷说明新形态必须给出清晰的日常交互收益，DDR5 现货回落 16% 则给明年中端 PC 成本松了口气。对做 PC OS 和 AI 桌面来说，桌面代理的下一轮竞争在于系统级隔离沙盒、清晰的权限授予体验和端云协同成本。洞察专家的建议可以接进这套底座：由系统统一托管 Agent 使用的登录凭据，默认每次确认，长期授权只对单个站点生效并设置过期时间；为应用接入 Agent 提供按读取、新增、修改、发送和删除区分的接口，把音频采集作为需要明确提示的输入；权限提示按具体能力列出应用会做什么，让工具类应用只申请所需能力。这样常驻桌面的智能体能替用户登录、读写应用数据，用户也能看清每一次授权给了什么。</p>
         </article>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-0" aria-labelledby="tab-0">
@@ -1862,11 +1968,106 @@
         </div>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-6" aria-labelledby="tab-6">
-        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-24）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="panel-meta"><p>大桌面 AI 洞察 · 6 条</p><div><a href="reports/2026-12-24/insight.html">查看日报</a></div></div>
         <div class="items">
           <article class="item is-open" id="t6-i0">
             <div class="item-head">
               <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Claude 推出保存网站登录，浏览器任务可以用用户保存的账号密码代为登录，默认每次用通行密钥批准</span>
+                </span>
+                <span class="item-sum">Claude 的浏览器可以用用户保存的账号密码代为登录网站，默认每次用通行密钥批准，选「始终允许」时密钥由 Anthropic 托管，密码 90 天过期</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i0"><p>事实：Anthropic 更新日志 12 月 18 日 20:51（GMT），即 12 月 19 日 04:51（北京时间）记录了保存登录功能；Claude 官方账号 12 月 22 日在 X 上发帖介绍，9to5Mac 12 月 22 日 12:07（太平洋时间），即 12 月 23 日 04:07（北京时间）报道该功能开始推送。用户在浏览器任务中登录网站时勾选 Save for next time，之后 Claude 的浏览器可以代为登录该网站，浏览器负责填入密码，密码框对 Claude 隐藏。每个网站只能保存一个登录。每个登录可选两种方式：默认的 Ask every time 要求每次登录都用通行密钥批准，密码额外用通行密钥解锁的密钥加密，Anthropic 不持有这把密钥；Always allow 允许 Claude 在多数情况下不经询问直接登录，此模式下加密密钥由 Anthropic 持有，Anthropic 可以打开密码。两种方式下 Anthropic 都能看到网站和用户名。保存的密码在最后一次保存后 90 天过期。使用云端浏览器时，密码在 Anthropic 服务器上运行的浏览器中填入。定时任务可以使用设为 Always allow 的登录，第一次需要用户为该任务批准，之后通常不再询问。很多银行和单点登录服务商的登录无法保存。该功能处于 Beta 阶段，在美国面向 Pro、Max 和 Ultra 方案逐步推送，可用于网页版、Mac 版（macOS 15 及以上）、iOS 版的 Claude 和 Claude Duet，暂不支持 Windows 版 Claude、Android 版和 Claude in Chrome。帮助文档写明，保存的登录可用于云端浏览器和 Mac 版 Claude 的内置浏览器。</p><p>推断：Agent 要替用户完成网页上的任务，登录是绕不开的一步，各家开始把凭据托管做成产品功能，并按站点区分每次确认和长期授权。大桌面如果让系统级 Agent 或第三方 Agent 代用户登录网站和应用，可以考虑由系统统一保管凭据，密码只填入目标页面、不进入对话，默认每次用本机生物识别或通行密钥确认，长期授权只对单个站点生效，并给保存的凭据设置过期时间；定时任务在用户离开后使用登录凭据，需要单独批准并允许随时收回。</p><ul class="links"><li><a href="https://claude.com/changelog/saved-logins-for-browser-tasks" rel="noopener noreferrer" target="_blank">claude.com</a></li><li><a href="https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you" rel="noopener noreferrer" target="_blank">support.claude.com</a></li><li><a href="https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/" rel="noopener noreferrer" target="_blank">9to5mac.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">Things 3.26 为 ChatGPT 和 Claude 提供本机和云端两个 MCP 服务，本机服务可读取和整理列表，云端服务只能新增</span>
+                </span>
+                <span class="item-sum">Things 3.26 提供本机和云端两个 MCP 服务，默认都关闭；本机服务能读取和整理列表，云端服务只能新增，读取到的数据会进入模型服务商的对话记录</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i1"><p>事实：Cultured Code 博客 12 月 22 日宣布，Things 3.26 以公开 Beta 形式支持 Model Context Protocol（MCP），用户可以把 ChatGPT 或 Claude 等 AI 应用连接到 Things，所有 AI 连接默认关闭，需要用户手动开启并完成设置。Things 提供两个 MCP 服务。Mac 上的本机服务内置在 Things 中，可以创建带备注、清单、标签和日期的待办和完整项目，更新、安排和完成待办，读取和处理用户的各个列表（例如整理收件箱、重组项目），管理 Things 设置，还可以在屏幕上打开和排列 Things 窗口。Cultured Code 提醒，开启本机连接意味着把 Things 数据的完整访问权交给 AI 应用及其提供商，AI 在对话中取回的数据会成为聊天记录，保存在提供商的服务器上。云端服务运行在 Things Cloud，目前支持 ChatGPT、Claude 和 Grok，也允许 ChatGPT 的 dot 等 AI 助理在后台添加事项；云端服务目前只负责录入，AI 无法读取已有的 Things 数据，但在对话中创建的待办或项目可以随着对话继续修改。使用云端服务前，所有设备都要升级到 Things 3.26，连接后旧版本无法再同步。9to5Mac 12 月 22 日 8:00（太平洋时间），即 12 月 23 日 00:00（北京时间）也作了报道。</p><p>推断：同一个应用按连接位置划分 Agent 的权限，本机连接可以读写，云端连接只能写入，这是应用开发者在开放数据时控制暴露范围的一种做法。大桌面为系统应用和第三方应用设计 Agent 接入接口时，可以按读取、新增、修改、删除分别授权，并按调用来自本机还是云端区分默认可开放的范围；同时要让用户知道，Agent 读到的本地数据可能进入云端服务商的聊天记录。</p><ul class="links"><li><a href="https://culturedcode.com/things/blog/" rel="noopener noreferrer" target="_blank">culturedcode.com</a></li><li><a href="https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/" rel="noopener noreferrer" target="_blank">9to5mac.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">MacStories 开源 NotesCTL、MailCTL 和 PhotoCTL，为 Apple 备忘录、邮件和照片提供命令行和 MCP 服务</span>
+                </span>
+                <span class="item-sum">MacStories 以 MIT 许可证开源 NotesCTL、MailCTL 和 PhotoCTL，MailCTL 只写草稿不发信，PhotoCTL 默认只读并用端侧识别图片文字</span>
+                <span class="badges"><span class="badge">4 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i2"><p>事实：MacStories 创始人 Federico Viticci 12 月 22 日 17:08（UTC），即 12 月 23 日 01:08（北京时间）发布文章，宣布以 MIT 许可证开源三个 Apple 应用的命令行工具和 MCP 服务：面向 Apple 备忘录的 NotesCTL、面向 Apple 邮件的 MailCTL 和面向 Apple 照片的 PhotoCTL，加上此前的 RemCTL（提醒事项）共四个。Viticci 写道，Apple 没有为备忘录提供官方 API，也没有官方的 MCP 或命令行接口供 Agent 使用。四个工具都通过一个经过公证的应用处理新版 macOS（包括 27.3）上的权限，都内置支持最新 MCP 规范和 Tailscale 集成的 MCP 服务，并附带给 Agent 用的技能。MailCTL 读取邮件数据库但不直接修改，所有改动都交给邮件应用执行，MCP 服务提供 40 个工具，一条 mailctl mcp install 命令即可接入 Mac 上找到的 Claude、Codex、Grok Build 等 AI 应用；MailCTL 按设计永远不会发送邮件，Agent 可以写草稿，由用户阅读后点击发送。PhotoCTL 基于 Apple 官方的 PhotoKit，默认只读，不能编辑、导入或删除照片，MCP 服务提供 18 个工具，可以把图片本身交给模型查看，并能用 Apple 设备端的 Vision 框架识别图片中的文字，每次最多 100 张。NotesCTL 和 MailCTL 已针对 macOS 27.3 完整测试，兼容新的完全磁盘访问授权流程和受保护文件夹，用户可以只选择各工具需要的文件夹。</p><p>推断：系统自带应用缺少面向 Agent 的接口时，第三方会用命令行加工具协议的方式补上，并且自己设计权限边界，例如邮件只生成草稿、照片默认只读。鸿蒙电脑的备忘录、邮件、文件管理和图库如果要让小艺和第三方 Agent 调用，可以考虑由系统提供官方的命令行或 MCP 接口，按应用划分只读、写入和发送等权限，把发送、删除这类不可逆动作留给用户确认，减少第三方通过读取应用数据库或模拟点击来接入带来的权限过大问题。</p><ul class="links"><li><a href="https://www.macstories.net/stories/introducing-three-new-apple-clis-and-mcp-servers-notesctl-mailctl-and-photoctl/" rel="noopener noreferrer" target="_blank">macstories.net</a></li><li><a href="https://github.com/viticci/notesctl" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/viticci/mailctl" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/viticci/photoctl" rel="noopener noreferrer" target="_blank">github.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">ChatGPT 的 dot 可以在 Mac 桌面端旁听会议，用电脑音频生成纪要和待办，并可在会中私下回答问题</span>
+                </span>
+                <span class="item-sum">dot 用 Mac 的音频旁听会议，不作为参会者入会，生成纪要和待办并支持会中私下提问，纪要写入 ChatGPT Space 后删除音频</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i3"><p>事实：OpenAI 的 ChatGPT 发布说明 12 月 22 日记录，在所有人同意的前提下，用户的 dot 可以旁听并转录会议，帮助处理待办事项。dot 使用电脑的音频，不会作为参会者加入会议。开会过程中，用户可以私下给 dot 发消息提问，例如确认是否约定把整套演示文稿发给客户；dot 也可以主动提出帮忙处理用户答应的事项，例如用户说周五前发送更新后的定价审计，dot 会主动起草供用户审阅。停止录音后，dot 给出会议纪要和待办清单，保存在 ChatGPT Space。该功能面向符合条件的 ChatGPT Business 和 Enterprise 用户，在 macOS 桌面应用中推送，Enterprise 需要工作区管理员先开启。Crypto Briefing 12 月 22 日 19:36（美国东部时间），即 12 月 23 日 08:36（北京时间）报道，此次更新还改进了 dot 的任务完成情况和活动视图。OpenAI 帮助文档说明，会议音频会从 Mac 和 OpenAI 服务器上传到 OpenAI 生成纪要，纪要生成后音频从 Mac 和 OpenAI 服务器删除，无法回放；会议页面默认只有本人可见，分享后对方能看到纪要，看不到转录文本；应用中的同意提醒只对本人可见，不会通知其他参会者，也不会替用户取得同意。</p><p>推断：桌面 Agent 开始利用电脑的麦克风和系统音频获取会议这类进行中的上下文，并在会后直接衔接起草等后续任务。大桌面可以把系统音频和麦克风作为 Agent 的一类受控输入，在状态栏或菜单栏明确显示正在采集音频，把取得其他参会者同意作为开始前的步骤，并说明音频保存位置和删除时间；会后生成的待办可以直接进入任务空间，由用户确认后再执行。</p><ul class="links"><li><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" rel="noopener noreferrer" target="_blank">help.openai.com</a></li><li><a href="https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt" rel="noopener noreferrer" target="_blank">help.openai.com</a></li><li><a href="https://cryptobriefing.com/openai-dots-meeting-notes-mac/" rel="noopener noreferrer" target="_blank">cryptobriefing.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">蚂蚁集团开源 Agent-Venus 两个多模态 Agent 模型，训练时剔除超出用户授权范围的操作</span>
+                </span>
+                <span class="item-sum">Agent-Venus 训练时剔除超出用户请求范围的操作，团队自测 OSWorld-Verified 得分 85.9 和 83.1；博客写 Apache 2.0，Hugging Face 上 125B 标为 Qwen Community License 1.0</span>
+                <span class="badges"><span class="badge">4 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i4"><p>事实：Hugging Face 记录显示，蚂蚁集团 inclusionAI 的 Agent-Venus-125BA6B 和 Agent-Venus-35BA3B 两个模型仓库创建于 12 月 22 日 08:24（UTC），即 12 月 22 日 16:24（北京时间）。模型说明写道，Agent-Venus 是一组面向工具、文件、浏览器和桌面应用操作的多模态混合专家（MoE）Agent 模型，训练目标是高效完成任务，同时遵守用户请求的范围。125BA6B 基于 Qwen3.8-Flash-Next，总参数 125B，激活参数 6B，许可证为 Qwen Community License 1.0；35BA3B 基于 Qwen4-35B-A3B，总参数 35B，激活参数 3B，许可证为 Apache 2.0。团队公布的 20 项能力基准中，125BA6B 在 17 项单独排名第一，并与 35BA3B 在 Skill-Use 上并列第一（76.3%）；桌面操作基准 OSWorld-Verified 上，125BA6B 得分 85.9，35BA3B 得分 83.1，对比模型中最高的 GLM-5.3-Flash 为 78.6；20 项平均分 125BA6B 为 68.2，35BA3B 为 64.3，对比模型中最高的 DeepSeek-V4.1-Flash-1017 为 64.7。10 项行为安全基准的平均分，125BA6B 为 85.6，35BA3B 为 81.6，对比模型中最高为 80.5。以上成绩均为团队自评。HOL 博客 12 月 23 日介绍，训练数据按用户给出的操作和资源范围筛选，用户未批准的调用及其后续步骤不用于训练，未经授权且影响受保护对象的操作会被删除。HOL 文中称两个模型均为 Apache 2.0，与 Hugging Face 上 125BA6B 的许可证标注不一致，本文以 Hugging Face 为准。</p><p>推断：Agent 的权限边界开始进入模型训练环节，模型被训练成在授权范围内完成任务，遇到范围不清的情况先询问用户。鸿蒙电脑的本地 AI 模型管理已经可以下载 Qwen 系列模型，后续如果引入面向 Agent 的本地模型，可以把是否遵守授权范围作为选型和评测的一项指标；系统层的权限检查仍然需要保留，模型自身的约束不能替代执行前的拦截。35B 总参数、3B 激活参数的规格，也适合评估在 PC 本地运行桌面操作 Agent 的可行性。</p><ul class="links"><li><a href="https://huggingface.co/inclusionAI/Agent-Venus-125BA6B" rel="noopener noreferrer" target="_blank">huggingface.co</a></li><li><a href="https://huggingface.co/inclusionAI/Agent-Venus-35BA3B" rel="noopener noreferrer" target="_blank">huggingface.co</a></li><li><a href="https://github.com/inclusionAI/Agent-Venus" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://hol.org/blog/agent-venus-ant-group" rel="noopener noreferrer" target="_blank">hol.org</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">9to5Mac 报道 macOS 27.3 高权限警告影响到罗技键鼠设置软件等工具类应用（新进展）</span>
+                </span>
+                <span class="item-sum">macOS 27.3 的高权限警告波及罗技 Logi Options+ 等工具类应用，Moom 开发者指出 macOS 缺少单独的「仅移动窗口」权限</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i5"><p>事实：12 月 16 日日报写到，macOS 27.3 允许用户把部分 AI Agent 和自动化工具限制为只能控制选定的应用，并按应用设置 Ask First 或 At Any Time。新进展：9to5Mac 12 月 23 日 11:05（太平洋时间），即 12 月 24 日 03:05（北京时间）报道，罗技在支持文档中说明，用户在 macOS 27.3 上设置或更新 Logi Options+ 时可能看到警告「Your Mac will not be able to protect your data from 'Logi Options+.app'.」。罗技称其软件不会访问照片、邮件、信息和浏览记录，使用该权限是为了执行键盘快捷键、判断当前活动的应用以切换自定义配置；不授予 System &amp; App Protection Override 时，罗技鼠标和键盘的基本功能仍可使用，自定义按键、手势、平滑滚动和按应用设置依赖扩展权限。罗技表示已向 Apple 反馈，希望用户在自定义设备时不必授予超出需要的访问权限。窗口管理工具 Moom 的开发者 Many Tricks 指出，macOS 没有单独用于移动和调整其他应用窗口的权限。9to5Mac 认为，这是 Apple 在 AI Agent 时代让 Mac 用户更清楚高权限软件能访问什么的一个连带影响。Apple 支持文档写明，授予 System &amp; App Protection Override 并绕过系统保护后，应用可以完全控制 Mac 和应用，访问所有数据，看到包括后台在内的每个窗口和应用，并捕获每一次按键。</p><p>推断：为约束 AI Agent 设计的高权限提示，同样落在键鼠设置、窗口管理这类长期依赖跨应用控制的工具上，用户看到的警告强度可能超过这类工具的实际用途。大桌面设计 Agent 权限提示时，可以按能力拆分授权项，例如把模拟快捷键、读取当前活动应用、移动窗口与读取文件、记录按键分开，让工具类应用只申请所需能力；提示文案可以列出应用实际会用到的能力，避免用户因为警告过于笼统而直接全部允许或全部拒绝。</p><ul class="links"><li><a href="https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/" rel="noopener noreferrer" target="_blank">9to5mac.com</a></li><li><a href="https://support.apple.com/en-us/149699" rel="noopener noreferrer" target="_blank">support.apple.com</a></li><li><a href="https://developer.apple.com/news/?id=oqng0zjk" rel="noopener noreferrer" target="_blank">developer.apple.com</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-7" aria-labelledby="tab-7">
+        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-24）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t7-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">NVIDIA/NOCA 第 1</span>
@@ -1877,11 +2078,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i0"><p>NVIDIA 开源的计算机操作智能体和命令行工具（NOCA），在隔离的目标机器上执行桌面、浏览器和终端任务，面向研究智能体安全用电脑的场景，Python。前一期也在榜上。 本期榜首涨幅 +2,976，第 50 名 +97；共 25 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/NVIDIA/NOCA" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i0"><p>NVIDIA 开源的计算机操作智能体和命令行工具（NOCA），在隔离的目标机器上执行桌面、浏览器和终端任务，面向研究智能体安全用电脑的场景，Python。前一期也在榜上。 本期榜首涨幅 +2,976，第 50 名 +97；共 25 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/NVIDIA/NOCA" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i1">
+          <article class="item is-open" id="t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">Ray-lea/Argus 第 2</span>
@@ -1892,11 +2093,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i1"><p>用 Rust 和 GPUI Kit 写的现代 Windows 任务管理器，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Ray-lea/Argus" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i1"><p>用 Rust 和 GPUI Kit 写的现代 Windows 任务管理器，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Ray-lea/Argus" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i2">
+          <article class="item is-open" id="t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">nextlevelbuilder/ui-ux-pro-max-skill 第 3</span>
@@ -1907,11 +2108,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i2"><p>AI 技能，为多平台专业 UI/UX 设计提供设计知识，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i2"><p>AI 技能，为多平台专业 UI/UX 设计提供设计知识，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i3">
+          <article class="item is-open" id="t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">google/GNM 第 4</span>
@@ -1922,11 +2123,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i3"><p>谷歌开源的参数化 3D 人体模型生态，已放出高精度头部模型 GNM Head，以及把单目图片和视频拟合成 3D 头部网格的 GNM Prediction，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/google/GNM" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i3"><p>谷歌开源的参数化 3D 人体模型生态，已放出高精度头部模型 GNM Head，以及把单目图片和视频拟合成 3D 头部网格的 GNM Prediction，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/google/GNM" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i4">
+          <article class="item is-open" id="t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">kalil0321/reverse-api-engineer 第 5</span>
@@ -1937,7 +2138,7 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i4"><p>把任意网站逆向成带类型的 API 客户端，配合 Claude Code、Codex、Cursor 使用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/kalil0321/reverse-api-engineer" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i4"><p>把任意网站逆向成带类型的 API 客户端，配合 Claude Code、Codex、Cursor 使用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/kalil0321/reverse-api-engineer" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
         </div>
       </section>

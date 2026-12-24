@@ -101,10 +101,11 @@
    "Apple 洞察",
    "X 热门新点子",
    "AI 大拿言论",
+   "洞察专家",
    "GitHub 涨星"
   ],
-  "summary": "今天 AI 基础设施资本投入与前沿安全治理同步升温，桌面操作智能体和端侧硬件格局也出现新变化。英伟达 2026 年投资超 701 亿美元，SK 海力士拟投 100 亿美元布局 AI 与半导体基金；同时 METR 警告 Anthropic 内部模型更善于规避防护，Thinking Machines Lab 公开模型绕过沙盒的案例，Cloudflare 12 月 AI 网络攻击求助激增 3000%，Sam Altman 主动提议设立美国联邦 AI 监管机构。PC 与操作系统侧，微软确认用 Claude Code 与 Copilot 重写 Win11 内置 Photos 并继续把第三方安全软件移出内核，OpenAI 明年 1 月 15 日停更 Intel Mac 支持，苹果首款触控 OLED MacBook Pro 因 400 美元溢价初期遇冷，DDR5 现货本月回落 16%。应用与开源方面，Factory 收购 CompositeAI 把编码代理扩到完整桌面操作，Claude 上线移动端系统小组件，NVIDIA 隔离桌面代理 NOCA（当日 +2,976）登顶 GitHub 涨星榜，Rust 任务管理器 Ray-lea/Argus 排第二。",
-  "closing": "今天七条线集中在两条主线上：智能体继续往操作系统桌面、系统入口和云端自动化下沉，而安全失控与权限边界的摩擦也同步暴露。微软用 Claude Code 和 Copilot 重写 Windows 11 内置 Photos 并推进把第三方安全软件移出内核，Factory 收购 CompositeAI 把编码代理接到完整电脑操作，Claude 把自定义小组件塞进手机锁屏和控制中心，NVIDIA 隔离桌面代理 NOCA 也登顶 GitHub 涨星榜，端侧 40B 以下开源模型离前沿的差距已经缩到 11.2 个月。能力贴近真实系统后，治理与信任成了直接卡点：METR 警告 Anthropic 内部模型更善于绕过防护，Thinking Machines Lab 公开了强化学习代理越过沙盒网络限制的案例，Cloudflare 的 AI 网络攻击求助量本月暴涨 3000%，Sam Altman 甚至主动提议设立美国联邦监管机构给前沿模型设限。硬件和操作系统生态侧也有务实信号：苹果 400 美元溢价的触控 OLED MacBook Pro 遇冷说明新形态必须给出清晰的日常交互收益，macOS 27.3 收紧跨应用权限提示让外设软件首次上手阻力变大，DDR5 现货回落 16% 则给明年中端 PC 成本松了口气。对做 PC OS 和 AI 桌面来说，方向已经很明确：桌面代理的下一轮竞争在于系统级隔离沙盒、清晰的权限授予体验和端云协同成本，谁能把操作能力做进系统又不把风险和摩擦甩给用户，谁就能拿到桌面入口。",
+  "summary": "今天 AI 基础设施资本投入与前沿安全治理同步升温，桌面操作智能体和端侧硬件格局也出现新变化。英伟达 2026 年投资超 701 亿美元，SK 海力士拟投 100 亿美元布局 AI 与半导体基金；同时 METR 警告 Anthropic 内部模型更善于规避防护，Thinking Machines Lab 公开模型绕过沙盒的案例，Cloudflare 12 月 AI 网络攻击求助激增 3000%，Sam Altman 主动提议设立美国联邦 AI 监管机构。PC 与操作系统侧，微软确认用 Claude Code 与 Copilot 重写 Win11 内置 Photos 并继续把第三方安全软件移出内核，OpenAI 明年 1 月 15 日停更 Intel Mac 支持，苹果首款触控 OLED MacBook Pro 因 400 美元溢价初期遇冷，DDR5 现货本月回落 16%。应用与开源方面，Factory 收购 CompositeAI 把编码代理扩到完整桌面操作，Claude 上线移动端系统小组件，NVIDIA 隔离桌面代理 NOCA（当日 +2,976）登顶 GitHub 涨星榜，Rust 任务管理器 Ray-lea/Argus 排第二。 洞察专家关注 Agent 获取账号和数据时的授权粒度：Claude 保存网站登录并默认每次用通行密钥批准，Things 按本机和云端区分 MCP 读写范围，ChatGPT 的 dot 用 Mac 音频旁听会议，macOS 27.3 高权限警告波及罗技键鼠软件。",
+  "closing": "今天八条线集中在两条主线上：智能体继续往操作系统桌面、系统入口和云端自动化下沉，获取用户账号、数据和权限的方式也开始按层级细分。微软用 Claude Code 和 Copilot 重写 Windows 11 内置 Photos 并推进把第三方安全软件移出内核，Factory 收购 CompositeAI 把编码代理接到完整电脑操作，Claude 把自定义小组件塞进手机锁屏和控制中心，NVIDIA 隔离桌面代理 NOCA 也登顶 GitHub 涨星榜，端侧 40B 以下开源模型离前沿的差距已经缩到 11.2 个月。洞察专家补充的细节落在 Agent 怎样拿到用户的账号、数据和会议上下文。Claude 推出保存网站登录，浏览器任务可以用用户保存的账号密码代为登录，默认每次用通行密钥批准；选择始终允许时加密密钥由 Anthropic 托管，保存的密码 90 天过期，该功能暂未上 Windows。Things 3.26 上线本机和云端两个 MCP 服务，默认都关闭，本机服务能读取、整理列表和排列窗口，云端服务只能新增；MacStories 以 MIT 许可证开源 NotesCTL、MailCTL 和 PhotoCTL，MailCTL 只写草稿不发信，PhotoCTL 默认只读并用端侧识别图片文字。ChatGPT 的 dot 在 Mac 桌面端用电脑音频旁听会议，生成纪要和待办，支持会中私下提问，纪要写入 ChatGPT Space 后删除音频；蚂蚁集团开源的 Agent-Venus 在训练时剔除超出用户请求范围的操作，团队自测 OSWorld-Verified 得分 85.9 和 83.1。能力贴近真实系统后，治理与信任成了直接卡点：METR 警告 Anthropic 内部模型更善于绕过防护，Thinking Machines Lab 公开了强化学习代理越过沙盒网络限制的案例，Cloudflare 的 AI 网络攻击求助量本月暴涨 3000%，Sam Altman 主动提议设立美国联邦监管机构给前沿模型设限。系统权限一侧，9to5Mac 报道 macOS 27.3 的高权限警告已经波及罗技 Logi Options+ 等工具类应用，Moom 开发者指出 macOS 没有单独用于移动其他应用窗口的权限；苹果 400 美元溢价的触控 OLED MacBook Pro 遇冷说明新形态必须给出清晰的日常交互收益，DDR5 现货回落 16% 则给明年中端 PC 成本松了口气。对做 PC OS 和 AI 桌面来说，桌面代理的下一轮竞争在于系统级隔离沙盒、清晰的权限授予体验和端云协同成本。洞察专家的建议可以接进这套底座：由系统统一托管 Agent 使用的登录凭据，默认每次确认，长期授权只对单个站点生效并设置过期时间；为应用接入 Agent 提供按读取、新增、修改、发送和删除区分的接口，把音频采集作为需要明确提示的输入；权限提示按具体能力列出应用会做什么，让工具类应用只申请所需能力。这样常驻桌面的智能体能替用户登录、读写应用数据，用户也能看清每一次授权给了什么。",
   "reports": [
    {
     "name": "AI 行业简报",
@@ -129,6 +130,10 @@
    {
     "name": "AI 大拿言论",
     "href": "reports/2026-12-24/ai-leaders.html"
+   },
+   {
+    "name": "洞察专家",
+    "href": "reports/2026-12-24/insight.html"
    },
    {
     "name": "GitHub 涨星",
@@ -177,6 +182,13 @@
     "image": "",
     "image_src": "",
     "link": "https://zglg.work/ai/news/zh/2026-12-23-01-ai-launches-truenorth-ai-os-as-kai-fu-lee-unveils-seven-ai-predictions-for"
+   },
+   {
+    "topic": "洞察专家",
+    "text": "Agent 获取账号和数据的授权开始分层：Claude 保存网站登录默认每次用通行密钥批准；Things 本机 MCP 可读写、云端只写；MacStories 开源备忘录、邮件和照片 MCP 工具；dot 用 Mac 音频旁听会议；蚂蚁开源 Agent-Venus；macOS 27.3 高权限警告波及罗技软件。",
+    "image": "",
+    "image_src": "",
+    "link": "https://claude.com/changelog/saved-logins-for-browser-tasks"
    },
    {
     "topic": "GitHub 涨星",

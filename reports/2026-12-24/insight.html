@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/wangcai-dog.png">
+<title>洞察专家 · 2026-12-24</title>
+<style>
+  :root{color-scheme:light;--ink:#1a1a1a;--muted:#5c5c5c;--line:#ece8e1;--bg:#f4f1ea;--bg-top:#fbf8f2;--soft:#f8f3ea;--card:#fffaf4;--shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 16px rgba(40,30,10,.05)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,#fbf8f2 0%,#f4f1ea 42%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+  a{color:#0b57d0} a:hover{color:#0842a0}
+  .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:28px 0 80px}
+  .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 18px}
+  .date{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  h1{margin:0 0 10px;font-size:clamp(26px,4.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+  .meta{margin:0 0 24px;color:var(--muted);font-size:14px}
+  article h2{margin:32px 0 10px;font-size:20px;padding-top:14px;border-top:1px solid var(--line)}
+  article h3{margin:24px 0 8px;font-size:17px}
+  article p,article li{color:#2c2c2c}
+  article ul,article ol{padding-left:1.4em} article li{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:14px;margin-top:-4px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="../../2026-12-24.html">← 返回当天详情</a><a href="../../index.html">全部日期</a></nav>
+    <header>
+      <p class="date">2026-12-24</p>
+      <h1>洞察专家 · 2026-12-24</h1>
+      <p class="meta">大桌面 AI 洞察 2026-12-24（周四）　原文照录，仅整理排版。</p>
+    </header>
+    <article>
+<p>今天的桌面 AI 动态集中在 Agent 代用户登录网站时的凭据托管、应用通过 MCP 向 Agent 开放数据和操作，以及 Agent 在用户授权范围内行事的训练和系统权限变化。Claude 推出保存网站登录功能，Claude 的浏览器可以用用户保存的账号密码代为登录，默认每次用通行密钥批准。待办应用 Things 3.26 同时提供本机和云端两个 MCP 服务，本机服务能读取和整理列表，云端服务只能新增。MacStories 开源 NotesCTL、MailCTL 和 PhotoCTL，为 Apple 备忘录、邮件和照片提供命令行和 MCP 服务。ChatGPT 的 dot 可以在 Mac 桌面端旁听会议，用电脑音频生成纪要和待办。蚂蚁集团开源 Agent-Venus 两个多模态 Agent 模型，训练目标包括只在用户请求范围内操作。9to5Mac 报道 macOS 27.3 的高权限警告影响到罗技键鼠设置软件等工具类应用。</p>
+<h3>1. Claude 推出保存网站登录，浏览器任务可以用用户保存的账号密码代为登录，默认每次用通行密钥批准</h3>
+<p>【事实】Anthropic 更新日志 12 月 18 日 20:51（GMT），即 12 月 19 日 04:51（北京时间）记录了保存登录功能；Claude 官方账号 12 月 22 日在 X 上发帖介绍，9to5Mac 12 月 22 日 12:07（太平洋时间），即 12 月 23 日 04:07（北京时间）报道该功能开始推送。用户在浏览器任务中登录网站时勾选 Save for next time，之后 Claude 的浏览器可以代为登录该网站，浏览器负责填入密码，密码框对 Claude 隐藏。每个网站只能保存一个登录。每个登录可选两种方式：默认的 Ask every time 要求每次登录都用通行密钥批准，密码额外用通行密钥解锁的密钥加密，Anthropic 不持有这把密钥；Always allow 允许 Claude 在多数情况下不经询问直接登录，此模式下加密密钥由 Anthropic 持有，Anthropic 可以打开密码。两种方式下 Anthropic 都能看到网站和用户名。保存的密码在最后一次保存后 90 天过期。使用云端浏览器时，密码在 Anthropic 服务器上运行的浏览器中填入。定时任务可以使用设为 Always allow 的登录，第一次需要用户为该任务批准，之后通常不再询问。很多银行和单点登录服务商的登录无法保存。该功能处于 Beta 阶段，在美国面向 Pro、Max 和 Ultra 方案逐步推送，可用于网页版、Mac 版（macOS 15 及以上）、iOS 版的 Claude 和 Claude Duet，暂不支持 Windows 版 Claude、Android 版和 Claude in Chrome。帮助文档写明，保存的登录可用于云端浏览器和 Mac 版 Claude 的内置浏览器。</p>
+<p>来源：<a href="https://claude.com/changelog/saved-logins-for-browser-tasks" target="_blank" rel="noopener noreferrer">https://claude.com/changelog/saved-logins-for-browser-tasks</a> ；<a href="https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you" target="_blank" rel="noopener noreferrer">https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you</a> ；<a href="https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/" target="_blank" rel="noopener noreferrer">https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/</a></p>
+<p>【推断】Agent 要替用户完成网页上的任务，登录是绕不开的一步，各家开始把凭据托管做成产品功能，并按站点区分每次确认和长期授权。大桌面如果让系统级 Agent 或第三方 Agent 代用户登录网站和应用，可以考虑由系统统一保管凭据，密码只填入目标页面、不进入对话，默认每次用本机生物识别或通行密钥确认，长期授权只对单个站点生效，并给保存的凭据设置过期时间；定时任务在用户离开后使用登录凭据，需要单独批准并允许随时收回。</p>
+<h3>2. Things 3.26 为 ChatGPT 和 Claude 提供本机和云端两个 MCP 服务，本机服务可读取和整理列表，云端服务只能新增</h3>
+<p>【事实】Cultured Code 博客 12 月 22 日宣布，Things 3.26 以公开 Beta 形式支持 Model Context Protocol（MCP），用户可以把 ChatGPT 或 Claude 等 AI 应用连接到 Things，所有 AI 连接默认关闭，需要用户手动开启并完成设置。Things 提供两个 MCP 服务。Mac 上的本机服务内置在 Things 中，可以创建带备注、清单、标签和日期的待办和完整项目，更新、安排和完成待办，读取和处理用户的各个列表（例如整理收件箱、重组项目），管理 Things 设置，还可以在屏幕上打开和排列 Things 窗口。Cultured Code 提醒，开启本机连接意味着把 Things 数据的完整访问权交给 AI 应用及其提供商，AI 在对话中取回的数据会成为聊天记录，保存在提供商的服务器上。云端服务运行在 Things Cloud，目前支持 ChatGPT、Claude 和 Grok，也允许 ChatGPT 的 dot 等 AI 助理在后台添加事项；云端服务目前只负责录入，AI 无法读取已有的 Things 数据，但在对话中创建的待办或项目可以随着对话继续修改。使用云端服务前，所有设备都要升级到 Things 3.26，连接后旧版本无法再同步。9to5Mac 12 月 22 日 8:00（太平洋时间），即 12 月 23 日 00:00（北京时间）也作了报道。</p>
+<p>来源：<a href="https://culturedcode.com/things/blog/" target="_blank" rel="noopener noreferrer">https://culturedcode.com/things/blog/</a> ；<a href="https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/" target="_blank" rel="noopener noreferrer">https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/</a></p>
+<p>【推断】同一个应用按连接位置划分 Agent 的权限，本机连接可以读写，云端连接只能写入，这是应用开发者在开放数据时控制暴露范围的一种做法。大桌面为系统应用和第三方应用设计 Agent 接入接口时，可以按读取、新增、修改、删除分别授权，并按调用来自本机还是云端区分默认可开放的范围；同时要让用户知道，Agent 读到的本地数据可能进入云端服务商的聊天记录。</p>
+<h3>3. MacStories 开源 NotesCTL、MailCTL 和 PhotoCTL，为 Apple 备忘录、邮件和照片提供命令行和 MCP 服务</h3>
+<p>【事实】MacStories 创始人 Federico Viticci 12 月 22 日 17:08（UTC），即 12 月 23 日 01:08（北京时间）发布文章，宣布以 MIT 许可证开源三个 Apple 应用的命令行工具和 MCP 服务：面向 Apple 备忘录的 NotesCTL、面向 Apple 邮件的 MailCTL 和面向 Apple 照片的 PhotoCTL，加上此前的 RemCTL（提醒事项）共四个。Viticci 写道，Apple 没有为备忘录提供官方 API，也没有官方的 MCP 或命令行接口供 Agent 使用。四个工具都通过一个经过公证的应用处理新版 macOS（包括 27.3）上的权限，都内置支持最新 MCP 规范和 Tailscale 集成的 MCP 服务，并附带给 Agent 用的技能。MailCTL 读取邮件数据库但不直接修改，所有改动都交给邮件应用执行，MCP 服务提供 40 个工具，一条 mailctl mcp install 命令即可接入 Mac 上找到的 Claude、Codex、Grok Build 等 AI 应用；MailCTL 按设计永远不会发送邮件，Agent 可以写草稿，由用户阅读后点击发送。PhotoCTL 基于 Apple 官方的 PhotoKit，默认只读，不能编辑、导入或删除照片，MCP 服务提供 18 个工具，可以把图片本身交给模型查看，并能用 Apple 设备端的 Vision 框架识别图片中的文字，每次最多 100 张。NotesCTL 和 MailCTL 已针对 macOS 27.3 完整测试，兼容新的完全磁盘访问授权流程和受保护文件夹，用户可以只选择各工具需要的文件夹。</p>
+<p>来源：<a href="https://www.macstories.net/stories/introducing-three-new-apple-clis-and-mcp-servers-notesctl-mailctl-and-photoctl/" target="_blank" rel="noopener noreferrer">https://www.macstories.net/stories/introducing-three-new-apple-clis-and-mcp-servers-notesctl-mailctl-and-photoctl/</a> ；<a href="https://github.com/viticci/notesctl" target="_blank" rel="noopener noreferrer">https://github.com/viticci/notesctl</a> ；<a href="https://github.com/viticci/mailctl" target="_blank" rel="noopener noreferrer">https://github.com/viticci/mailctl</a> ；<a href="https://github.com/viticci/photoctl" target="_blank" rel="noopener noreferrer">https://github.com/viticci/photoctl</a></p>
+<p>【推断】系统自带应用缺少面向 Agent 的接口时，第三方会用命令行加工具协议的方式补上，并且自己设计权限边界，例如邮件只生成草稿、照片默认只读。鸿蒙电脑的备忘录、邮件、文件管理和图库如果要让小艺和第三方 Agent 调用，可以考虑由系统提供官方的命令行或 MCP 接口，按应用划分只读、写入和发送等权限，把发送、删除这类不可逆动作留给用户确认，减少第三方通过读取应用数据库或模拟点击来接入带来的权限过大问题。</p>
+<h3>4. ChatGPT 的 dot 可以在 Mac 桌面端旁听会议，用电脑音频生成纪要和待办，并可在会中私下回答问题</h3>
+<p>【事实】OpenAI 的 ChatGPT 发布说明 12 月 22 日记录，在所有人同意的前提下，用户的 dot 可以旁听并转录会议，帮助处理待办事项。dot 使用电脑的音频，不会作为参会者加入会议。开会过程中，用户可以私下给 dot 发消息提问，例如确认是否约定把整套演示文稿发给客户；dot 也可以主动提出帮忙处理用户答应的事项，例如用户说周五前发送更新后的定价审计，dot 会主动起草供用户审阅。停止录音后，dot 给出会议纪要和待办清单，保存在 ChatGPT Space。该功能面向符合条件的 ChatGPT Business 和 Enterprise 用户，在 macOS 桌面应用中推送，Enterprise 需要工作区管理员先开启。Crypto Briefing 12 月 22 日 19:36（美国东部时间），即 12 月 23 日 08:36（北京时间）报道，此次更新还改进了 dot 的任务完成情况和活动视图。OpenAI 帮助文档说明，会议音频会从 Mac 和 OpenAI 服务器上传到 OpenAI 生成纪要，纪要生成后音频从 Mac 和 OpenAI 服务器删除，无法回放；会议页面默认只有本人可见，分享后对方能看到纪要，看不到转录文本；应用中的同意提醒只对本人可见，不会通知其他参会者，也不会替用户取得同意。</p>
+<p>来源：<a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noopener noreferrer">https://help.openai.com/en/articles/6825453-chatgpt-release-notes</a> ；<a href="https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt" target="_blank" rel="noopener noreferrer">https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt</a> ；<a href="https://cryptobriefing.com/openai-dots-meeting-notes-mac/" target="_blank" rel="noopener noreferrer">https://cryptobriefing.com/openai-dots-meeting-notes-mac/</a></p>
+<p>【推断】桌面 Agent 开始利用电脑的麦克风和系统音频获取会议这类进行中的上下文，并在会后直接衔接起草等后续任务。大桌面可以把系统音频和麦克风作为 Agent 的一类受控输入，在状态栏或菜单栏明确显示正在采集音频，把取得其他参会者同意作为开始前的步骤，并说明音频保存位置和删除时间；会后生成的待办可以直接进入任务空间，由用户确认后再执行。</p>
+<h3>5. 蚂蚁集团开源 Agent-Venus 两个多模态 Agent 模型，训练时剔除超出用户授权范围的操作</h3>
+<p>【事实】Hugging Face 记录显示，蚂蚁集团 inclusionAI 的 Agent-Venus-125BA6B 和 Agent-Venus-35BA3B 两个模型仓库创建于 12 月 22 日 08:24（UTC），即 12 月 22 日 16:24（北京时间）。模型说明写道，Agent-Venus 是一组面向工具、文件、浏览器和桌面应用操作的多模态混合专家（MoE）Agent 模型，训练目标是高效完成任务，同时遵守用户请求的范围。125BA6B 基于 Qwen3.8-Flash-Next，总参数 125B，激活参数 6B，许可证为 Qwen Community License 1.0；35BA3B 基于 Qwen4-35B-A3B，总参数 35B，激活参数 3B，许可证为 Apache 2.0。团队公布的 20 项能力基准中，125BA6B 在 17 项单独排名第一，并与 35BA3B 在 Skill-Use 上并列第一（76.3%）；桌面操作基准 OSWorld-Verified 上，125BA6B 得分 85.9，35BA3B 得分 83.1，对比模型中最高的 GLM-5.3-Flash 为 78.6；20 项平均分 125BA6B 为 68.2，35BA3B 为 64.3，对比模型中最高的 DeepSeek-V4.1-Flash-1017 为 64.7。10 项行为安全基准的平均分，125BA6B 为 85.6，35BA3B 为 81.6，对比模型中最高为 80.5。以上成绩均为团队自评。HOL 博客 12 月 23 日介绍，训练数据按用户给出的操作和资源范围筛选，用户未批准的调用及其后续步骤不用于训练，未经授权且影响受保护对象的操作会被删除。HOL 文中称两个模型均为 Apache 2.0，与 Hugging Face 上 125BA6B 的许可证标注不一致，本文以 Hugging Face 为准。</p>
+<p>来源：<a href="https://huggingface.co/inclusionAI/Agent-Venus-125BA6B" target="_blank" rel="noopener noreferrer">https://huggingface.co/inclusionAI/Agent-Venus-125BA6B</a> ；<a href="https://huggingface.co/inclusionAI/Agent-Venus-35BA3B" target="_blank" rel="noopener noreferrer">https://huggingface.co/inclusionAI/Agent-Venus-35BA3B</a> ；<a href="https://github.com/inclusionAI/Agent-Venus" target="_blank" rel="noopener noreferrer">https://github.com/inclusionAI/Agent-Venus</a> ；<a href="https://hol.org/blog/agent-venus-ant-group" target="_blank" rel="noopener noreferrer">https://hol.org/blog/agent-venus-ant-group</a></p>
+<p>【推断】Agent 的权限边界开始进入模型训练环节，模型被训练成在授权范围内完成任务，遇到范围不清的情况先询问用户。鸿蒙电脑的本地 AI 模型管理已经可以下载 Qwen 系列模型，后续如果引入面向 Agent 的本地模型，可以把是否遵守授权范围作为选型和评测的一项指标；系统层的权限检查仍然需要保留，模型自身的约束不能替代执行前的拦截。35B 总参数、3B 激活参数的规格，也适合评估在 PC 本地运行桌面操作 Agent 的可行性。</p>
+<h3>6. 9to5Mac 报道 macOS 27.3 高权限警告影响到罗技键鼠设置软件等工具类应用（新进展）</h3>
+<p>【事实】12 月 16 日日报写到，macOS 27.3 允许用户把部分 AI Agent 和自动化工具限制为只能控制选定的应用，并按应用设置 Ask First 或 At Any Time。新进展：9to5Mac 12 月 23 日 11:05（太平洋时间），即 12 月 24 日 03:05（北京时间）报道，罗技在支持文档中说明，用户在 macOS 27.3 上设置或更新 Logi Options+ 时可能看到警告「Your Mac will not be able to protect your data from &#x27;Logi Options+.app&#x27;.」。罗技称其软件不会访问照片、邮件、信息和浏览记录，使用该权限是为了执行键盘快捷键、判断当前活动的应用以切换自定义配置；不授予 System &amp; App Protection Override 时，罗技鼠标和键盘的基本功能仍可使用，自定义按键、手势、平滑滚动和按应用设置依赖扩展权限。罗技表示已向 Apple 反馈，希望用户在自定义设备时不必授予超出需要的访问权限。窗口管理工具 Moom 的开发者 Many Tricks 指出，macOS 没有单独用于移动和调整其他应用窗口的权限。9to5Mac 认为，这是 Apple 在 AI Agent 时代让 Mac 用户更清楚高权限软件能访问什么的一个连带影响。Apple 支持文档写明，授予 System &amp; App Protection Override 并绕过系统保护后，应用可以完全控制 Mac 和应用，访问所有数据，看到包括后台在内的每个窗口和应用，并捕获每一次按键。</p>
+<p>来源：<a href="https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/" target="_blank" rel="noopener noreferrer">https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/</a> ；<a href="https://support.apple.com/en-us/149699" target="_blank" rel="noopener noreferrer">https://support.apple.com/en-us/149699</a> ；<a href="https://developer.apple.com/news/?id=oqng0zjk" target="_blank" rel="noopener noreferrer">https://developer.apple.com/news/?id=oqng0zjk</a></p>
+<p>【推断】为约束 AI Agent 设计的高权限提示，同样落在键鼠设置、窗口管理这类长期依赖跨应用控制的工具上，用户看到的警告强度可能超过这类工具的实际用途。大桌面设计 Agent 权限提示时，可以按能力拆分授权项，例如把模拟快捷键、读取当前活动应用、移动窗口与读取文件、记录按键分开，让工具类应用只申请所需能力；提示文案可以列出应用实际会用到的能力，避免用户因为警告过于笼统而直接全部允许或全部拒绝。</p>
+<h3>今天最值得大桌面关注的一点</h3>
+<p>Agent 获取用户数据和账号的方式正在分层，系统需要为每一层给出清楚的授权粒度。账号方面，Claude 把网站登录保存下来供浏览器任务使用，默认每次用通行密钥批准，长期授权只对单个站点生效，凭据 90 天过期。数据方面，Things 按本机和云端连接区分读写和只写，MacStories 的开源工具让邮件 Agent 只写草稿、照片默认只读，说明应用开发者在主动限制 Agent 能做的事。会议方面，ChatGPT 的 dot 用 Mac 的音频旁听会议，把会中上下文转成纪要和待办。模型方面，蚂蚁 Agent-Venus 把遵守用户请求范围写进训练目标。系统权限方面，macOS 27.3 的高权限警告已经影响到罗技键鼠软件这类工具，提示按能力拆分授权的必要性。大桌面可以考虑由系统统一托管 Agent 使用的登录凭据，为应用接入 Agent 提供按读取、新增、修改、发送和删除区分的接口，把音频采集作为需要明确提示的输入，并让权限提示按具体能力列出应用会做什么。</p>
+    </article>
+    <footer><a href="../../2026-12-24.html">返回 2026-12-24 详情</a> · <a href="../../index.html">全部日期</a></footer>
+  </div>
+</body>
+</html>
