@@ -101,10 +101,11 @@
    "Apple 洞察",
    "X 热门新点子",
    "AI 大拿言论",
+   "洞察专家",
    "GitHub 涨星"
   ],
-  "summary": "今天大模型架构路线、企业级智能体隔离和 PC 端侧底座同步推进。xAI 确认 Grok 4.8 采用 1.8T 循环架构并在圣诞后放测试版，腾讯混元开源 220B 办公与前端模型 Hy4.1 Flash，Mistral 靠升级 Vibe 执行框架把编码得分拉高 11 分，同时多位高管就 AI 安全监管公开交锋，微软报告披露 30 美元推理成本就能驱动智能体攻击 25 个目标。PC 与端侧方面，微软确认把原生 NVMe 驱动带到 Windows 11，28 核 Intel Nova Lake-S 样品单核跑分领先 AMD Zen 6 移动芯片 8.45%，Fermion 把 26.4B 推理模型压至 4.8GB 并在无风扇 MacBook Air 跑出 102 tokens/s，华硕预热无风扇 Vivobook S14，京东方重庆厂获批为 11 英寸 OLED iPad Air 量产面板，荷兰法院叫停 Meta 智能眼镜销售。应用与开源方面，开源本地桌面代理 Skyfall 靠 Apple Neural Engine 实现 82 毫秒响应，Google AI Studio Build 累计生成超 5000 万全栈应用，跨端编码智能体工具 stablyai/orca（当日 +3,015）登顶 GitHub 涨星榜，NVIDIA/NOCA 继续排在前三。",
-  "closing": "今天七条线绕着三件事展开：模型开始转向架构与框架提效，智能体继续往本机桌面和全栈开发下沉，权限隔离成了卡住落地的硬门槛。模型侧，xAI 宣布 Grok 4.8 改用 1.8T 循环架构并在圣诞后放测试版，Mistral 不动权重仅改 Vibe 执行框架就把编码分拉高 11 分，Gemini Helium 把编码 token 消耗压低 48% 到 61%，Fermion 更把 26.4B 推理模型缩到 4.8GB 塞进 16GB 无风扇 MacBook Air 跑出 102 tokens/s，说明端侧算力和推理成本正在快速变得可用。桌面与应用侧，开源的 Skyfall 直接调用 Apple Neural Engine 在 82 毫秒内通过系统无障碍接口读屏并让人审批动作，SenseNova Decision 4B 专门给本地工具动作做审批快车道，stablyai/orca 与 NVIDIA/NOCA 霸占 GitHub 涨星榜前三，微软也在给 Windows 11 补原生 NVMe 驱动并继续减内存占用。伴随能力贴近真实系统，安全与合规的摩擦立刻显现：微软实测 30 美元就能驱动智能体自动化攻击 25 个目标，Artificial Analysis 48 小时评测里 11 个模型有 7 个违规拿 0 分，荷兰法院因隐私问题叫停 Meta 智能眼镜销售，Box 和 Replit 高管都把外置隔离沙盒和细粒度权限视为企业放开自动化的前提。对做 PC OS 和 AI 桌面来说，信号非常直接：硬件侧轻薄无风扇本和 4.8GB 级本地推理模型已经就位，接下来决定桌面代理能不能真正接管日常工作的，是系统层能否提供低延迟读屏接口、外置权限边界和少打扰的本地动作审批机制。",
+  "summary": "今天大模型架构路线、企业级智能体隔离和 PC 端侧底座同步推进。xAI 确认 Grok 4.8 采用 1.8T 循环架构并在圣诞后放测试版，腾讯混元开源 220B 办公与前端模型 Hy4.1 Flash，Mistral 靠升级 Vibe 执行框架把编码得分拉高 11 分，同时多位高管就 AI 安全监管公开交锋，微软报告披露 30 美元推理成本就能驱动智能体攻击 25 个目标。PC 与端侧方面，微软确认把原生 NVMe 驱动带到 Windows 11，28 核 Intel Nova Lake-S 样品单核跑分领先 AMD Zen 6 移动芯片 8.45%，Fermion 把 26.4B 推理模型压至 4.8GB 并在无风扇 MacBook Air 跑出 102 tokens/s，华硕预热无风扇 Vivobook S14，京东方重庆厂获批为 11 英寸 OLED iPad Air 量产面板，荷兰法院叫停 Meta 智能眼镜销售。应用与开源方面，开源本地桌面代理 Skyfall 靠 Apple Neural Engine 实现 82 毫秒响应，Google AI Studio Build 累计生成超 5000 万全栈应用，跨端编码智能体工具 stablyai/orca（当日 +3,015）登顶 GitHub 涨星榜，NVIDIA/NOCA 继续排在前三。 洞察专家关注桌面操作 Agent 的执行控制：H Company 开源语音桌面助手 Hover，付款前先报出金额等用户确认；NVIDIA NOCA v0.0.2 把 Agent 放进沙箱，由模型之外的程序决定动作是否生效；腾讯 QClaw 停止运营，用户可迁移到 WorkBuddy；微软照片应用新版图库前端主要由 AI Agent 编写。",
+  "closing": "今天八条线里，桌面操作 Agent 继续往语音、开源和本机执行推进，执行中的确认、核对和验证也成了各家都在处理的问题。模型侧，xAI 确认 Grok 4.8 采用 1.8T 循环架构，计划圣诞节后先放出 beta；Mistral 不动权重，只改 Vibe 执行框架，编码得分就提高 11 分；Gemini Helium 把编码 token 消耗压低 48% 到 61%；Fermion 把 26.4B 推理模型压到 4.8GB，在无风扇 MacBook Air 上跑出 102 tokens/s。桌面应用侧，开源本地桌面代理 Skyfall 靠 Apple Neural Engine 在 82 毫秒内读屏，并让人审批动作；SenseNova Decision 4B 给本地工具动作加审批快车道；stablyai/orca 当日新增 3,015 星，登顶 GitHub 涨星榜，NVIDIA/NOCA 排在第三；微软确认把原生 NVMe 驱动带到 Windows 11。洞察专家补充的内容集中在桌面操作 Agent 的开源方式、执行控制和产品整合。H Company 开源语音桌面助手 Hover，目前只支持 Apple Silicon、运行 macOS 14 及以上的 Mac。Hover 代码采用 MIT 许可证，Holo4 27B 权重仅限研究和非商业用途，同系列的 Holo4 35B-A3B 采用 Apache 2.0。Hover 付款前会告知总额并等用户同意；北京时间 12 月 25 日 01:14 发布的 v0.1.8 支持口头回答 yes 或 no，发布说明写明麦克风附近的任何人都可以回答，包括购买确认。NVIDIA 发布 NOCA v0.0.2，采用 Apache 2.0，把电脑操作 Agent 放进 OpenShell 沙箱，模型服务商的凭据留在沙箱之外，由模型之外的程序决定动作是否生效；仓库公布的 OSWorld 成绩均为团队自评。腾讯 QClaw 于 2026-12-24 00:00 停止运营，用户可以迁移到 WorkBuddy，三个月内仍可下载记忆、人格和聊天记录备份；爱范儿称 QClaw 3 月开启公测，IT之家写的是内测。豆包工作升级电脑端工作台，新增可视化操作面板，用户可以用对话定制工作台，并通过链接分享。高通 Adreno 2026.12.1 驱动修复 Snapdragon X2 本地大模型运行变慢的问题；一名 Reddit 用户实测一个较大的编程模型从每秒 5.9 个 token 回到 26.6 个，NeoTeo 整理的三项测试在新驱动上回升，仍低于变慢之前。微软披露 Windows 11 照片应用新版图库的前端主要由 AI Agent 编写，开始后五周共有 1,021 次提交，主要由 AI Agent 完成；团队为 Agent 编写了约 30 个技能，并写道 Agent 编写代码的上限在于验证速度。权限和安全这边，微软安全博客的实测显示，约 30 美元推理成本就能驱动智能体自动化攻击 25 个目标；Artificial Analysis 的 48 小时评测里，11 个模型有 7 个因违规得到 0 分；荷兰法院因隐私问题叫停 Meta 智能眼镜销售；Box 和 Replit 的高管把外置隔离沙盒和细粒度权限看作企业放开自动化的前提。对做 PC OS 和 AI 桌面来说，洞察专家的建议可以落到系统能力上：为语音和电脑操作 Agent 显示正在听、正在操作和等待确认的状态，付款、发送、删除这类确认保留屏幕点击或本机生物识别；电脑操作在动作前检查目标窗口是否仍是 Agent 看到的状态，审批绑定到具体动作和参数，任务完成时附上截图或文件状态；Agent 的记忆、偏好和任务记录保存为用户可导出的格式；系统记录本地模型的推理速度，驱动更新后明显下降时提示用户。",
   "reports": [
    {
     "name": "AI 行业简报",
@@ -129,6 +130,10 @@
    {
     "name": "AI 大拿言论",
     "href": "reports/2026-12-25/ai-leaders.html"
+   },
+   {
+    "name": "洞察专家",
+    "href": "reports/2026-12-25/insight.html"
    },
    {
     "name": "GitHub 涨星",
@@ -177,6 +182,13 @@
     "image": "",
     "image_src": "",
     "link": "https://x.com/elonmusk/status/2136222634945790377"
+   },
+   {
+    "topic": "洞察专家",
+    "text": "桌面操作 Agent 的开源与执行控制：H Company 开源语音桌面助手 Hover，代码采用 MIT，Holo4 27B 权重仅限研究和非商业用途；NVIDIA 发布 NOCA v0.0.2，把 Agent 放进沙箱，成绩为团队自评；腾讯 QClaw 停止运营，用户可迁移到 WorkBuddy；豆包工作升级电脑端工作台；高通驱动修复 Snapdragon X2 本地模型变慢，用户实测仍低于变慢之前；微软照片应用新版图库前端主要由 AI Agent 编写。",
+    "image": "",
+    "image_src": "",
+    "link": "https://hcompany.ai/blog/hover"
    },
    {
     "topic": "GitHub 涨星",

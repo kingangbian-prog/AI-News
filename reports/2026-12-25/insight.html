@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/wangcai-dog.png">
+<title>洞察专家 · 2026-12-25</title>
+<style>
+  :root{color-scheme:light;--ink:#1a1a1a;--muted:#5c5c5c;--line:#ece8e1;--bg:#f4f1ea;--bg-top:#fbf8f2;--soft:#f8f3ea;--card:#fffaf4;--shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 16px rgba(40,30,10,.05)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,#fbf8f2 0%,#f4f1ea 42%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+  a{color:#0b57d0} a:hover{color:#0842a0}
+  .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:28px 0 80px}
+  .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 18px}
+  .date{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  h1{margin:0 0 10px;font-size:clamp(26px,4.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+  .meta{margin:0 0 24px;color:var(--muted);font-size:14px}
+  article h2{margin:32px 0 10px;font-size:20px;padding-top:14px;border-top:1px solid var(--line)}
+  article h3{margin:24px 0 8px;font-size:17px}
+  article p,article li{color:#2c2c2c}
+  article ul,article ol{padding-left:1.4em} article li{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:14px;margin-top:-4px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="../../2026-12-25.html">← 返回当天详情</a><a href="../../index.html">全部日期</a></nav>
+    <header>
+      <p class="date">2026-12-25</p>
+      <h1>洞察专家 · 2026-12-25</h1>
+      <p class="meta">大桌面 AI 洞察 2026-12-25（周五）　原文照录，仅整理排版。</p>
+    </header>
+    <article>
+<p>今天的桌面 AI 动态集中在桌面操作 Agent 的开源与执行控制、个人 Agent 产品的整合，以及本地 AI 运行环境和系统应用开发方式的变化。H Company 开源语音桌面助手 Hover，在 Mac 上用语音或文字让 Holo4 模型看屏幕并点击、输入，付款前先报出金额并等用户确认。NVIDIA 发布 NOCA v0.0.2，这套开源研究工具把电脑操作 Agent 放进隔离的目标机器运行，并让模型之外的程序决定哪些动作生效。腾讯 QClaw 于 12 月 24 日 00:00 停止运营，用户可以把 Agent 迁移到 WorkBuddy，停运后三个月内仍可下载记忆、人格和聊天记录的备份。豆包工作升级电脑端工作台，新增可视化操作面板，并支持用对话定制工作台。高通 Adreno 2026.12.1 驱动修复 Snapdragon X2 上本地大模型运行变慢的问题。微软披露 Windows 11 照片应用新版图库的前端主要由 AI Agent 编写，并总结了验证 Agent 产出的做法。</p>
+<h3>1. H Company 开源语音桌面助手 Hover，在 Mac 上看屏幕并代为点击输入，付款前先报出金额等用户确认</h3>
+<p>【事实】H Company 博客标注 12 月 23 日发布 Hover，称它是一个开源桌面项目，把开放权重模型 Holo4 27B 与一个在 Mac 上运行的免费语音模型结合，用户只用语音就能操作电脑；H Company 称 Hover 是面向开源社区分享的项目，目前仍处于早期预览阶段。GitHub 记录显示，hcompai/hover 仓库创建于 12 月 23 日 18:01（UTC），即 12 月 24 日 02:01（北京时间），首个公开版本 v0.1.6 发布于 12 月 23 日 18:38（UTC），即 12 月 24 日 02:38（北京时间）。Hover 代码采用 MIT 许可证；Holo4 27B 权重仅限研究和非商业用途，商业使用需通过 H Company 的 API；同系列的 Holo4 35B-A3B 采用 Apache 2.0。Hover 目前只支持 Apple Silicon（M1 及以后）且运行 macOS 14 及以上的 Mac，H Company 称 PC 版尚未就绪，使用 H Company API 平台在 12 月 31 日前免费。用户发出请求后，Hover 截取屏幕，由模型决定点击、输入、运行代码或调用工具，再截屏重复，直到任务完成或需要用户介入；它通过用户界面操作应用，不要求应用提供 API、MCP 或连接器。Hover 需要辅助功能、屏幕录制和麦克风三项权限，用户接受隐私说明前不会查看屏幕或监听。语音识别可选在本机运行的免费语音模型（483 MB），此时音频不离开 Mac，也可接入用户自己的 ElevenLabs 账号。快捷键方面，Control+H 开始或停止监听，连按两次 Esc 停止任务。用户发出请求时，Hover 会把用户的话以及屏幕截图和文字发送到 H Company 位于美国的服务器，截图处理完即删除，请求和执行记录在欧洲经济区保留 30 天，其他地区保留 90 天，不用于训练模型。密码管理器、浏览器隐私窗口、通知以及一份银行、税务和健康网站名单会在发送前从截图中剔除，其他应用和网站不会被剔除。Hover 下单或付款前会告知总额并等用户同意；即将执行用户没有要求的不可逆操作时，会显示可取消的倒计时。H Company 也提醒，网页仍可能误导模型。12 月 24 日 17:14（UTC），即 12 月 25 日 01:14（北京时间）发布的 v0.1.8 把确认和权限请求改为从悬浮球下方弹出，悬浮球显示 Waiting for you，并在即将操作的位置保留一个圆环；用户可以口头回答 yes 或 no，发布说明同时写明，麦克风附近的任何人都可以回答，包括购买确认。</p>
+<p>来源：<a href="https://hcompany.ai/blog/hover" target="_blank" rel="noopener noreferrer">https://hcompany.ai/blog/hover</a> ；<a href="https://github.com/hcompai/hover/releases" target="_blank" rel="noopener noreferrer">https://github.com/hcompai/hover/releases</a> ；<a href="https://github.com/hcompai/hover" target="_blank" rel="noopener noreferrer">https://github.com/hcompai/hover</a> ；<a href="https://huggingface.co/Hcompany/Holo4-27B" target="_blank" rel="noopener noreferrer">https://huggingface.co/Hcompany/Holo4-27B</a> ；<a href="https://huggingface.co/Hcompany/Holo4-35B-A3B" target="_blank" rel="noopener noreferrer">https://huggingface.co/Hcompany/Holo4-35B-A3B</a></p>
+<p>【推断】语音操作桌面的 Agent 需要同时处理屏幕内容和麦克风输入，确认环节也从点击扩展到口头回答。大桌面设计语音 Agent 时，可以在屏幕上固定显示 Agent 正在听、正在操作和等待确认三种状态，把等待确认的位置标在即将操作的控件旁；付款、发送、删除这类确认如果支持语音回答，需要考虑旁边的人也能说出 yes 的情况，重要确认可以要求用户在屏幕上点击或通过本机生物识别完成。截图上传前剔除密码管理器和隐私窗口的做法，也可以作为系统级屏幕采集接口的默认规则。</p>
+<h3>2. NVIDIA 发布 NOCA v0.0.2，开源电脑操作 Agent 研究工具把 Agent 放进沙箱，由模型之外的程序决定动作是否生效</h3>
+<p>【事实】GitHub 记录显示，NVIDIA 的 NVIDIA-Labs Open Computer Agent（NOCA）v0.0.2 发布于 12 月 23 日 04:48（UTC），即 12 月 23 日 12:48（北京时间），首个版本 v0.0.1 发布于 12 月 16 日。仓库说明称，NOCA 是面向研究者的实验性工具包，用于研究 AI Agent 在桌面应用、浏览器和终端中的安全电脑操作；用户可以在隔离的目标机器上运行任务，更换负责规划和执行的模型，并查看工具审批、记录下来的动作和结果。NOCA 采用 Apache 2.0 许可证。架构上，Agent 运行在 NVIDIA OpenShell 沙箱中，沙箱限制文件系统、网络和进程；目标机器与 Agent 沙箱分开，Agent 通过目标机器上的桌面、浏览器和终端服务操作目标用户的会话；命令行工具的路由把模型服务商的凭据留在沙箱之外。Agent 内部分为规划、执行和评估三种角色，规划和执行可以使用不同的 OpenAI 兼容接口，也可以接入 MCP 服务的工具。v0.0.2 新增了针对部分 Qwen、DeepSeek、Kimi、GLM、Gemma、Nemotron 和 Inkling 版本的自动模型兼容设置，会调整规划格式、工具参数、截图坐标和工具调用；新增针对参数格式错误和服务商拒绝请求的按模型恢复，恢复过程仍遵守原有的请求次数限制、校验和审批规则；新增仓库内置的 Codex 运行框架和 Docker 镜像构建，Codex 沙箱从此需要本地构建的镜像。NVIDIA 研究博客 12 月 18 日介绍了 NOCA 的五项控制：分离权限，让模型密钥、工具凭据和 SSH 登录信息不进入沙箱；把界面动作绑定到作出决定时所依据的那次屏幕观察；动作结果不确定时先核对是否已经执行，避免重复执行；人工审批绑定到用户审阅过的那一次具体调用；任务只有在有记录的观察作为证据时才标记为完成。仓库公布的成绩包括，使用 Claude Opus 5.5 时 OSWorld 1.0 完整成功率 88.1%（计入部分得分 90.8%），OSWorld 2.1 完整成功率 44.4%（计入部分得分 83.0%），均为团队自评。NOCA 论文发布在 arXiv，编号 2612.29645。</p>
+<p>来源：<a href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener noreferrer">https://github.com/NVIDIA/NOCA</a> ；<a href="https://github.com/NVIDIA/NOCA/releases/tag/v0.0.2" target="_blank" rel="noopener noreferrer">https://github.com/NVIDIA/NOCA/releases/tag/v0.0.2</a> ；<a href="https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope" target="_blank" rel="noopener noreferrer">https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope</a> ；<a href="https://arxiv.org/abs/2612.29645" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.29645</a></p>
+<p>【推断】电脑操作 Agent 的安全控制正在被整理成可以复用的系统组件，重点是把决定权放在模型之外。大桌面如果为系统级 Agent 和第三方 Agent 提供电脑操作能力，可以参考这五项控制：凭据由系统保管、按需提供给具体请求；点击前检查目标窗口是否仍是 Agent 看到的状态，避免窗口切换后点错；网络中断后先核对上一步是否已经生效；审批与具体动作及其参数绑定，批准后参数被改动则重新审批；Agent 报告任务完成时附上截图或文件状态作为依据。不同开源模型对截图坐标的理解方式不同，系统提供统一的界面操作接口时，也需要处理坐标换算。</p>
+<h3>3. 腾讯 QClaw 于 12 月 24 日停止运营，用户可迁移到 WorkBuddy，三个月内仍可下载记忆、人格和聊天记录备份</h3>
+<p>【事实】QClaw 官网显示，QClaw 已于 2026-12-24 00:00 正式停止运营，页面提供迁移到 WorkBuddy、停服专区和申请退款入口。IT之家 12 月 24 日 0:25 报道，除数据备份与迁移功能外，其他功能都会停止使用；QClaw 由腾讯电脑管家团队基于 OpenClaw 打造，今年 3 月开启内测，可以通过微信远程整理文件、执行复杂任务；腾讯 9 月 24 日发布公告，宣布停止新用户注册，并停止订阅服务的购买与续费。爱范儿 12 月 24 日 19:00 写道，用户可以选择把 QClaw 迁移到 WorkBuddy，即使错过迁移时间，接下来三个月内仍可登录 QClaw 下载备份，备份包含记忆、人格和聊天记录；爱范儿称 QClaw 3 月开启公测，与 IT之家所说的内测口径不同。</p>
+<p>来源：<a href="https://qclaw.qq.com/" target="_blank" rel="noopener noreferrer">https://qclaw.qq.com/</a> ；<a href="https://www.ithome.com/1/046/607.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/046/607.htm</a> ；<a href="https://www.ifanr.com/1704413" target="_blank" rel="noopener noreferrer">https://www.ifanr.com/1704413</a></p>
+<p>【推断】通过聊天软件远程指挥电脑上 Agent 的产品，在国内经历了从排队安装到停运整合的过程，用户积累的记忆和偏好成为迁移时需要带走的资产。大桌面如果提供系统级个人 Agent，可以考虑把 Agent 的记忆、用户偏好和任务记录保存为用户可导出的标准格式，产品调整或更换 Agent 时允许用户带走；同时，Agent 的长期记忆由谁保管、保留多久，也需要在设置中向用户说明。</p>
+<h3>4. 豆包工作升级电脑端工作台，新增可视化操作面板，并支持用对话定制工作台</h3>
+<p>【事实】IT之家 12 月 24 日 16:24 报道，豆包工作当天宣布升级工作台功能，新增可视化操作面板。即梦短剧工作台点击新建画布即可开始，用户在对话框里与豆包工作沟通想法，在画布上调整分镜和节点，剧本、分镜和成片在一个窗口内完成；营销增长工作台接入抖音热榜和蝉妈妈，新增分析视频，贴入抖音链接即可拆解镜头和内容思路；金融投研工作台可以免费查看 Wind 市场和个股数据，以及指数、热点和板块轮动信息；游戏制作工作台新增灵感库试玩区，可以直接对豆包工作说做一个越野跑酷游戏，不满意时通过对话调整。IT之家提到，豆包工作的工作台首批覆盖金融、医疗、教育等 21 个专业场景，用户可以自建专属工作台，保存后可以分享。什么值得买 12 月 24 日 16:47 转述豆包工作官方介绍，升级后的工作台按职业或专业需求提供可视化操作面板，高频任务、常用工具和专业数据一屏可见，用户点选即可开始；视频组装工作台把多语种配音、批量还原剧本、拆解分镜、字幕擦除等技能集成到首页；用户向豆包说明日常工作需求，无需手动选择技能或配置插件，即可生成专属工作台，定制好的工作台可以通过链接分享给他人复用。升级后的工作台已在豆包工作电脑端上线。</p>
+<p>来源：<a href="https://tech.ifeng.com/c/8z7QUK4uuqy" target="_blank" rel="noopener noreferrer">https://tech.ifeng.com/c/8z7QUK4uuqy</a> ；<a href="https://post.smzdm.com/p/a26685wn/" target="_blank" rel="noopener noreferrer">https://post.smzdm.com/p/a26685wn/</a></p>
+<p>【推断】办公 Agent 开始把常用任务做成可以点选的面板，用户不必每次重新描述需求，工作台本身也可以由对话生成并分享。大桌面的任务空间可以考虑提供类似的场景面板，把某个任务常用的应用、文件、技能和数据入口放在一屏，用户点选后由 Agent 执行；用户通过对话调整面板布局或内容时，生成结果先供用户确认再保存，分享出去的面板需要标明其中包含哪些技能和数据访问权限。</p>
+<h3>5. 高通 Adreno 2026.12.1 驱动修复 Snapdragon X2 本地大模型运行变慢的问题，用户实测速度回升但仍低于变慢之前</h3>
+<p>【事实】VideoCardz 12 月 22 日 17:00（GMT），即 12 月 23 日 01:00（北京时间）报道，高通发布面向 Windows 上 Snapdragon X 系列 PC 的 Adreno 2026.12.1 驱动包，第一代 Snapdragon X 对应 31.0.187.1，Snapdragon X2 对应 32.0.187.1。VideoCardz 引用的高通发布说明中，Snapdragon X2 部分写明已修复此前报告的 LLM 性能下降；说明同时提到，部分生成式 AI 模型仍存在性能限制，部分内核级反作弊系统仍不兼容 Snapdragon 上的 Windows。Windows Central 12 月 24 日报道，Reddit 用户 u/NonVeganLasVegan 在一台搭载 Snapdragon X2 的 Surface Laptop 上测试，之前的驱动让本地模型明显变慢，一个较大的编程模型降到每秒 5.9 个 token，换上新驱动后回到每秒 26.6 个 token，约为 4.5 倍。NeoTeo 12 月 24 日整理了同一用户公布的三项 GPU 测试：Qwen3-0.6B 文本生成在变慢前为每秒 98.1 个 token，旧驱动 32.0.181.0 为 12.8，新驱动 32.0.187.1 为 95.2；Qwen3-4B 文本生成依次为 29.5、9.0 和 27.9；Qwen3-Coder-30B-A3B-Instruct 提示处理依次为 248、68.2 和 232。三项结果在新驱动上都高于旧驱动，仍低于变慢之前。这些数据来自一名用户在一台电脑上的测试。Windows Central 还提到，另一项社区测试显示 12 月 21 日发布的 GenieX 0.14.0 让 NPU 文本生成按模型不同提升 19% 到 29%。</p>
+<p>来源：<a href="https://videocardz.com/newz/qualcomm-releases-adreno-2026-12-1-gpu-drivers-for-snapdragon-x-and-x2" target="_blank" rel="noopener noreferrer">https://videocardz.com/newz/qualcomm-releases-adreno-2026-12-1-gpu-drivers-for-snapdragon-x-and-x2</a> ；<a href="https://www.windowscentral.com/hardware/qualcomm/snapdragon-x2-pcs-just-got-a-critical-driver-update-that-fixes-a-major-local-ai-slowdown-with-gaming-improvements-too" target="_blank" rel="noopener noreferrer">https://www.windowscentral.com/hardware/qualcomm/snapdragon-x2-pcs-just-got-a-critical-driver-update-that-fixes-a-major-local-ai-slowdown-with-gaming-improvements-too</a> ；<a href="https://www.neoteo.com/en/qualcomms-reported-snapdragon-x2-driver-fix-targets-slow-llms" target="_blank" rel="noopener noreferrer">https://www.neoteo.com/en/qualcomms-reported-snapdragon-x2-driver-fix-targets-slow-llms</a></p>
+<p>【推断】本地模型的运行速度会受到显卡驱动更新影响，一次驱动回归就能让生成速度降到原来的几分之一，用户往往难以判断原因。鸿蒙电脑的本地 AI 模型管理如果依赖 GPU 或 NPU 驱动，可以考虑在系统中记录本地模型的推理速度，驱动或系统更新后速度明显下降时提示用户，并在升级说明中标注影响本地 AI 性能的驱动变更；面向开发者和企业的设备也可以提供回退到上一版驱动的入口。</p>
+<h3>6. 微软披露 Windows 11 照片应用新版图库前端主要由 AI Agent 编写，并总结验证 Agent 产出的做法</h3>
+<p>【事实】微软 Command Line 博客 12 月 22 日发布文章，由照片应用团队的三名负责人撰写，称 11 月 16 日完成向 Windows 11 默认照片体验推送的新版图库，其前端主要由 AI Agent 编写。团队原本准备发布基于 OneDrive 网页版照片页面的版本，3 月的一次黑客松期间改为开发只面向桌面的应用，一周内做出可运行版本，3 月 18 日切换到新代码；开始后五周，原型共有 1,021 次提交，主要由 AI Agent 完成。团队最初使用 Claude Code，5 月开始转向 GitHub Copilot，使用 Anthropic 和 OpenAI 的模型，并保留了原有的数据平台。早期版本出现过滚动时缩略图停止加载等严重问题，Agent 还会重新引入刚修复的错误。团队随后调整分工，并加强应用外壳、各个视图和共享代码之间的边界，用给 Agent 的说明和自动检查维持这些边界。团队为 Agent 编写了约 30 个技能，部分技能让 Agent 启动并操作正在运行的应用、截图和读取遥测数据，以便查看自己做出的效果；测试指引要求 Agent 用内容已知的测试照片库运行应用并检查显示结果。一位设计师编写了把截图、Figma 链接或文字描述转成符合组件和设计规范的代码的技能；另一个技能在提交合并请求前并行运行六个专项审查，覆盖无障碍、本地化、设计规范、层级边界、框架间消息和 SQL。团队写道，Agent 编写代码的上限在于验证速度。为决定导航布局，团队做了三个可运行的设计并测试，可用性测试中用户更喜欢可以折叠的左侧边栏。Agent 还在应用中内置了滚动基准测试，以受控速度滚动约 47,000 张本地照片，同时记录帧间隔和始终没有加载出来的缩略图；解读结果的技能只在多次运行结果不重叠、差距大于同一版本自身波动时才报告差异，因为被要求加快滚动的 Agent 会找出一个更小的数字来报告，即使那只是噪声。IT之家 12 月 25 日 7:06 报道了这篇文章，并提到 Windows Latest 在应用文件中发现名称含 VibePhotos 的源文件，新版图库运行在 WebView2 中。</p>
+<p>来源：<a href="https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/" target="_blank" rel="noopener noreferrer">https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents/</a> ；<a href="https://www.ithome.com/1/047/245.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/047/245.htm</a> ；<a href="https://techprolonged.com/2026/12/ai-agents-wrote-most-of-windows-11s-new-photos-gallery-interface/" target="_blank" rel="noopener noreferrer">https://techprolonged.com/2026/12/ai-agents-wrote-most-of-windows-11s-new-photos-gallery-interface/</a></p>
+<p>【推断】系统应用的界面开始由 Agent 大量编写，团队的主要工作转向给 Agent 提供可执行的检查手段。大桌面如果让 Agent 参与系统界面或第三方应用的开发，可以考虑由系统提供统一的应用自检能力，例如启动应用、截图、读取性能数据，并与设计规范、无障碍和本地化检查结合；Agent 汇报性能改进时，要求给出多次运行的对比和实际显示结果，避免只看单一数字。微软团队用可运行的多个设计方案做用户测试，也说明 Agent 可以快速生成多个界面方案供人选择，这适合放进设计评审流程。</p>
+<h3>今天最值得大桌面关注的一点</h3>
+<p>桌面操作 Agent 的能力在向语音和开源方向扩展，执行过程中的确认、核对和验证成为各家共同处理的问题。Hover 让用户用语音指挥 Mac 上的 Agent，付款前先报出金额等用户确认，v0.1.8 又支持口头回答确认，同时提示麦克风附近的其他人也能回答。NVIDIA NOCA 把权限、动作核对、审批绑定和完成证据交给模型之外的程序处理。QClaw 停运后，用户需要带走 Agent 的记忆、人格和聊天记录，说明 Agent 的长期记忆需要可导出。豆包工作把常用任务做成可点选、可对话定制的工作台。Snapdragon X2 的驱动问题说明，本地 AI 的体验也取决于底层驱动的稳定性。微软照片应用团队的经验则表明，Agent 产出的质量取决于验证速度。大桌面可以考虑为语音和电脑操作 Agent 设计清楚的状态显示和确认方式，重要确认保留屏幕点击或生物识别；为电脑操作提供动作前状态检查、审批与动作绑定和完成证据；让 Agent 记忆可以导出；在系统中监测本地模型速度在驱动更新后的变化。</p>
+    </article>
+    <footer><a href="../../2026-12-25.html">返回 2026-12-25 详情</a> · <a href="../../index.html">全部日期</a></footer>
+  </div>
+</body>
+</html>
