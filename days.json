@@ -1,5 +1,100 @@
 [
  {
+  "date": "2026-12-28",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "X 热门新点子",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "圣诞周末后的这期围绕 AI 能力、桌面代理和算力供给展开。OpenAI 放出约 2478 页的完整版 BSD 猜想证明手稿，目前没有外部核验，马斯克则称 Grok 1.8T 在芯片设计上达到或超过公开前沿模型，Altman 再次呼吁设立联邦 AI 监管机构。桌面侧，微软 Windows 负责人把 AI 代理称作 Windows 的新用户并要放进容器运行，OpenAI Skydive 在 ChatGPT macOS 端做实时屏幕操控，Perplexity 用免费模型额度推 Mac、Windows 客户端和 CLI，Google AI Studio 预告支持从任意编码智能体免费部署。硬件方面，SK 海力士提前量产 HBM4E，谷歌疑似在做跑 Android 固件的桌面 Googlebook，CES 2027 预热集中在新平台迷你主机和 1100Hz QD-OLED。Apple 这边市场对其 AI Agent 能力分歧加大，GitHub 涨星榜首是把编码智能体装进手机的 dsh-Go（当日 +2,005）。",
+  "closing": "今天各条线最重要的变化是，AI 代理开始被当成电脑上的一类正式用户来对待。微软 Windows 负责人说代理会连续工作数小时、自己写代码，所以要放进容器并加上代理自己改不了的规则，Windows 11 照片应用的新图库也已由代理参与编写并装到数亿台 PC。同一时间，OpenAI Skydive 在 macOS 上直接读屏、点击和切换应用，Perplexity 用免费模型额度把编程用户留在 Mac、Windows 客户端和 CLI，Google AI Studio 要接住各家编码智能体的部署，Amazon 在谈向外部 Agent 收取商品数据费用，入口和分发正在被重新分配。能力侧的说法越来越大，OpenAI 的 BSD 证明手稿和马斯克的 Grok 芯片设计成绩都还缺第三方验证，Anthropic 员工的删帖争议和 Altman 的监管提议说明治理跟不上能力的担忧在加深。算力和硬件继续提供底座，SK 海力士提前量产 HBM4E，谷歌疑似在做跑 Android 固件的桌面 Googlebook，Apple 则因 AI Agent 进度被市场反复追问。对 PC OS 和 AI 桌面来说，代理的权限隔离、动作可审计和第三方结果核验需要做成系统能力，桌面客户端和部署入口的争夺也会更直接地落到操作系统层。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-28/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-28/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-28/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-28/apple.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-12-28/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-28/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "SK 海力士提前开始量产八层 32GB HBM4E，比原计划的 2027 年提前；三星和台积电合计新增近 1190 亿美元扩大美国先进制造。",
+    "image": "",
+    "image_src": "",
+    "link": "https://news.bloomberglaw.com/tech-and-telecom-law/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "OpenAI 放出约 2478 页的完整版 BSD 猜想证明手稿，尚无外部核验；Google AI Studio 预告支持从任意编码智能体免费部署。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/openai/math"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "微软 Windows 负责人称 AI 代理正成为 Windows 的新用户，会放进容器并施加代理改不了的规则；谷歌疑似在做纯 USB-C 供电、固件跑 Android 的桌面 Googlebook。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.windowslatest.com/2026/12/27/windows-boss-says-windows-was-built-for-people-and-apps-but-ai-agents-are-becoming-its-newest-users-and-microsoft-is-building-ways-to-contain-them/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "Apple 能否做好 AI Agent 分歧加大：Josh Brown 看 400 美元，Gurman 认为落后一年以上，远期市盈率约 37 倍。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.tikr.com/blog/apple-will-get-consumer-ai-right-per-josh-brown-mark-gurman-says-it-cant-catch-up-whos-right"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "OpenAI Skydive 把实时屏幕操控放进 ChatGPT macOS 端；Perplexity 桌面端和 CLI 编程工具 9 天自报跨过 2T tokens。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/i/status/2136950463580999714"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "Brockman 转发完整 BSD 证明，Altman 再提联邦 AI 监管，马斯克把 Grok 对标谷歌 Neon 2，LeCun 继续为世界模型路线辩护。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/gdb/status/2137109245749575957"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "ccch1mneyyy/dsh-Go 当日 +2,005 登顶，把 DeepSeek Harness、Claude Code、Codex 等智能体装进手机本机运行；Agent-Reach 与开源微信客户端 agent-wechat 也在榜上。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/ccch1mneyyy/dsh-Go"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "topics": [
    "AI 行业简报",
