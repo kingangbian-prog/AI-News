@@ -518,7 +518,7 @@
     </header>
 
         <div class="map-bar">
-      <h2 class="section-label">资讯 · 7 条线 · 34 条要点</h2>
+      <h2 class="section-label">资讯 · 8 条线 · 40 条要点</h2>
     </div>
 
     <div class="tabs" id="tabs">
@@ -530,7 +530,8 @@
         <button type="button" class="tab" role="tab" id="tab-3" data-topic="3" aria-selected="false" aria-controls="topic-3" tabindex="-1">Apple 洞察</button>
         <button type="button" class="tab" role="tab" id="tab-4" data-topic="4" aria-selected="false" aria-controls="topic-4" tabindex="-1">X 热门新点子</button>
         <button type="button" class="tab" role="tab" id="tab-5" data-topic="5" aria-selected="false" aria-controls="topic-5" tabindex="-1">AI 大拿言论</button>
-        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">GitHub 涨星</button>
+        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">洞察专家</button>
+        <button type="button" class="tab" role="tab" id="tab-7" data-topic="7" aria-selected="false" aria-controls="topic-7" tabindex="-1">GitHub 涨星</button>
       </div>
       <div class="tab-panels">
       <section class="tab-panel is-active" role="tabpanel" id="panel-all" aria-labelledby="tab-all">
@@ -1065,6 +1066,129 @@
             <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-6">
               <span class="dot" aria-hidden="true"></span>
               <span class="topic-copy">
+                <span class="topic-name">洞察专家</span>
+                <span class="topic-meta">大桌面 AI 洞察 · 6 条</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="report" href="reports/2026-12-28/insight.html">查看日报</a></div>
+          </div>
+          <div class="items" id="all-items-6">
+          <article class="item is-open" id="all-t6-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Windows 负责人称 AI Agent 正成为操作系统的新使用者，微软用执行容器 MXC 隔离 Agent</span>
+                </span>
+                <span class="item-sum">MXC 于 10 月 7 日正式可用，由开发者或 IT 管理员声明 Agent 可用的文件和网络地址，策略由 Agent 之外的机制执行；会话容器仅支持 Windows 11，让 Agent 在独立账户和会话中运行</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i0"><p>事实：Windows Latest 12 月 27 日报道，微软 Windows 负责人 Pavan Davuluri 在 Microsoft Ignite 期间接受 YouTube 频道 Future with Fawzi 采访时说：「Operating systems for a long time now have been built primarily for end users and for applications in those environments. And I think we're now going through a paradigm shift where I think you'll find the OS being consumed by users, of course, apps, certainly, and then a new class of use with agents coming online.」他称 Agent 的特点包括长时间运行和即时生成代码，行为「a constantly changing picture」。关于治理，他说：「Governance gives you the ability to put policies in place when you can't quite predict each action of the agent, but you can try to put policies around the types of behaviors and the outcomes you would like.」Windows Latest 提到，微软本月在演示任务管理器的「用户」标签页时，展示了一个拥有独立身份、运行在 MXC 中的 OpenClaw Agent。IT之家 12 月 27 日 18:21 转述了这篇报道。
+
+微软 Windows 开发者博客 10 月 7 日宣布 Microsoft Execution Containers（MXC）正式可用。Windows 平台与开发者团队负责人 Logan Iyer 写道：「An agent cannot be its own security authority.」MXC 由开发者或 IT 管理员声明 Agent 可用的文件和网络地址，策略由 Agent 之外的机制执行，Agent 或它生成的代码不能自行扩大权限。MXC 提供多种隔离后端：进程容器支持 Windows 11、macOS 和 Linux；会话容器仅支持 Windows 11，让 Agent 在独立的 Windows 账户和会话中运行，桌面、剪贴板、界面和输入都与用户分开；WSL 容器仅支持 Windows 11；MicroVM 支持 Windows 11 和 Linux，处于实验阶段。策略可以分别控制文件系统的可写、只读和禁止访问位置，入站和出站网络，以及能否访问交互桌面。博客还说，Windows 将支持用 Microsoft Entra 区分 Agent 活动与用户活动，并把 Microsoft Agent 365 的管控扩展到本机 Agent。Windows Latest 称 MXC 开源；在 Ignite 上，微软表示 OpenAI 已在 Codex 中默认启用 MXC，替换此前需要管理员权限、文件权限检查较慢的旧沙箱，Meta 在数万台 Windows 设备上运行 MXC，Anthropic 也在基于 MXC 开发。Windows Latest 同时指出，个人电脑上的这些防护由 Agent 自身集成，取决于开发者是否接入。</p><p>推断：操作系统厂商开始把 Agent 当作与用户、应用并列的一类使用者，并给它独立身份和独立的执行边界。大桌面如果允许系统级 Agent 和第三方 Agent 在电脑上长时间运行、生成并执行代码，可以考虑为每个 Agent 分配独立身份，让任务管理器、权限记录和审计日志能区分是用户还是某个 Agent 做的操作；权限按文件读写、网络和界面访问分别声明，由系统强制执行；需要操作界面的长时 Agent 可以放进与用户桌面分开的会话，避免和用户争抢鼠标键盘。防护依赖 Agent 开发者主动接入时，系统还需要标明哪些 Agent 运行在受控边界内。</p><ul class="links"><li><a href="https://www.windowslatest.com/2026/12/27/windows-boss-says-windows-was-built-for-people-and-apps-but-ai-agents-are-becoming-its-newest-users-and-microsoft-is-building-ways-to-contain-them/" rel="noopener noreferrer" target="_blank">windowslatest.com</a></li><li><a href="https://www.ithome.com/1/048/214.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li><li><a href="https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/" rel="noopener noreferrer" target="_blank">blogs.windows.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">开源项目 Smooth 用 Rust 重做 Windows 11 任务栏、开始菜单和 Alt+Tab，栏上显示 AI 套餐额度和 Agent 状态</span>
+                </span>
+                <span class="item-sum">fursonek/smooth 采用 GPL-3.0，截至 12 月 28 日上午约 8,800 星；AI 套餐额度按账号显示圆环，T3 Code 中 Agent 完成、提问或需要权限时 pill 可以提示，该功能默认关闭</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i1"><p>事实：GitHub 记录显示，fursonek/smooth 仓库创建于 12 月 24 日 22:29（UTC），即 12 月 25 日 06:29（北京时间），采用 GPL-3.0 许可证，截至 12 月 28 日上午约 8,800 星。仓库说明称，Smooth 是 Windows 11 的一套外壳，替代任务栏、开始菜单、Alt+Tab 和快速设置，用 Rust 编写，由 Windows 自身的合成器绘制，不使用浏览器引擎，没有后台服务，也不需要账号。项目标注当前为 0.6 早期版本；`smooth --try` 可以让它与原任务栏同时运行，不改动原任务栏。仓库从 12 月 25 日 00:12（UTC）的 v0.2.0 到 12 月 26 日 19:44（UTC），即 12 月 27 日 03:44（北京时间）的 v0.6.0，两天内发布了 7 个版本。
+
+界面上，底部或顶部的栏由多个「岛」组成，分别显示应用、日期天气、内存、处理器、磁盘、网络、AI 套餐额度、GitHub 活动、屏幕使用时间和壁纸，可以拖动排序。需要用户注意的程序图标会变成琥珀色。栏中间的「pill」显示当前音乐、计时器、下一条日程、通知、音量变化、麦克风或摄像头占用，以及可复制的登录验证码；点击后展开主面板，包含播放器、暂存区、待办、通知和日历，暂存区保存最近复制的内容和拖到 pill 上的文件，可以再拖进其他程序。截图会飞入 pill 停留几秒，可以直接拖到聊天或文件夹。按 Windows 键打开的开始和搜索支持应用、设置、文件、算式和 `timer 10` 这类短语。
+
+AI 相关的部分有两处。AI 套餐额度在栏上显示为一个小标记，每个账号一个圆环，随用量减少而变空，点击后显示各额度剩余多少、何时重置、按当前速度能否撑到重置；数据来自电脑上其他程序保存的信息，包括 T3 Code（其中使用的每个账号）、Claude 应用、Claude Code、Codex，或用户自己指定的文件或地址。v0.6.0 新增从 Claude 应用读取 Claude 额度，不再依赖 Claude Code。Agent 方面，如果用户在 T3 Code 中让多个 Agent 工作，pill 可以在某个 Agent 完成、提出问题或需要权限时提示，点击后打开对应会话；该功能默认关闭，需要在通知设置中打开。v0.6.0 还加入包括简体和繁体中文在内的 16 种语言。</p><p>推断：第三方外壳开始把 AI 用量和 Agent 状态当作任务栏上的常驻信息，与内存、网络这类系统指标并列。大桌面的任务栏或状态栏可以考虑提供统一的 Agent 状态位，显示正在运行的 Agent 数量，以及哪个 Agent 已完成、在提问或等待授权，点击后直接进入对应会话；多个 AI 服务的套餐额度和重置时间也可以汇总显示，数据来源需要用户授权，并标明来自哪个应用。Smooth 读取其他应用留在本机的数据来显示额度，说明系统如果提供标准的 Agent 状态和用量接口，第三方外壳和应用就不必各自解析其他程序的本地文件。</p><ul class="links"><li><a href="https://github.com/fursonek/smooth" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/fursonek/smooth/releases" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/fursonek/smooth/blob/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">github.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">yetone 开源 Alma，把 herdr 中的 Claude Code、Codex 等编码 Agent 显示成对话，等待用户的 Agent 排在前面，手机上也能回答</span>
+                </span>
+                <span class="item-sum">yetone/alma 采用 MIT，截至 12 月 28 日上午约 6,900 星；等待回答或授权的 Agent 排在前面并推送到手机，手机可查看和操作已配对电脑的桌面，连接经中继端到端加密</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i2"><p>事实：GitHub 记录显示，yetone/alma 仓库创建于 12 月 24 日 12:09（UTC），即 12 月 24 日 20:09（北京时间），采用 MIT 许可证，截至 12 月 28 日上午约 6,900 星。仓库说明称，Alma 是一个 AI Agent 框架，也是 herdr 在 macOS、Windows、Linux、iPhone 和 Android 上的图形客户端。herdr 是编码 Agent 运行的运行时，Claude Code、Codex 和 pi 继续在各自的 herdr 窗格中运行，Alma 把每个 Agent 显示成一段对话，步骤折叠，代码格式化，子 Agent 可以单独展开。正在等待回答问题或等待授权的 Agent 排在列表前面，停下时向手机推送通知。用户可以在 Alma 中选择多选项、批准命令、排队下一条消息，或发送文件和照片，也可以随时切回真实终端。除 Claude Code、Codex 和 pi 外，omp、Antigravity（agy）、OpenCode 和 Grok Build 也有完整的对话记录。
+
+手机端与电脑上的 Alma 配对后，可以在一个列表中看到所有已配对电脑上的 Agent，每个 Agent 标明所在电脑，回复会送回对应电脑；连接经 Alma 的中继端到端加密，同一 Wi-Fi 下也可以直连。手机可以实时查看并操作 macOS、Windows 或 Linux 电脑的整个桌面，点击即鼠标点击，长按即右键，也可以向电脑口述文字，在手机和电脑之间互相粘贴。Mac 上 Agent 使用的浏览器可以在手机上实时查看。
+
+Alma 自身也是一个 Agent 框架，支持 OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter 和兼容接口，可以在同一段对话中切换模型，支持技能和 MCP，内置可以浏览、点击和阅读网页的浏览器，回答可以变成文档、图表和小应用。它的记忆可以逐条查看、修改或删除。对话保存在本机数据库中，用户的密钥直接连接各自的模型服务商。桌面应用用 Go 编写，后端 alma-server 为 Node.js。官网提供桌面安装包、Android APK 和 iPhone TestFlight 测试版。</p><p>推断：12 月 21 日日报写到 Vesper 在 iPhone 上标出正在等待用户的 Claude Code 和 Codex，12 月 23 日日报写到 LM Studio 的 Bionic for iOS 可以从手机查看和批准电脑上的 Agent。Alma 把同样的思路扩展到多台电脑和多种编码 Agent，并把等待用户的 Agent 排在前面。大桌面可以考虑在系统层汇总本机和用户其他电脑上各家 Agent 的状态，按是否需要用户处理排序，把 Agent 的提问和授权请求变成可以直接点选的选项；手机接管电脑桌面时，远程操作的范围和授权方式需要单独说明，避免手机丢失后被用来操作电脑。</p><ul class="links"><li><a href="https://github.com/yetone/alma" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://alma.now" rel="noopener noreferrer" target="_blank">alma.now</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">DeepSeek 发布开源 Agent 框架 DeepSeek Harness 0.4.0 首个候选版本，改进电脑操作、MCP 导入和多目录工作区</span>
+                </span>
+                <span class="item-sum">dsh-v0.4.0-rc.1 于北京时间 12 月 27 日 00:14 发布，仓库约 30.1 万星；新增会话全文搜索和多目录工作区，电脑操作等待审批时显示暂停状态，修复 Windows 多显示器缩放不同时的点击偏移</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i3"><p>事实：GitHub 记录显示，deepseek-ai/deepseek-harness 的 dsh-v0.4.0-rc.1 发布于 12 月 26 日 16:14（UTC），即 12 月 27 日 00:14（北京时间），上一版本为 12 月 23 日的 v0.3.0-rc.5。仓库说明称，DeepSeek Harness（命令名 dsh）是 DeepSeek 开发的开源 Agent 框架，采用「everything is a plugin」架构，基于 Cordis，目前处于开发者预览阶段，会有破坏兼容性的变更。仓库采用 MIT 许可证，截至 12 月 28 日上午约 30.1 万星，提供 macOS、Windows 桌面应用和通过 npx 启动的网页界面。IT之家 12 月 27 日 7:00 报道了这次发布。
+
+发布说明中与桌面使用相关的变化包括：新增会话全文搜索，侧边栏可以搜索会话标题、正文、思考过程和工具调用内容，模型的搜索工具使用同一索引；新增辅助模型配置，标题、翻译、时间线和自动审查可以按任务选择模型；工作区支持配置多个本地目录。电脑操作（CUA）方面，键鼠操作新增鼠标相对位移，改进系统键鼠授权和目标应用激活；CUA 在等待审批、提问或方案评审时显示暂停状态，并新增状态提示胶囊；修复了 Windows 上多显示器缩放比例不同时点击和拖拽位置偏移的问题，以及 macOS 系统窗口截屏选中 CUA 提示面板导致失败的问题。MCP 方面，导入 MCP 服务器新增 Kimi Code、ZCode 和 Antigravity 来源，插件管理中连接器与自定义 MCP 服务器在侧栏呈现。其他变化包括：Computer Use 操作说明改为按需通过 cua 技能加载，减少系统提示词长度；上下文压缩推迟触发，触发时生成摘要并完整保留工具结果；run_code 获得沙箱提权后，程序内的工具调用沿用该权限；桌面端更新重启前，确认弹窗会提示将被中断的会话和后台任务；Windows 桌面端支持 ARM64 原生打包、签名与更新；Linux 桌面端支持从应用菜单安装、修复和移除 dsh 终端命令；QQ 与飞书即时通讯渠道修复了图片显示、文件上传等问题。</p><p>推断：开源桌面 Agent 的更新重点落在电脑操作的准确性和等待状态的可见性上，多显示器缩放导致点偏、截屏选中提示面板这类问题，都来自 Agent 与系统界面之间的配合。大桌面如果为 Agent 提供界面操作能力，可以在系统层处理多显示器缩放和坐标换算，并让 Agent 的提示面板在截屏时被排除；Agent 等待审批或提问时，系统可以统一显示暂停状态，方便用户在多个 Agent 并行时看出哪个在等自己。允许从一个 Agent 工具导入另一个工具的 MCP 配置，也说明 MCP 服务器配置正在成为用户在不同 Agent 之间迁移的内容，系统可以考虑提供统一的 MCP 配置管理。</p><ul class="links"><li><a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/deepseek-ai/deepseek-harness" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://www.ithome.com/1/047/995.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">Nous Research 发布 Hermes Agent v1.1.0，一个 Agent 可在多台电脑上执行任务，远程 Agent 首次操作本机前需用户允许</span>
+                </span>
+                <span class="item-sum">Hermes Agent v1.1.0 于北京时间 12 月 24 日 04:36 发布，v1.1.1 为补丁版本；远程 Agent 首次操作本机时按 Agent 询问用户，Hermes 不再从 skills.sh 和 ClawHub 安装技能</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i4"><p>事实：GitHub 记录显示，NousResearch/hermes-agent 的 v1.1.0 发布于 12 月 23 日 20:36（UTC），即 12 月 24 日 04:36（北京时间），发布说明标注日期为 12 月 23 日，称为 The Marquee Release；v1.1.1 发布于 12 月 24 日 20:49（UTC），即 12 月 25 日 04:49（北京时间），是修复移动端登录的补丁版本。仓库截至 12 月 28 日上午约 27.7 万星，提供 macOS、Windows、Linux 桌面应用、微软商店版本和命令行。此前各期日报未覆盖 Hermes Agent。
+
+多机方面，`hermes machines add` 可以按名称保存一台 SSH 机器，同一段对话随后可以在这台机器上运行命令和编辑文件；通过这种方式添加的机器默认允许 Agent 访问，除非加上 `--no-agent`，之前保存的 SSH 连接则默认关闭，需要执行 `hermes machines allow` 才开放。当云端、SSH 或其他远程机器上的 Agent 第一次尝试在桌面应用所在的电脑上执行操作时，会弹出卡片询问是否允许，用户选择允许或不允许后，结果按 Agent 保存，之后可以在该 Agent 的页面上更改；这取代了原来整台机器统一设置的关闭、每次询问、始终允许。审批卡片会显示命令是否针对用户自己的电脑，以及命令所在沙箱能访问哪些内容。
+
+电脑操作方面，Hermes 过去每次点击前都要回到模型，现在可以一次规划连续的点击和按键，按下前检查控件，并等待加载较慢的界面。发布说明称，在一项小规模的 Linux 对照测试中，一次自由绘图从 337 秒降到 132 秒，三个办公任务快了 17%，估计 API 成本低 19%；Mac 应用不再需要单独的驱动应用。权限方面，用户可以为任何工具设置允许、询问或拒绝，细到单个接收者或动作。技能方面，Hermes 不再从 skills.sh 和 ClawHub 搜索、安装或更新技能，并拒绝加载撤销名单上的技能。语音方面，桌面端语音对话支持 GPT-Live、Grok Voice、Gemini Live 和 ElevenLabs Realtime，发布说明称作者测试中用户停止说话后首次回应的时间为 1.2 到 2.2 秒，此前为 8.8 到 12.5 秒。v1.1.1 的说明还提到，大量子 Agent 并行时会按滚动窗口排队并设置花费上限，群聊中的 Agent 可以按机器筛选。</p><p>推断：Agent 开始跨多台电脑执行任务，权限也随之从整台机器的统一设置，细化到按 Agent 决定远程 Agent 能否操作本机。大桌面在跨设备场景中可以考虑让远程 Agent 第一次访问本机时单独询问，并把结果显示在该 Agent 的设置页，方便用户查看和收回；审批时标明操作发生在哪台电脑、能访问哪些内容。12 月 23 日日报写到 skills.sh 上约 1 万个恶意技能，Hermes 随后停止从该目录安装技能，说明 Agent 工具已经开始按来源限制技能安装，系统层也可以为技能来源提供可信度标记。</p><ul class="links"><li><a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/NousResearch/hermes-agent" rel="noopener noreferrer" target="_blank">github.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">百度发布企业级主动服务助理「小搭」，开放 PC 客户端内测申请，可并行跟进多项任务并在付款审批等环节停下等待人工授权</span>
+                </span>
+                <span class="item-sum">百度 12 月 23 日发布「小搭」，目前只在 PC 客户端开放内测申请；媒体转述称它碰到付款审批或赔偿确认时停在人工授权这一步，此前各步操作都留有记录</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i5"><p>事实：上观新闻 12 月 24 日 4:57 报道，12 月 23 日百度智能云超级智能体大会在上海举行，百度搭子发布国内首个企业级主动服务助理「小搭」，并推出百度搭子与百度秒哒联合版。「小搭」可以在一个入口统筹多任务并行，依托图谱记忆与 7×24 小时在线感知能力，结合业务上下文主动识别变化、自主推进任务，目前已开放 PC 客户端内测申请。百度搭子与秒哒联合版已在桌面端、Web 端和 App 端上线，搭子用户可以把常用任务沉淀为工具、开发企业级软件，秒哒生成的应用也可以通过搭子配置数字员工。会上披露，百度搭子已覆盖 70 多个行业场景、7000 余家企业，与 160 多家伙伴合作，接入 1800 多项专业能力。TechNode 12 月 25 日报道，百度称过去一年千帆平台外部客户的模型使用量增长 30 倍，云沙箱服务使用量增长超过 130 倍。
+
+凤凰网大风号 12 月 25 日 15:29 转载的 ZAKER 文章称，「小搭」目前只在 PC 客户端开放内测申请，尚未正式商用；它以图谱形式沉淀长期上下文，感知业务系统动态、协作群消息与外部变化。文章描述的现场演示包括：客户在群里说 PPT 下载不了，「小搭」定位到对应工程师负责的模块，复现故障、查清原因、修改代码并跑回归测试，再交工程师过目，补丁上线后继续查看运行效果、核对受影响的客户，并把排障过程收进团队知识库；供应商报价凑齐时整理对比表，会前数据变化时重做汇报稿。文章还称，「小搭」沿用百度搭子的权限设定，碰到付款审批或赔偿确认时停在人工授权这一步，此前每一步操作都留有记录；百度搭子支持公有云、专属 VPC、私有化和混合云部署，并提供权限管控与审计日志。这部分演示和权限描述来自媒体转述，未见百度官方原文。</p><p>推断：企业办公 Agent 开始从用户下指令后执行，转向持续感知群消息和业务系统变化并主动推进任务。大桌面如果让系统级 Agent 主动跟进工作，需要让用户看到 Agent 正在关注哪些消息源和系统、因为什么变化开始行动，并允许按来源关闭感知；主动发起的任务在付款、审批、对外发送等环节停下来等待确认，执行记录可以回看。把反复完成的任务沉淀成可复用工具，再交给团队共用，也适合放进大桌面的任务空间，沉淀前标明工具会访问哪些数据和系统。</p><ul class="links"><li><a href="https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1235617" rel="noopener noreferrer" target="_blank">jfdaily.com</a></li><li><a href="https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/" rel="noopener noreferrer" target="_blank">technode.com</a></li><li><a href="https://feng.ifeng.com/c/8zAPd4ZoGUV" rel="noopener noreferrer" target="_blank">feng.ifeng.com</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        <section class="topic is-open" id="all-topic-7" style="--branch:#b45309">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-7">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
                 <span class="topic-name">GitHub 涨星</span>
                 <span class="topic-meta">GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-28）</span>
               </span>
@@ -1072,10 +1196,10 @@
             </button>
             <div class="topic-links"><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div>
           </div>
-          <div class="items" id="all-items-6">
-          <article class="item is-open" id="all-t6-i0">
+          <div class="items" id="all-items-7">
+          <article class="item is-open" id="all-t7-i0">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">ccch1mneyyy/dsh-Go 第 1</span>
@@ -1086,11 +1210,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i0"><p>把 DeepSeek Harness、Claude Code、Codex 等智能体装进手机的社区客户端，可在手机本机运行，也能遥控电脑，Dart。相对上一期榜单是新进榜。 本期榜首涨幅 +2,005，第 50 名 +76；共 40 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/ccch1mneyyy/dsh-Go" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i0"><p>把 DeepSeek Harness、Claude Code、Codex 等智能体装进手机的社区客户端，可在手机本机运行，也能遥控电脑，Dart。相对上一期榜单是新进榜。 本期榜首涨幅 +2,005，第 50 名 +76；共 40 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/ccch1mneyyy/dsh-Go" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i1">
+          <article class="item is-open" id="all-t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">Panniantong/Agent-Reach 第 2</span>
@@ -1101,11 +1225,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i1"><p>让 AI 智能体读取和搜索整个互联网的命令行工具，覆盖 Twitter、Reddit、YouTube、GitHub、B 站、小红书，不用付 API 费用，Python。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i1"><p>让 AI 智能体读取和搜索整个互联网的命令行工具，覆盖 Twitter、Reddit、YouTube、GitHub、B 站、小红书，不用付 API 费用，Python。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i2">
+          <article class="item is-open" id="all-t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">Thysrael/Horizon 第 3</span>
@@ -1116,11 +1240,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i2"><p>用 AI 生成中英文每日简报的个人新闻雷达，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Thysrael/Horizon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i2"><p>用 AI 生成中英文每日简报的个人新闻雷达，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Thysrael/Horizon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i3">
+          <article class="item is-open" id="all-t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">HeyPuter/everything 第 4</span>
@@ -1131,11 +1255,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i3"><p>Puter 团队从头重写常用商业软件的开源合集，包含办公、协作、设计等应用，JavaScript。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/HeyPuter/everything" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i3"><p>Puter 团队从头重写常用商业软件的开源合集，包含办公、协作、设计等应用，JavaScript。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/HeyPuter/everything" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i4">
+          <article class="item is-open" id="all-t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">kalil0321/reverse-api-engineer 第 5</span>
@@ -1146,14 +1270,14 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i4"><p>把任意网站逆向成带类型的 API 客户端，配合 Claude Code、Codex、Cursor 使用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/kalil0321/reverse-api-engineer" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i4"><p>把任意网站逆向成带类型的 API 客户端，配合 Claude Code、Codex、Cursor 使用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/kalil0321/reverse-api-engineer" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
           </div>
         </section>
         </div>
         <article class="closing-card" id="closing-summary">
           <h2>今日总结</h2>
-          <p>今天各条线最重要的变化是，AI 代理开始被当成电脑上的一类正式用户来对待。微软 Windows 负责人说代理会连续工作数小时、自己写代码，所以要放进容器并加上代理自己改不了的规则，Windows 11 照片应用的新图库也已由代理参与编写并装到数亿台 PC。同一时间，OpenAI Skydive 在 macOS 上直接读屏、点击和切换应用，Perplexity 用免费模型额度把编程用户留在 Mac、Windows 客户端和 CLI，Google AI Studio 要接住各家编码智能体的部署，Amazon 在谈向外部 Agent 收取商品数据费用，入口和分发正在被重新分配。能力侧的说法越来越大，OpenAI 的 BSD 证明手稿和马斯克的 Grok 芯片设计成绩都还缺第三方验证，Anthropic 员工的删帖争议和 Altman 的监管提议说明治理跟不上能力的担忧在加深。算力和硬件继续提供底座，SK 海力士提前量产 HBM4E，谷歌疑似在做跑 Android 固件的桌面 Googlebook，Apple 则因 AI Agent 进度被市场反复追问。对 PC OS 和 AI 桌面来说，代理的权限隔离、动作可审计和第三方结果核验需要做成系统能力，桌面客户端和部署入口的争夺也会更直接地落到操作系统层。</p>
+          <p>今天八条线里，AI 代理开始被当成电脑上的一类正式用户来对待，代理的身份、状态和权限也开始在桌面上单独呈现。微软 Windows 负责人 Pavan Davuluri 说代理会长时间运行、即时生成代码，所以要放进容器并加上代理自己改不了的规则；洞察专家补充，微软的执行容器 MXC 已于 10 月 7 日正式可用，由开发者或 IT 管理员声明 Agent 可用的文件和网络地址，策略由 Agent 之外的机制执行，Windows 11 的会话容器让 Agent 在独立账户和会话中运行，桌面、剪贴板和输入都与用户分开。Windows Latest 同时指出，个人电脑上的这些防护取决于 Agent 开发者是否接入。桌面应用侧，OpenAI Skydive 在 ChatGPT macOS 端直接读屏、点击和切换应用，Perplexity 用免费模型额度把编程用户留在 Mac、Windows 客户端和 CLI，Google AI Studio 预告支持从任意编码智能体免费部署，Amazon 在谈向外部 Agent 收取商品数据费用，入口和分发正在被重新分配。洞察专家补充的开源项目把多 Agent 的状态放到了用户眼前。fursonek/smooth 用 Rust 重做 Windows 11 的任务栏、开始菜单和 Alt+Tab，截至 12 月 28 日上午约 8,800 星，栏上按账号显示 AI 套餐额度，T3 Code 中的 Agent 完成、提问或需要权限时可以提示，这项提示默认关闭。yetone/alma 把 herdr 里运行的 Claude Code、Codex 等编码 Agent 显示成对话，等待回答或授权的 Agent 排在前面并推送到手机，手机也能查看和操作已配对电脑的桌面，截至 12 月 28 日上午约 6,900 星。DeepSeek Harness 0.4.0 的首个候选版本新增会话全文搜索和多目录工作区，电脑操作在等待审批时显示暂停状态，并修复了 Windows 多显示器缩放比例不同时的点击偏移。Nous Research 的 Hermes Agent v1.1.0 让一个 Agent 在多台电脑上执行任务，远程 Agent 第一次操作本机时按 Agent 询问用户，并停止从 skills.sh 和 ClawHub 安装技能。百度 12 月 23 日发布企业级主动服务助理「小搭」，开放 PC 客户端内测申请，媒体转述称它碰到付款审批或赔偿确认时停在人工授权这一步。GitHub 涨星榜首 ccch1mneyyy/dsh-Go 当日新增 2,005 星，把 DeepSeek Harness、Claude Code、Codex 等智能体装进手机本机运行。能力侧的说法越来越大，OpenAI 约 2478 页的完整版 BSD 猜想证明手稿和马斯克所称 Grok 1.8T 在芯片设计上达到或超过公开前沿模型的成绩都还缺第三方验证，Altman 再次呼吁设立联邦 AI 监管机构。算力和硬件继续提供底座，SK 海力士提前量产八层 32GB 的 HBM4E，三星和台积电合计新增近 1190 亿美元扩大美国先进制造，谷歌疑似在做跑 Android 固件的桌面 Googlebook，Apple 则因 AI Agent 进度被市场反复追问。对做 PC OS 和 AI 桌面来说，洞察专家的建议可以落到系统能力上：为每个 Agent 分配独立身份并记录其操作，权限按文件读写、网络和界面访问分别声明并由系统强制执行；在任务栏或状态栏汇总各家 Agent 的完成、提问和等待授权状态以及 AI 用量；为远程 Agent 首次操作本机设置按 Agent 的授权，审批时标明操作发生在哪台电脑；对主动发起的任务标明触发来源，在付款、审批、对外发送等环节等待用户确认。代理的动作可审计和第三方结果核验同样需要做成系统能力。</p>
         </article>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-0" aria-labelledby="tab-0">
@@ -1622,11 +1746,124 @@
         </div>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-6" aria-labelledby="tab-6">
-        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-28）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="panel-meta"><p>大桌面 AI 洞察 · 6 条</p><div><a href="reports/2026-12-28/insight.html">查看日报</a></div></div>
         <div class="items">
           <article class="item is-open" id="t6-i0">
             <div class="item-head">
               <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Windows 负责人称 AI Agent 正成为操作系统的新使用者，微软用执行容器 MXC 隔离 Agent</span>
+                </span>
+                <span class="item-sum">MXC 于 10 月 7 日正式可用，由开发者或 IT 管理员声明 Agent 可用的文件和网络地址，策略由 Agent 之外的机制执行；会话容器仅支持 Windows 11，让 Agent 在独立账户和会话中运行</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i0"><p>事实：Windows Latest 12 月 27 日报道，微软 Windows 负责人 Pavan Davuluri 在 Microsoft Ignite 期间接受 YouTube 频道 Future with Fawzi 采访时说：「Operating systems for a long time now have been built primarily for end users and for applications in those environments. And I think we're now going through a paradigm shift where I think you'll find the OS being consumed by users, of course, apps, certainly, and then a new class of use with agents coming online.」他称 Agent 的特点包括长时间运行和即时生成代码，行为「a constantly changing picture」。关于治理，他说：「Governance gives you the ability to put policies in place when you can't quite predict each action of the agent, but you can try to put policies around the types of behaviors and the outcomes you would like.」Windows Latest 提到，微软本月在演示任务管理器的「用户」标签页时，展示了一个拥有独立身份、运行在 MXC 中的 OpenClaw Agent。IT之家 12 月 27 日 18:21 转述了这篇报道。
+
+微软 Windows 开发者博客 10 月 7 日宣布 Microsoft Execution Containers（MXC）正式可用。Windows 平台与开发者团队负责人 Logan Iyer 写道：「An agent cannot be its own security authority.」MXC 由开发者或 IT 管理员声明 Agent 可用的文件和网络地址，策略由 Agent 之外的机制执行，Agent 或它生成的代码不能自行扩大权限。MXC 提供多种隔离后端：进程容器支持 Windows 11、macOS 和 Linux；会话容器仅支持 Windows 11，让 Agent 在独立的 Windows 账户和会话中运行，桌面、剪贴板、界面和输入都与用户分开；WSL 容器仅支持 Windows 11；MicroVM 支持 Windows 11 和 Linux，处于实验阶段。策略可以分别控制文件系统的可写、只读和禁止访问位置，入站和出站网络，以及能否访问交互桌面。博客还说，Windows 将支持用 Microsoft Entra 区分 Agent 活动与用户活动，并把 Microsoft Agent 365 的管控扩展到本机 Agent。Windows Latest 称 MXC 开源；在 Ignite 上，微软表示 OpenAI 已在 Codex 中默认启用 MXC，替换此前需要管理员权限、文件权限检查较慢的旧沙箱，Meta 在数万台 Windows 设备上运行 MXC，Anthropic 也在基于 MXC 开发。Windows Latest 同时指出，个人电脑上的这些防护由 Agent 自身集成，取决于开发者是否接入。</p><p>推断：操作系统厂商开始把 Agent 当作与用户、应用并列的一类使用者，并给它独立身份和独立的执行边界。大桌面如果允许系统级 Agent 和第三方 Agent 在电脑上长时间运行、生成并执行代码，可以考虑为每个 Agent 分配独立身份，让任务管理器、权限记录和审计日志能区分是用户还是某个 Agent 做的操作；权限按文件读写、网络和界面访问分别声明，由系统强制执行；需要操作界面的长时 Agent 可以放进与用户桌面分开的会话，避免和用户争抢鼠标键盘。防护依赖 Agent 开发者主动接入时，系统还需要标明哪些 Agent 运行在受控边界内。</p><ul class="links"><li><a href="https://www.windowslatest.com/2026/12/27/windows-boss-says-windows-was-built-for-people-and-apps-but-ai-agents-are-becoming-its-newest-users-and-microsoft-is-building-ways-to-contain-them/" rel="noopener noreferrer" target="_blank">windowslatest.com</a></li><li><a href="https://www.ithome.com/1/048/214.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li><li><a href="https://blogs.windows.com/windowsdeveloper/2026/10/07/microsoft-execution-containers-policy-driven-containment-for-ai-agents/" rel="noopener noreferrer" target="_blank">blogs.windows.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">开源项目 Smooth 用 Rust 重做 Windows 11 任务栏、开始菜单和 Alt+Tab，栏上显示 AI 套餐额度和 Agent 状态</span>
+                </span>
+                <span class="item-sum">fursonek/smooth 采用 GPL-3.0，截至 12 月 28 日上午约 8,800 星；AI 套餐额度按账号显示圆环，T3 Code 中 Agent 完成、提问或需要权限时 pill 可以提示，该功能默认关闭</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i1"><p>事实：GitHub 记录显示，fursonek/smooth 仓库创建于 12 月 24 日 22:29（UTC），即 12 月 25 日 06:29（北京时间），采用 GPL-3.0 许可证，截至 12 月 28 日上午约 8,800 星。仓库说明称，Smooth 是 Windows 11 的一套外壳，替代任务栏、开始菜单、Alt+Tab 和快速设置，用 Rust 编写，由 Windows 自身的合成器绘制，不使用浏览器引擎，没有后台服务，也不需要账号。项目标注当前为 0.6 早期版本；`smooth --try` 可以让它与原任务栏同时运行，不改动原任务栏。仓库从 12 月 25 日 00:12（UTC）的 v0.2.0 到 12 月 26 日 19:44（UTC），即 12 月 27 日 03:44（北京时间）的 v0.6.0，两天内发布了 7 个版本。
+
+界面上，底部或顶部的栏由多个「岛」组成，分别显示应用、日期天气、内存、处理器、磁盘、网络、AI 套餐额度、GitHub 活动、屏幕使用时间和壁纸，可以拖动排序。需要用户注意的程序图标会变成琥珀色。栏中间的「pill」显示当前音乐、计时器、下一条日程、通知、音量变化、麦克风或摄像头占用，以及可复制的登录验证码；点击后展开主面板，包含播放器、暂存区、待办、通知和日历，暂存区保存最近复制的内容和拖到 pill 上的文件，可以再拖进其他程序。截图会飞入 pill 停留几秒，可以直接拖到聊天或文件夹。按 Windows 键打开的开始和搜索支持应用、设置、文件、算式和 `timer 10` 这类短语。
+
+AI 相关的部分有两处。AI 套餐额度在栏上显示为一个小标记，每个账号一个圆环，随用量减少而变空，点击后显示各额度剩余多少、何时重置、按当前速度能否撑到重置；数据来自电脑上其他程序保存的信息，包括 T3 Code（其中使用的每个账号）、Claude 应用、Claude Code、Codex，或用户自己指定的文件或地址。v0.6.0 新增从 Claude 应用读取 Claude 额度，不再依赖 Claude Code。Agent 方面，如果用户在 T3 Code 中让多个 Agent 工作，pill 可以在某个 Agent 完成、提出问题或需要权限时提示，点击后打开对应会话；该功能默认关闭，需要在通知设置中打开。v0.6.0 还加入包括简体和繁体中文在内的 16 种语言。</p><p>推断：第三方外壳开始把 AI 用量和 Agent 状态当作任务栏上的常驻信息，与内存、网络这类系统指标并列。大桌面的任务栏或状态栏可以考虑提供统一的 Agent 状态位，显示正在运行的 Agent 数量，以及哪个 Agent 已完成、在提问或等待授权，点击后直接进入对应会话；多个 AI 服务的套餐额度和重置时间也可以汇总显示，数据来源需要用户授权，并标明来自哪个应用。Smooth 读取其他应用留在本机的数据来显示额度，说明系统如果提供标准的 Agent 状态和用量接口，第三方外壳和应用就不必各自解析其他程序的本地文件。</p><ul class="links"><li><a href="https://github.com/fursonek/smooth" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/fursonek/smooth/releases" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/fursonek/smooth/blob/main/CHANGELOG.md" rel="noopener noreferrer" target="_blank">github.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">yetone 开源 Alma，把 herdr 中的 Claude Code、Codex 等编码 Agent 显示成对话，等待用户的 Agent 排在前面，手机上也能回答</span>
+                </span>
+                <span class="item-sum">yetone/alma 采用 MIT，截至 12 月 28 日上午约 6,900 星；等待回答或授权的 Agent 排在前面并推送到手机，手机可查看和操作已配对电脑的桌面，连接经中继端到端加密</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i2"><p>事实：GitHub 记录显示，yetone/alma 仓库创建于 12 月 24 日 12:09（UTC），即 12 月 24 日 20:09（北京时间），采用 MIT 许可证，截至 12 月 28 日上午约 6,900 星。仓库说明称，Alma 是一个 AI Agent 框架，也是 herdr 在 macOS、Windows、Linux、iPhone 和 Android 上的图形客户端。herdr 是编码 Agent 运行的运行时，Claude Code、Codex 和 pi 继续在各自的 herdr 窗格中运行，Alma 把每个 Agent 显示成一段对话，步骤折叠，代码格式化，子 Agent 可以单独展开。正在等待回答问题或等待授权的 Agent 排在列表前面，停下时向手机推送通知。用户可以在 Alma 中选择多选项、批准命令、排队下一条消息，或发送文件和照片，也可以随时切回真实终端。除 Claude Code、Codex 和 pi 外，omp、Antigravity（agy）、OpenCode 和 Grok Build 也有完整的对话记录。
+
+手机端与电脑上的 Alma 配对后，可以在一个列表中看到所有已配对电脑上的 Agent，每个 Agent 标明所在电脑，回复会送回对应电脑；连接经 Alma 的中继端到端加密，同一 Wi-Fi 下也可以直连。手机可以实时查看并操作 macOS、Windows 或 Linux 电脑的整个桌面，点击即鼠标点击，长按即右键，也可以向电脑口述文字，在手机和电脑之间互相粘贴。Mac 上 Agent 使用的浏览器可以在手机上实时查看。
+
+Alma 自身也是一个 Agent 框架，支持 OpenAI、Anthropic、Gemini、DeepSeek、OpenRouter 和兼容接口，可以在同一段对话中切换模型，支持技能和 MCP，内置可以浏览、点击和阅读网页的浏览器，回答可以变成文档、图表和小应用。它的记忆可以逐条查看、修改或删除。对话保存在本机数据库中，用户的密钥直接连接各自的模型服务商。桌面应用用 Go 编写，后端 alma-server 为 Node.js。官网提供桌面安装包、Android APK 和 iPhone TestFlight 测试版。</p><p>推断：12 月 21 日日报写到 Vesper 在 iPhone 上标出正在等待用户的 Claude Code 和 Codex，12 月 23 日日报写到 LM Studio 的 Bionic for iOS 可以从手机查看和批准电脑上的 Agent。Alma 把同样的思路扩展到多台电脑和多种编码 Agent，并把等待用户的 Agent 排在前面。大桌面可以考虑在系统层汇总本机和用户其他电脑上各家 Agent 的状态，按是否需要用户处理排序，把 Agent 的提问和授权请求变成可以直接点选的选项；手机接管电脑桌面时，远程操作的范围和授权方式需要单独说明，避免手机丢失后被用来操作电脑。</p><ul class="links"><li><a href="https://github.com/yetone/alma" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://alma.now" rel="noopener noreferrer" target="_blank">alma.now</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">DeepSeek 发布开源 Agent 框架 DeepSeek Harness 0.4.0 首个候选版本，改进电脑操作、MCP 导入和多目录工作区</span>
+                </span>
+                <span class="item-sum">dsh-v0.4.0-rc.1 于北京时间 12 月 27 日 00:14 发布，仓库约 30.1 万星；新增会话全文搜索和多目录工作区，电脑操作等待审批时显示暂停状态，修复 Windows 多显示器缩放不同时的点击偏移</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i3"><p>事实：GitHub 记录显示，deepseek-ai/deepseek-harness 的 dsh-v0.4.0-rc.1 发布于 12 月 26 日 16:14（UTC），即 12 月 27 日 00:14（北京时间），上一版本为 12 月 23 日的 v0.3.0-rc.5。仓库说明称，DeepSeek Harness（命令名 dsh）是 DeepSeek 开发的开源 Agent 框架，采用「everything is a plugin」架构，基于 Cordis，目前处于开发者预览阶段，会有破坏兼容性的变更。仓库采用 MIT 许可证，截至 12 月 28 日上午约 30.1 万星，提供 macOS、Windows 桌面应用和通过 npx 启动的网页界面。IT之家 12 月 27 日 7:00 报道了这次发布。
+
+发布说明中与桌面使用相关的变化包括：新增会话全文搜索，侧边栏可以搜索会话标题、正文、思考过程和工具调用内容，模型的搜索工具使用同一索引；新增辅助模型配置，标题、翻译、时间线和自动审查可以按任务选择模型；工作区支持配置多个本地目录。电脑操作（CUA）方面，键鼠操作新增鼠标相对位移，改进系统键鼠授权和目标应用激活；CUA 在等待审批、提问或方案评审时显示暂停状态，并新增状态提示胶囊；修复了 Windows 上多显示器缩放比例不同时点击和拖拽位置偏移的问题，以及 macOS 系统窗口截屏选中 CUA 提示面板导致失败的问题。MCP 方面，导入 MCP 服务器新增 Kimi Code、ZCode 和 Antigravity 来源，插件管理中连接器与自定义 MCP 服务器在侧栏呈现。其他变化包括：Computer Use 操作说明改为按需通过 cua 技能加载，减少系统提示词长度；上下文压缩推迟触发，触发时生成摘要并完整保留工具结果；run_code 获得沙箱提权后，程序内的工具调用沿用该权限；桌面端更新重启前，确认弹窗会提示将被中断的会话和后台任务；Windows 桌面端支持 ARM64 原生打包、签名与更新；Linux 桌面端支持从应用菜单安装、修复和移除 dsh 终端命令；QQ 与飞书即时通讯渠道修复了图片显示、文件上传等问题。</p><p>推断：开源桌面 Agent 的更新重点落在电脑操作的准确性和等待状态的可见性上，多显示器缩放导致点偏、截屏选中提示面板这类问题，都来自 Agent 与系统界面之间的配合。大桌面如果为 Agent 提供界面操作能力，可以在系统层处理多显示器缩放和坐标换算，并让 Agent 的提示面板在截屏时被排除；Agent 等待审批或提问时，系统可以统一显示暂停状态，方便用户在多个 Agent 并行时看出哪个在等自己。允许从一个 Agent 工具导入另一个工具的 MCP 配置，也说明 MCP 服务器配置正在成为用户在不同 Agent 之间迁移的内容，系统可以考虑提供统一的 MCP 配置管理。</p><ul class="links"><li><a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/deepseek-ai/deepseek-harness" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://www.ithome.com/1/047/995.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">Nous Research 发布 Hermes Agent v1.1.0，一个 Agent 可在多台电脑上执行任务，远程 Agent 首次操作本机前需用户允许</span>
+                </span>
+                <span class="item-sum">Hermes Agent v1.1.0 于北京时间 12 月 24 日 04:36 发布，v1.1.1 为补丁版本；远程 Agent 首次操作本机时按 Agent 询问用户，Hermes 不再从 skills.sh 和 ClawHub 安装技能</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i4"><p>事实：GitHub 记录显示，NousResearch/hermes-agent 的 v1.1.0 发布于 12 月 23 日 20:36（UTC），即 12 月 24 日 04:36（北京时间），发布说明标注日期为 12 月 23 日，称为 The Marquee Release；v1.1.1 发布于 12 月 24 日 20:49（UTC），即 12 月 25 日 04:49（北京时间），是修复移动端登录的补丁版本。仓库截至 12 月 28 日上午约 27.7 万星，提供 macOS、Windows、Linux 桌面应用、微软商店版本和命令行。此前各期日报未覆盖 Hermes Agent。
+
+多机方面，`hermes machines add` 可以按名称保存一台 SSH 机器，同一段对话随后可以在这台机器上运行命令和编辑文件；通过这种方式添加的机器默认允许 Agent 访问，除非加上 `--no-agent`，之前保存的 SSH 连接则默认关闭，需要执行 `hermes machines allow` 才开放。当云端、SSH 或其他远程机器上的 Agent 第一次尝试在桌面应用所在的电脑上执行操作时，会弹出卡片询问是否允许，用户选择允许或不允许后，结果按 Agent 保存，之后可以在该 Agent 的页面上更改；这取代了原来整台机器统一设置的关闭、每次询问、始终允许。审批卡片会显示命令是否针对用户自己的电脑，以及命令所在沙箱能访问哪些内容。
+
+电脑操作方面，Hermes 过去每次点击前都要回到模型，现在可以一次规划连续的点击和按键，按下前检查控件，并等待加载较慢的界面。发布说明称，在一项小规模的 Linux 对照测试中，一次自由绘图从 337 秒降到 132 秒，三个办公任务快了 17%，估计 API 成本低 19%；Mac 应用不再需要单独的驱动应用。权限方面，用户可以为任何工具设置允许、询问或拒绝，细到单个接收者或动作。技能方面，Hermes 不再从 skills.sh 和 ClawHub 搜索、安装或更新技能，并拒绝加载撤销名单上的技能。语音方面，桌面端语音对话支持 GPT-Live、Grok Voice、Gemini Live 和 ElevenLabs Realtime，发布说明称作者测试中用户停止说话后首次回应的时间为 1.2 到 2.2 秒，此前为 8.8 到 12.5 秒。v1.1.1 的说明还提到，大量子 Agent 并行时会按滚动窗口排队并设置花费上限，群聊中的 Agent 可以按机器筛选。</p><p>推断：Agent 开始跨多台电脑执行任务，权限也随之从整台机器的统一设置，细化到按 Agent 决定远程 Agent 能否操作本机。大桌面在跨设备场景中可以考虑让远程 Agent 第一次访问本机时单独询问，并把结果显示在该 Agent 的设置页，方便用户查看和收回；审批时标明操作发生在哪台电脑、能访问哪些内容。12 月 23 日日报写到 skills.sh 上约 1 万个恶意技能，Hermes 随后停止从该目录安装技能，说明 Agent 工具已经开始按来源限制技能安装，系统层也可以为技能来源提供可信度标记。</p><ul class="links"><li><a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://github.com/NousResearch/hermes-agent" rel="noopener noreferrer" target="_blank">github.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">百度发布企业级主动服务助理「小搭」，开放 PC 客户端内测申请，可并行跟进多项任务并在付款审批等环节停下等待人工授权</span>
+                </span>
+                <span class="item-sum">百度 12 月 23 日发布「小搭」，目前只在 PC 客户端开放内测申请；媒体转述称它碰到付款审批或赔偿确认时停在人工授权这一步，此前各步操作都留有记录</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i5"><p>事实：上观新闻 12 月 24 日 4:57 报道，12 月 23 日百度智能云超级智能体大会在上海举行，百度搭子发布国内首个企业级主动服务助理「小搭」，并推出百度搭子与百度秒哒联合版。「小搭」可以在一个入口统筹多任务并行，依托图谱记忆与 7×24 小时在线感知能力，结合业务上下文主动识别变化、自主推进任务，目前已开放 PC 客户端内测申请。百度搭子与秒哒联合版已在桌面端、Web 端和 App 端上线，搭子用户可以把常用任务沉淀为工具、开发企业级软件，秒哒生成的应用也可以通过搭子配置数字员工。会上披露，百度搭子已覆盖 70 多个行业场景、7000 余家企业，与 160 多家伙伴合作，接入 1800 多项专业能力。TechNode 12 月 25 日报道，百度称过去一年千帆平台外部客户的模型使用量增长 30 倍，云沙箱服务使用量增长超过 130 倍。
+
+凤凰网大风号 12 月 25 日 15:29 转载的 ZAKER 文章称，「小搭」目前只在 PC 客户端开放内测申请，尚未正式商用；它以图谱形式沉淀长期上下文，感知业务系统动态、协作群消息与外部变化。文章描述的现场演示包括：客户在群里说 PPT 下载不了，「小搭」定位到对应工程师负责的模块，复现故障、查清原因、修改代码并跑回归测试，再交工程师过目，补丁上线后继续查看运行效果、核对受影响的客户，并把排障过程收进团队知识库；供应商报价凑齐时整理对比表，会前数据变化时重做汇报稿。文章还称，「小搭」沿用百度搭子的权限设定，碰到付款审批或赔偿确认时停在人工授权这一步，此前每一步操作都留有记录；百度搭子支持公有云、专属 VPC、私有化和混合云部署，并提供权限管控与审计日志。这部分演示和权限描述来自媒体转述，未见百度官方原文。</p><p>推断：企业办公 Agent 开始从用户下指令后执行，转向持续感知群消息和业务系统变化并主动推进任务。大桌面如果让系统级 Agent 主动跟进工作，需要让用户看到 Agent 正在关注哪些消息源和系统、因为什么变化开始行动，并允许按来源关闭感知；主动发起的任务在付款、审批、对外发送等环节停下来等待确认，执行记录可以回看。把反复完成的任务沉淀成可复用工具，再交给团队共用，也适合放进大桌面的任务空间，沉淀前标明工具会访问哪些数据和系统。</p><ul class="links"><li><a href="https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1235617" rel="noopener noreferrer" target="_blank">jfdaily.com</a></li><li><a href="https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/" rel="noopener noreferrer" target="_blank">technode.com</a></li><li><a href="https://feng.ifeng.com/c/8zAPd4ZoGUV" rel="noopener noreferrer" target="_blank">feng.ifeng.com</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-7" aria-labelledby="tab-7">
+        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-28）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t7-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">ccch1mneyyy/dsh-Go 第 1</span>
@@ -1637,11 +1874,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i0"><p>把 DeepSeek Harness、Claude Code、Codex 等智能体装进手机的社区客户端，可在手机本机运行，也能遥控电脑，Dart。相对上一期榜单是新进榜。 本期榜首涨幅 +2,005，第 50 名 +76；共 40 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/ccch1mneyyy/dsh-Go" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i0"><p>把 DeepSeek Harness、Claude Code、Codex 等智能体装进手机的社区客户端，可在手机本机运行，也能遥控电脑，Dart。相对上一期榜单是新进榜。 本期榜首涨幅 +2,005，第 50 名 +76；共 40 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/ccch1mneyyy/dsh-Go" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i1">
+          <article class="item is-open" id="t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">Panniantong/Agent-Reach 第 2</span>
@@ -1652,11 +1889,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i1"><p>让 AI 智能体读取和搜索整个互联网的命令行工具，覆盖 Twitter、Reddit、YouTube、GitHub、B 站、小红书，不用付 API 费用，Python。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i1"><p>让 AI 智能体读取和搜索整个互联网的命令行工具，覆盖 Twitter、Reddit、YouTube、GitHub、B 站、小红书，不用付 API 费用，Python。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i2">
+          <article class="item is-open" id="t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">Thysrael/Horizon 第 3</span>
@@ -1667,11 +1904,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i2"><p>用 AI 生成中英文每日简报的个人新闻雷达，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Thysrael/Horizon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i2"><p>用 AI 生成中英文每日简报的个人新闻雷达，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Thysrael/Horizon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i3">
+          <article class="item is-open" id="t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">HeyPuter/everything 第 4</span>
@@ -1682,11 +1919,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i3"><p>Puter 团队从头重写常用商业软件的开源合集，包含办公、协作、设计等应用，JavaScript。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/HeyPuter/everything" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i3"><p>Puter 团队从头重写常用商业软件的开源合集，包含办公、协作、设计等应用，JavaScript。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/HeyPuter/everything" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i4">
+          <article class="item is-open" id="t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">kalil0321/reverse-api-engineer 第 5</span>
@@ -1697,7 +1934,7 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i4"><p>把任意网站逆向成带类型的 API 客户端，配合 Claude Code、Codex、Cursor 使用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/kalil0321/reverse-api-engineer" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i4"><p>把任意网站逆向成带类型的 API 客户端，配合 Claude Code、Codex、Cursor 使用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/kalil0321/reverse-api-engineer" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
         </div>
       </section>

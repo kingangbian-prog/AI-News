@@ -8,10 +8,11 @@
    "Apple 洞察",
    "X 热门新点子",
    "AI 大拿言论",
+   "洞察专家",
    "GitHub 涨星"
   ],
-  "summary": "圣诞周末后的这期围绕 AI 能力、桌面代理和算力供给展开。OpenAI 放出约 2478 页的完整版 BSD 猜想证明手稿，目前没有外部核验，马斯克则称 Grok 1.8T 在芯片设计上达到或超过公开前沿模型，Altman 再次呼吁设立联邦 AI 监管机构。桌面侧，微软 Windows 负责人把 AI 代理称作 Windows 的新用户并要放进容器运行，OpenAI Skydive 在 ChatGPT macOS 端做实时屏幕操控，Perplexity 用免费模型额度推 Mac、Windows 客户端和 CLI，Google AI Studio 预告支持从任意编码智能体免费部署。硬件方面，SK 海力士提前量产 HBM4E，谷歌疑似在做跑 Android 固件的桌面 Googlebook，CES 2027 预热集中在新平台迷你主机和 1100Hz QD-OLED。Apple 这边市场对其 AI Agent 能力分歧加大，GitHub 涨星榜首是把编码智能体装进手机的 dsh-Go（当日 +2,005）。",
-  "closing": "今天各条线最重要的变化是，AI 代理开始被当成电脑上的一类正式用户来对待。微软 Windows 负责人说代理会连续工作数小时、自己写代码，所以要放进容器并加上代理自己改不了的规则，Windows 11 照片应用的新图库也已由代理参与编写并装到数亿台 PC。同一时间，OpenAI Skydive 在 macOS 上直接读屏、点击和切换应用，Perplexity 用免费模型额度把编程用户留在 Mac、Windows 客户端和 CLI，Google AI Studio 要接住各家编码智能体的部署，Amazon 在谈向外部 Agent 收取商品数据费用，入口和分发正在被重新分配。能力侧的说法越来越大，OpenAI 的 BSD 证明手稿和马斯克的 Grok 芯片设计成绩都还缺第三方验证，Anthropic 员工的删帖争议和 Altman 的监管提议说明治理跟不上能力的担忧在加深。算力和硬件继续提供底座，SK 海力士提前量产 HBM4E，谷歌疑似在做跑 Android 固件的桌面 Googlebook，Apple 则因 AI Agent 进度被市场反复追问。对 PC OS 和 AI 桌面来说，代理的权限隔离、动作可审计和第三方结果核验需要做成系统能力，桌面客户端和部署入口的争夺也会更直接地落到操作系统层。",
+  "summary": "圣诞周末后的这期围绕 AI 能力、桌面代理和算力供给展开。OpenAI 放出约 2478 页的完整版 BSD 猜想证明手稿，目前没有外部核验，马斯克则称 Grok 1.8T 在芯片设计上达到或超过公开前沿模型，Altman 再次呼吁设立联邦 AI 监管机构。桌面侧，微软 Windows 负责人把 AI 代理称作 Windows 的新用户并要放进容器运行，OpenAI Skydive 在 ChatGPT macOS 端做实时屏幕操控，Perplexity 用免费模型额度推 Mac、Windows 客户端和 CLI，Google AI Studio 预告支持从任意编码智能体免费部署。硬件方面，SK 海力士提前量产 HBM4E，谷歌疑似在做跑 Android 固件的桌面 Googlebook，CES 2027 预热集中在新平台迷你主机和 1100Hz QD-OLED。Apple 这边市场对其 AI Agent 能力分歧加大，GitHub 涨星榜首是把编码智能体装进手机的 dsh-Go（当日 +2,005）。 洞察专家关注操作系统如何对待 Agent 和多 Agent 状态的呈现：微软用执行容器 MXC 给 Agent 独立身份和执行边界；开源项目 Smooth 在 Windows 任务栏显示 AI 套餐额度和 Agent 状态，Alma 把等待用户的编码 Agent 排在前面；Hermes Agent 让远程 Agent 首次操作本机前按 Agent 询问用户；百度「小搭」开放 PC 客户端内测申请。",
+  "closing": "今天八条线里，AI 代理开始被当成电脑上的一类正式用户来对待，代理的身份、状态和权限也开始在桌面上单独呈现。微软 Windows 负责人 Pavan Davuluri 说代理会长时间运行、即时生成代码，所以要放进容器并加上代理自己改不了的规则；洞察专家补充，微软的执行容器 MXC 已于 10 月 7 日正式可用，由开发者或 IT 管理员声明 Agent 可用的文件和网络地址，策略由 Agent 之外的机制执行，Windows 11 的会话容器让 Agent 在独立账户和会话中运行，桌面、剪贴板和输入都与用户分开。Windows Latest 同时指出，个人电脑上的这些防护取决于 Agent 开发者是否接入。桌面应用侧，OpenAI Skydive 在 ChatGPT macOS 端直接读屏、点击和切换应用，Perplexity 用免费模型额度把编程用户留在 Mac、Windows 客户端和 CLI，Google AI Studio 预告支持从任意编码智能体免费部署，Amazon 在谈向外部 Agent 收取商品数据费用，入口和分发正在被重新分配。洞察专家补充的开源项目把多 Agent 的状态放到了用户眼前。fursonek/smooth 用 Rust 重做 Windows 11 的任务栏、开始菜单和 Alt+Tab，截至 12 月 28 日上午约 8,800 星，栏上按账号显示 AI 套餐额度，T3 Code 中的 Agent 完成、提问或需要权限时可以提示，这项提示默认关闭。yetone/alma 把 herdr 里运行的 Claude Code、Codex 等编码 Agent 显示成对话，等待回答或授权的 Agent 排在前面并推送到手机，手机也能查看和操作已配对电脑的桌面，截至 12 月 28 日上午约 6,900 星。DeepSeek Harness 0.4.0 的首个候选版本新增会话全文搜索和多目录工作区，电脑操作在等待审批时显示暂停状态，并修复了 Windows 多显示器缩放比例不同时的点击偏移。Nous Research 的 Hermes Agent v1.1.0 让一个 Agent 在多台电脑上执行任务，远程 Agent 第一次操作本机时按 Agent 询问用户，并停止从 skills.sh 和 ClawHub 安装技能。百度 12 月 23 日发布企业级主动服务助理「小搭」，开放 PC 客户端内测申请，媒体转述称它碰到付款审批或赔偿确认时停在人工授权这一步。GitHub 涨星榜首 ccch1mneyyy/dsh-Go 当日新增 2,005 星，把 DeepSeek Harness、Claude Code、Codex 等智能体装进手机本机运行。能力侧的说法越来越大，OpenAI 约 2478 页的完整版 BSD 猜想证明手稿和马斯克所称 Grok 1.8T 在芯片设计上达到或超过公开前沿模型的成绩都还缺第三方验证，Altman 再次呼吁设立联邦 AI 监管机构。算力和硬件继续提供底座，SK 海力士提前量产八层 32GB 的 HBM4E，三星和台积电合计新增近 1190 亿美元扩大美国先进制造，谷歌疑似在做跑 Android 固件的桌面 Googlebook，Apple 则因 AI Agent 进度被市场反复追问。对做 PC OS 和 AI 桌面来说，洞察专家的建议可以落到系统能力上：为每个 Agent 分配独立身份并记录其操作，权限按文件读写、网络和界面访问分别声明并由系统强制执行；在任务栏或状态栏汇总各家 Agent 的完成、提问和等待授权状态以及 AI 用量；为远程 Agent 首次操作本机设置按 Agent 的授权，审批时标明操作发生在哪台电脑；对主动发起的任务标明触发来源，在付款、审批、对外发送等环节等待用户确认。代理的动作可审计和第三方结果核验同样需要做成系统能力。",
   "reports": [
    {
     "name": "AI 行业简报",
@@ -36,6 +37,10 @@
    {
     "name": "AI 大拿言论",
     "href": "reports/2026-12-28/ai-leaders.html"
+   },
+   {
+    "name": "洞察专家",
+    "href": "reports/2026-12-28/insight.html"
    },
    {
     "name": "GitHub 涨星",
@@ -84,6 +89,13 @@
     "image": "",
     "image_src": "",
     "link": "https://x.com/gdb/status/2137109245749575957"
+   },
+   {
+    "topic": "洞察专家",
+    "text": "操作系统如何对待 Agent 与多 Agent 状态呈现：Windows 负责人称 AI Agent 正成为操作系统的新使用者，微软用执行容器 MXC 隔离 Agent；开源项目 Smooth 用 Rust 重做 Windows 11 任务栏，显示 AI 套餐额度和 Agent 状态；yetone 开源 Alma，把等待用户的编码 Agent 排在前面，手机上也能回答；DeepSeek Harness 0.4.0-rc.1 改进电脑操作和多目录工作区；Hermes Agent v1.1.0 让远程 Agent 首次操作本机前按 Agent 征询授权；百度「小搭」开放 PC 客户端内测申请。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.windowslatest.com/2026/12/27/windows-boss-says-windows-was-built-for-people-and-apps-but-ai-agents-are-becoming-its-newest-users-and-microsoft-is-building-ways-to-contain-them/"
    },
    {
     "topic": "GitHub 涨星",
