@@ -527,7 +527,8 @@
         <button type="button" class="tab" role="tab" id="tab-3" data-topic="3" aria-selected="false" aria-controls="topic-3" tabindex="-1">Apple 洞察</button>
         <button type="button" class="tab" role="tab" id="tab-4" data-topic="4" aria-selected="false" aria-controls="topic-4" tabindex="-1">X 热门新点子</button>
         <button type="button" class="tab" role="tab" id="tab-5" data-topic="5" aria-selected="false" aria-controls="topic-5" tabindex="-1">AI 大拿言论</button>
-        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">GitHub 涨星</button>
+        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">洞察专家</button>
+        <button type="button" class="tab" role="tab" id="tab-7" data-topic="7" aria-selected="false" aria-controls="topic-7" tabindex="-1">GitHub 涨星</button>
       </div>
       <div class="tab-panels">
       <section class="tab-panel is-active" role="tabpanel" id="panel-all" aria-labelledby="tab-all">
@@ -1108,6 +1109,123 @@
             <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-6">
               <span class="dot" aria-hidden="true"></span>
               <span class="topic-copy">
+                <span class="topic-name">洞察专家</span>
+                <span class="topic-meta">大桌面 AI 洞察 · 6 条</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="report" href="reports/2026-12-29/insight.html">查看日报</a></div>
+          </div>
+          <div class="items" id="all-items-6">
+          <article class="item is-open" id="all-t6-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Anthropic 回应 Claude Desktop 隐藏设备检测争议，称反滥用测试已关闭</span>
+                </span>
+                <span class="item-sum">北京时间 12 月 28 日，Anthropic 工程师称 Claude Desktop 的设备检测是一项已关闭的反滥用测试，用于发现批量账号和转售访问权限的人；GitHub 上的分析报告称，该检测由服务端远程控制，分析者未找到用户可自行关闭的开关</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i0"><p>事实：北京时间 12 月 28 日 03:55，Anthropic 工程师 Addy Osmani 在 X 上回应 Claude Desktop 内置设备检测模块 Umber Finch 的争议。他写道：「This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention.」
+GitHub 项目 LiteLoaderCC 在 12 月 25 日整理的分析报告中称，该检测由服务端远程开关控制，分析者没有找到用户可自行关闭的开关。检测涉及硬件标识、TPM 和安全启动状态、代理设置、调试和虚拟化环境，以及 5 秒内的键鼠事件次数。对 Windows 版 20.3155.1 的离线测试执行了 153 次系统查询，生成 136 个字段的报告；作者注明，这组数字来自离线测试，不能等同于 Claude 实际上报的内容。报告记录的一次真实交互中，服务端指定了 26 项检查，客户端最终提交了 20 个直接上报的字段。作者表示，尚不清楚服务端如何使用和保存这些结果。
+IT之家 12 月 28 日 14:39 报道，披露此事的 X 用户 @WildVariable01 还称 macOS 版也包含相同模块，相关文件仍留在客户端内。IT之家并称，Anthropic 尚未公开具体上报数据、数据保留期限，以及该测试是否直接导致封号。</p><p>推断：桌面 AI 客户端本身可以远程启用设备检测，用户对 AI 任务的授权并不等于同意这类检测。大桌面可以把硬件标识、安全状态、监听端口和输入事件归入可审计的隐私访问范围，在隐私设置中按应用记录读取时间和读取类别，并让企业管理员限制第三方客户端的这类行为。反滥用等用途仍可保留，但应用需要事先说明用途和数据保留时间。</p><ul class="links"><li><a href="https://x.com/addyosmani/status/2137276318526148657" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://www.ithome.com/1/048/431.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">腾讯 WorkBuddy Code 微信小程序上线，手机可向电脑派发任务并处理审批</span>
+                </span>
+                <span class="item-sum">腾讯 12 月 28 日宣布 WorkBuddy Code 微信小程序上线，用户可在微信里向自己的电脑派发任务、查看代码改动和处理审批；需登录同一账号并在电脑端打开远程控制</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i1"><p>事实：IT之家 12 月 28 日 15:32 报道，腾讯 WorkBuddy Code（原 CodeBuddy）官方当天宣布微信小程序上线。用户扫码绑定一次后，打开微信即可连接自己的电脑。腾讯表示：「手机端负责发起任务、补充上下文与追加指令，桌面 IDE 负责真正的执行；卡在权限确认、Plan 评审或 Agent 追问时，手机随时能当场决策；实时对话、过程透明、代码阅览与变更审阅同步可见。」
+手机端可以查看多台电脑的状态和历史任务，置顶或全文搜索历史对话，查看电脑上的源码和代码差异，并切换模型、模式和权限。审批弹层会写明内容和风险。微信聊天中的文件、手机文件、照片和视频都能作为上下文发送，用户也可以直接指定电脑上的文件或目录。Steer 会等当前步骤跑完再插入新指令，Interrupt 则立即停止任务。SSH 工作区同样支持对话。
+腾讯官方文档补充，小程序与电脑端须登录同一账号，并在电脑端打开「手机远程控制」。电脑关机、WorkBuddy Code 未启动或未打开该开关时，手机无法连接。上述报道和概览文档均未说明小程序的版本号；腾讯的介绍文档最后更新于 12 月 16 日，早于 12 月 28 日的上线公告。12 月 17 日日报报道过 WorkBuddy Code 5.0 的安全沙箱，这次新增的是微信远程控制入口。</p><p>推断：大桌面可以把手机端的远程任务控制做成系统级能力，统一接入本机运行的不同 Agent，避免每家 Agent 各做一套配对和通知。聊天文件直接转给电脑上的 Agent，适合办公场景，值得和大桌面的消息流转结合。手机远程修改权限的风险高于补充一条指令，可以为这类操作增加生物识别确认，并在电脑状态栏显示当前连接的手机，允许用户立即断开。</p><ul class="links"><li><a href="https://www.ithome.com/1/048/475.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li><li><a href="https://www.codebuddy.cn/docs/workbuddycodemini/quick-start/Overview" rel="noopener noreferrer" target="_blank">codebuddy.cn</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">Hermes Agent v1.1.2 测试在任务完成后建议设为定时任务，桌面端增加文件历史版本（新进展）</span>
+                </span>
+                <span class="item-sum">Hermes Agent v1.1.2 于北京时间 12 月 28 日 10:40 发布，部分新安装用户会在任务完成后收到定时执行建议；桌面端新增文件历史版本和记忆变更审核</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i2"><p>事实：Nous Research 在北京时间 12 月 28 日 10:40 发布 Hermes Agent v1.1.2，发布说明标注的日期为 12 月 27 日，称其为补丁版本，汇总了 v1.1.1 之后合并的 343 个拉取请求，覆盖 macOS、Windows、Linux 桌面应用、微软商店版本、命令行、Docker 和 Hermes Cloud。相比 12 月 28 日日报介绍的跨设备执行，新版本增加了以下功能。
+任务完成后，如果 Hermes 判断该任务适合重复执行，可以显示一张卡片，建议按计划再次运行。发布说明写道：「Nothing is saved unless you allow it, a chat gets at most one offer, and typing your next message dismisses the card.」目前只有共享使用数据的新安装参与这项测试，其中一半会看到该建议，已有安装和消息应用不参与。
+桌面端还增加了文件版本历史，支持预览、比较和恢复；Agent 展示的文件可以直接在资源管理器中定位。待写入的记忆变更有了审核对话框，受保护文件的写入审批卡片会显示具体改动。其他变化包括无需设置即可进行的跨机器群聊，以及 Windows 主机保存 SSH 机器。发布说明列出两项失败的测试，分别涉及桌面端核心功能和 Windows 安装与升级，发布时豁免了这两项测试。</p><p>推断：从已完成的任务中识别重复工作，可以降低普通用户创建自动化任务的门槛。大桌面可以在任务结束后提供一次性的定时执行建议，限制每段对话的建议次数，并在用户继续输入时自动收起。文件版本和记忆审核也可以由系统统一提供，让用户在同一个界面查看任一 Agent 改过哪些文件和记忆，并恢复到先前状态。</p><ul class="links"><li><a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2" rel="noopener noreferrer" target="_blank">github.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">Unsloth 发布 Dynamic v3.5，首批提供 Qwen4-35B-A3B 量化模型</span>
+                </span>
+                <span class="item-sum">Unsloth 发布 Dynamic v3.5，首批提供 Qwen4-35B-A3B 量化模型，官方称可在 16GB 内存上运行；部分较小的量化模型生成的推理长度最多达到 FP8 原模型的 1.5 倍</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i3"><p>事实：Unsloth 在北京时间 12 月 28 日 23:32 发帖宣布推出 Unsloth Dynamic v3.5，称 Qwen4 35B 的新 GGUF 文件可在 16GB 内存上运行。帖子开头写道：「Today, we're releasing the strongest Qwen4 GGUFs! Introducing Unsloth Dynamic v3.5」。Hugging Face 模型页也标注了 12 月 28 日的更新。
+官方文档称，使用开源的 Unsloth Desktop，可在 RTX 5090 上以每秒 400 多个 token 运行 Qwen4。Unsloth 表示，与其他供应商的量化版本相比，新版本推理过程减少 10% 至 20%，准确率更高，并能直接在 llama.cpp 中运行；每个量化版本在每项基准上至少运行 3 次。这些都是 Unsloth 自己的测试结果。
+文档中的 Terminal Bench 4.1 测试使用 100 万 token 上下文，最多 500 步。约一半运行需要超过 150 步或超过 512K 上下文。Unsloth 还发现，较小的量化模型有时能保持准确率，但推理长度最多达到 FP8 原模型的 1.5 倍。按照 Terminal Bench 2.1 原有时限回放，FP8 模型在每秒 50 个 token 时得分为 30.6%，每秒 200 个 token 时为 49.4%，不限时为 83.53%；UD-Q4_K_XL 对应得分为 24.3%、44.7% 和 80.52%。UD-Q5_K_S、UD-Q5_K_M 和 UD-Q6_K_XL 暂未更新，官方表示之后会更新。</p><p>推断：本地模型能否承担长时 Agent 任务，除了看模型文件大小和单轮准确率，还要看长上下文占用的内存、完成任务所需的总 token 数和耗时。大桌面的本地模型管理可以针对 16GB 内存的机型单独测试长上下文办公任务，并在推荐模型时同时标出内存需求、生成速度和适合的任务长度。Unsloth 发现部分较小的量化模型会生成更长的推理，这意味着更省内存的模型未必更快完成任务。</p><ul class="links"><li><a href="https://x.com/UnslothAI/status/2137572385423606208" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs" rel="noopener noreferrer" target="_blank">unsloth.ai</a></li><li><a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" rel="noopener noreferrer" target="_blank">huggingface.co</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">FastAPI 0.169.0 内置 MCP 支持，文档提醒原有接口的鉴权不会自动用于 MCP 工具</span>
+                </span>
+                <span class="item-sum">FastAPI 0.169.0 新增基于 FastMCP 的 app.mcp()，可把现有函数复用为 MCP 工具；原有 HTTP 接口通过依赖项实现的鉴权不适用于这些工具，需要单独配置身份验证</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i4"><p>事实：Python Web 框架 FastAPI 在北京时间 12 月 27 日 20:53 发布 0.169.0，新增基于 FastMCP 的 app.mcp()。FastAPI 官方账号当晚发帖称：「In simple cases, you can even reuse your existing path operation functions as MCP tools.」此前各期日报未覆盖这条动态。
+按官方文档，开发者安装带 MCP 扩展的 FastAPI 后，可通过 app.mcp() 在默认的 /mcp 路径创建服务，客户端使用 Streamable HTTP 连接。工具的说明和参数来自 Python 函数的文档字符串和类型标注；不使用依赖项的简单函数，可以同时作为普通 HTTP 接口和 MCP 工具。
+文档同时警告：「By default, anyone who can reach the MCP server can call its tools.」FastAPI 的依赖项，包括全局依赖项，不适用于 MCP 工具。即使某个 HTTP 接口通过依赖项要求身份验证，对应的 MCP 工具仍可能开放给调用者。只用 FastAPI Depends() 声明的参数，还可能被暴露成 MCP 客户端可自行传入的参数。开发者需要在创建 MCP 服务时单独配置 FastMCP 的身份验证。</p><p>推断：Web 框架开始内置 MCP，办公软件和内部系统把现有接口开放给 Agent 会越来越容易，原接口的权限却可能没有一并带过去。大桌面发现本机或企业内的 MCP 服务时，应把每个工具当作独立的访问入口做授权，不能因为同一应用的普通接口已有鉴权就默认放行。鸿蒙应用向系统 Agent 开放意图时，应用审核也可以检查这些 Agent 入口是否执行了原有的权限校验。</p><ul class="links"><li><a href="https://github.com/fastapi/fastapi/releases/tag/0.169.0" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://x.com/FastAPI/status/2137178581319229911" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://fastapi.tiangolo.com/tutorial/mcp/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">面向 Agent 的腾讯网盘开始发放内测名额，可为多个 Agent 提供共享存储</span>
+                </span>
+                <span class="item-sum">面向 Agent 的腾讯网盘 12 月 27 日开始发放内测名额，免费空间 5GB，可为 WorkBuddy、DeepSeek Harness、OpenClaw 等提供共享存储</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i5"><p>事实：IT之家 12 月 27 日 16:13 报道，腾讯网盘当天开始发放内测名额，消息来自网友反馈。免费用户有 5GB 空间，升级 Buddy One 会员后为 1024GB。腾讯在 10 月 29 日发布该产品并开放内测申请，此次是开始向用户发放名额，此前各期日报未覆盖。
+官方介绍称，腾讯网盘面向 Agent 使用，作为 WorkBuddy 套件统一的存储基座，「致力于将用户散落在不同设备、应用与生态间的上下文统一归集、整理并供 WorkBuddy 丝滑消费，沉淀高价值成果。」产品页面提供 WorkBuddy 资料库和腾讯文档的连接，支持 WorkBuddy 桌面版、DeepSeek Harness、OpenClaw 等 Agent，也支持通过 MCP 接入更多工具和添加自定义连接器。
+腾讯网盘官网的产品介绍为「连接多个 AI 应用 共享存储，聚合上下文」。官网还称，该产品内置与 WorkBuddy 相同的 AI 能力，提前归类资料和提炼要点，Agent「按设定的权限取用」文件。IT168 在 12 月 28 日 02:15 的报道中称，Buddy One 的定价和腾讯网盘正式开放时间尚未披露。各报道均未给出具体版本号。</p><p>推断：AI 厂商正在把多个 Agent 共用的资料库做成独立产品，以此承接跨应用、跨设备的任务接力。大桌面已有本地文件和跨设备协同能力，可以为不同 Agent 提供统一的任务资料空间，保存输入资料和生成结果。多个 Agent 共用资料时，需要按 Agent、文件夹和读写类型分别授权，并记录是哪个 Agent 生成或修改了文件；用户删除其中一个应用的数据时，也要说明共享副本和由这些数据生成的记忆是否一并删除。</p><ul class="links"><li><a href="https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqpxf0667483.shtml" rel="noopener noreferrer" target="_blank">finance.sina.com.cn</a></li><li><a href="https://drive.tencent.com" rel="noopener noreferrer" target="_blank">drive.tencent.com</a></li><li><a href="https://software.it168.com/a2026/1228/6969/000006969084.shtml" rel="noopener noreferrer" target="_blank">software.it168.com</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        <section class="topic is-open" id="all-topic-7" style="--branch:#b45309">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-7">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
                 <span class="topic-name">GitHub 涨星</span>
                 <span class="topic-meta">GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-29）</span>
               </span>
@@ -1115,10 +1233,10 @@
             </button>
             <div class="topic-links"><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div>
           </div>
-          <div class="items" id="all-items-6">
-          <article class="item is-open" id="all-t6-i0">
+          <div class="items" id="all-items-7">
+          <article class="item is-open" id="all-t7-i0">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">HeyPuter/everything 第 1</span>
@@ -1129,11 +1247,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i0"><p>Puter 团队从头重写常用商业软件的开源合集，包含办公、协作、设计等应用，JavaScript。前一期也在榜上。 本期榜首涨幅 +2,780，第 50 名 +84；共 23 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/HeyPuter/everything" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i0"><p>Puter 团队从头重写常用商业软件的开源合集，包含办公、协作、设计等应用，JavaScript。前一期也在榜上。 本期榜首涨幅 +2,780，第 50 名 +84；共 23 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/HeyPuter/everything" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i1">
+          <article class="item is-open" id="all-t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">Panniantong/Agent-Reach 第 2</span>
@@ -1144,11 +1262,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i1"><p>让 AI 智能体读取和搜索整个互联网的命令行工具，覆盖 Twitter、Reddit、YouTube、GitHub、B 站、小红书，不用付 API 费用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i1"><p>让 AI 智能体读取和搜索整个互联网的命令行工具，覆盖 Twitter、Reddit、YouTube、GitHub、B 站、小红书，不用付 API 费用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i2">
+          <article class="item is-open" id="all-t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">Thysrael/Horizon 第 3</span>
@@ -1159,11 +1277,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i2"><p>用 AI 生成中英文每日简报的个人新闻雷达，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Thysrael/Horizon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i2"><p>用 AI 生成中英文每日简报的个人新闻雷达，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Thysrael/Horizon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i3">
+          <article class="item is-open" id="all-t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">BitterSecurity/Decepticon 第 4</span>
@@ -1174,11 +1292,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i3"><p>面向红队的自主黑客智能体，Python。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i3"><p>面向红队的自主黑客智能体，Python。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i4">
+          <article class="item is-open" id="all-t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">0x0funky/agent-sprite-forge 第 5</span>
@@ -1189,14 +1307,14 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i4"><p>按需求生成 2D 游戏美术的智能体技能，可做角色、动作、地图和能在浏览器里玩的小游戏，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/0x0funky/agent-sprite-forge" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i4"><p>按需求生成 2D 游戏美术的智能体技能，可做角色、动作、地图和能在浏览器里玩的小游戏，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/0x0funky/agent-sprite-forge" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
           </div>
         </section>
         </div>
         <article class="closing-card" id="closing-summary">
           <h2>今日总结</h2>
-          <p>今天最受关注的争议是 Claude Desktop 未公开的设备检查：Anthropic 停用了 Umber Finch，公司员工和几家竞争对手的高管都公开批评这项测试，另一项新基准也显示，研究智能体还不能可靠地执行用户的取消指令。与此同时，华硕预告 CES 2027 将展示跨应用、跨设备协调任务的 Zenni Agents，高通 CEO 强调本地模型和智能体之间的协作，周鸿祎预测个人和家庭的主权 AI 会增多，PC 厂商和芯片厂商都在争取智能体的使用入口。开发工具方面，OpenAI Codex Cloud 让用户在浏览器里预览 iOS 应用，Perplexity 称其桌面端和命令行编程工具 10 天用量超过 3 万亿 token，Kimi 也上线了面向编程和智能体任务的低价模型 K3.2 Flash。硬件政策上，美国将禁止 Nvidia 向中国销售 Blackwell 芯片，同时把长鑫存储移出中国军事企业清单，PC 厂商因此多了一个内存供应来源。GitHub 涨星榜上，Puter 团队重写常用商业软件的开源合集排在第一，其中包括办公、协作和设计应用。对 PC 操作系统和 AI 桌面来说，接下来要让不同厂商的智能体跨应用协作，在系统层面公开并控制它们读取设备信息的范围，并确保用户取消任务后智能体确实停止。</p>
+          <p>今天最受关注的争议是 Claude Desktop 未公开的设备检查：Anthropic 停用了 Umber Finch，公司员工和几家竞争对手的高管都公开批评这项测试，另一项新基准也显示，研究智能体还不能可靠地执行用户的取消指令。与此同时，华硕预告 CES 2027 将展示跨应用、跨设备协调任务的 Zenni Agents，高通 CEO 强调本地模型和智能体之间的协作，周鸿祎预测个人和家庭的主权 AI 会增多，PC 厂商和芯片厂商都在争取智能体的使用入口。腾讯 12 月 28 日上线 WorkBuddy Code 微信小程序，用户可在微信里向自己的电脑派发任务和处理审批；面向多个 Agent 共享资料的腾讯网盘也开始发放内测名额，免费空间为 5GB。Unsloth 发布 Dynamic v3.5 量化版本，称首批 Qwen4-35B-A3B 模型可在 16GB 内存上运行。开发工具方面，OpenAI Codex Cloud 让用户在浏览器里预览 iOS 应用，Perplexity 称其桌面端和命令行编程工具 10 天用量超过 3 万亿 token，Kimi 也上线了面向编程和智能体任务的低价模型 K3.2 Flash。Hermes Agent v1.1.2 开始测试在任务完成后建议用户将任务设为定时执行，并为桌面端增加文件历史版本和记忆变更审核。FastAPI 0.169.0 内置了 MCP 支持，官方文档提醒原有接口的鉴权不会自动用于 MCP 工具。硬件政策上，美国将禁止 Nvidia 向中国销售 Blackwell 芯片，同时把长鑫存储移出中国军事企业清单，PC 厂商因此多了一个内存供应来源。GitHub 涨星榜上，Puter 团队重写常用商业软件的开源合集排在第一，其中包括办公、协作和设计应用。对 PC 操作系统和 AI 桌面来说，接下来要让不同厂商的智能体跨应用协作，在系统层面公开并控制它们读取设备信息的范围，为每个 MCP 工具和共享资料单独设置权限，确保用户取消任务后智能体确实停止，并允许用户恢复被智能体改动的文件。</p>
         </article>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-0" aria-labelledby="tab-0">
@@ -1710,11 +1828,118 @@
         </div>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-6" aria-labelledby="tab-6">
-        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-29）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="panel-meta"><p>大桌面 AI 洞察 · 6 条</p><div><a href="reports/2026-12-29/insight.html">查看日报</a></div></div>
         <div class="items">
           <article class="item is-open" id="t6-i0">
             <div class="item-head">
               <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">Anthropic 回应 Claude Desktop 隐藏设备检测争议，称反滥用测试已关闭</span>
+                </span>
+                <span class="item-sum">北京时间 12 月 28 日，Anthropic 工程师称 Claude Desktop 的设备检测是一项已关闭的反滥用测试，用于发现批量账号和转售访问权限的人；GitHub 上的分析报告称，该检测由服务端远程控制，分析者未找到用户可自行关闭的开关</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i0"><p>事实：北京时间 12 月 28 日 03:55，Anthropic 工程师 Addy Osmani 在 X 上回应 Claude Desktop 内置设备检测模块 Umber Finch 的争议。他写道：「This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention.」
+GitHub 项目 LiteLoaderCC 在 12 月 25 日整理的分析报告中称，该检测由服务端远程开关控制，分析者没有找到用户可自行关闭的开关。检测涉及硬件标识、TPM 和安全启动状态、代理设置、调试和虚拟化环境，以及 5 秒内的键鼠事件次数。对 Windows 版 20.3155.1 的离线测试执行了 153 次系统查询，生成 136 个字段的报告；作者注明，这组数字来自离线测试，不能等同于 Claude 实际上报的内容。报告记录的一次真实交互中，服务端指定了 26 项检查，客户端最终提交了 20 个直接上报的字段。作者表示，尚不清楚服务端如何使用和保存这些结果。
+IT之家 12 月 28 日 14:39 报道，披露此事的 X 用户 @WildVariable01 还称 macOS 版也包含相同模块，相关文件仍留在客户端内。IT之家并称，Anthropic 尚未公开具体上报数据、数据保留期限，以及该测试是否直接导致封号。</p><p>推断：桌面 AI 客户端本身可以远程启用设备检测，用户对 AI 任务的授权并不等于同意这类检测。大桌面可以把硬件标识、安全状态、监听端口和输入事件归入可审计的隐私访问范围，在隐私设置中按应用记录读取时间和读取类别，并让企业管理员限制第三方客户端的这类行为。反滥用等用途仍可保留，但应用需要事先说明用途和数据保留时间。</p><ul class="links"><li><a href="https://x.com/addyosmani/status/2137276318526148657" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://www.ithome.com/1/048/431.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">腾讯 WorkBuddy Code 微信小程序上线，手机可向电脑派发任务并处理审批</span>
+                </span>
+                <span class="item-sum">腾讯 12 月 28 日宣布 WorkBuddy Code 微信小程序上线，用户可在微信里向自己的电脑派发任务、查看代码改动和处理审批；需登录同一账号并在电脑端打开远程控制</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i1"><p>事实：IT之家 12 月 28 日 15:32 报道，腾讯 WorkBuddy Code（原 CodeBuddy）官方当天宣布微信小程序上线。用户扫码绑定一次后，打开微信即可连接自己的电脑。腾讯表示：「手机端负责发起任务、补充上下文与追加指令，桌面 IDE 负责真正的执行；卡在权限确认、Plan 评审或 Agent 追问时，手机随时能当场决策；实时对话、过程透明、代码阅览与变更审阅同步可见。」
+手机端可以查看多台电脑的状态和历史任务，置顶或全文搜索历史对话，查看电脑上的源码和代码差异，并切换模型、模式和权限。审批弹层会写明内容和风险。微信聊天中的文件、手机文件、照片和视频都能作为上下文发送，用户也可以直接指定电脑上的文件或目录。Steer 会等当前步骤跑完再插入新指令，Interrupt 则立即停止任务。SSH 工作区同样支持对话。
+腾讯官方文档补充，小程序与电脑端须登录同一账号，并在电脑端打开「手机远程控制」。电脑关机、WorkBuddy Code 未启动或未打开该开关时，手机无法连接。上述报道和概览文档均未说明小程序的版本号；腾讯的介绍文档最后更新于 12 月 16 日，早于 12 月 28 日的上线公告。12 月 17 日日报报道过 WorkBuddy Code 5.0 的安全沙箱，这次新增的是微信远程控制入口。</p><p>推断：大桌面可以把手机端的远程任务控制做成系统级能力，统一接入本机运行的不同 Agent，避免每家 Agent 各做一套配对和通知。聊天文件直接转给电脑上的 Agent，适合办公场景，值得和大桌面的消息流转结合。手机远程修改权限的风险高于补充一条指令，可以为这类操作增加生物识别确认，并在电脑状态栏显示当前连接的手机，允许用户立即断开。</p><ul class="links"><li><a href="https://www.ithome.com/1/048/475.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li><li><a href="https://www.codebuddy.cn/docs/workbuddycodemini/quick-start/Overview" rel="noopener noreferrer" target="_blank">codebuddy.cn</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">Hermes Agent v1.1.2 测试在任务完成后建议设为定时任务，桌面端增加文件历史版本（新进展）</span>
+                </span>
+                <span class="item-sum">Hermes Agent v1.1.2 于北京时间 12 月 28 日 10:40 发布，部分新安装用户会在任务完成后收到定时执行建议；桌面端新增文件历史版本和记忆变更审核</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i2"><p>事实：Nous Research 在北京时间 12 月 28 日 10:40 发布 Hermes Agent v1.1.2，发布说明标注的日期为 12 月 27 日，称其为补丁版本，汇总了 v1.1.1 之后合并的 343 个拉取请求，覆盖 macOS、Windows、Linux 桌面应用、微软商店版本、命令行、Docker 和 Hermes Cloud。相比 12 月 28 日日报介绍的跨设备执行，新版本增加了以下功能。
+任务完成后，如果 Hermes 判断该任务适合重复执行，可以显示一张卡片，建议按计划再次运行。发布说明写道：「Nothing is saved unless you allow it, a chat gets at most one offer, and typing your next message dismisses the card.」目前只有共享使用数据的新安装参与这项测试，其中一半会看到该建议，已有安装和消息应用不参与。
+桌面端还增加了文件版本历史，支持预览、比较和恢复；Agent 展示的文件可以直接在资源管理器中定位。待写入的记忆变更有了审核对话框，受保护文件的写入审批卡片会显示具体改动。其他变化包括无需设置即可进行的跨机器群聊，以及 Windows 主机保存 SSH 机器。发布说明列出两项失败的测试，分别涉及桌面端核心功能和 Windows 安装与升级，发布时豁免了这两项测试。</p><p>推断：从已完成的任务中识别重复工作，可以降低普通用户创建自动化任务的门槛。大桌面可以在任务结束后提供一次性的定时执行建议，限制每段对话的建议次数，并在用户继续输入时自动收起。文件版本和记忆审核也可以由系统统一提供，让用户在同一个界面查看任一 Agent 改过哪些文件和记忆，并恢复到先前状态。</p><ul class="links"><li><a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2" rel="noopener noreferrer" target="_blank">github.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">Unsloth 发布 Dynamic v3.5，首批提供 Qwen4-35B-A3B 量化模型</span>
+                </span>
+                <span class="item-sum">Unsloth 发布 Dynamic v3.5，首批提供 Qwen4-35B-A3B 量化模型，官方称可在 16GB 内存上运行；部分较小的量化模型生成的推理长度最多达到 FP8 原模型的 1.5 倍</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i3"><p>事实：Unsloth 在北京时间 12 月 28 日 23:32 发帖宣布推出 Unsloth Dynamic v3.5，称 Qwen4 35B 的新 GGUF 文件可在 16GB 内存上运行。帖子开头写道：「Today, we're releasing the strongest Qwen4 GGUFs! Introducing Unsloth Dynamic v3.5」。Hugging Face 模型页也标注了 12 月 28 日的更新。
+官方文档称，使用开源的 Unsloth Desktop，可在 RTX 5090 上以每秒 400 多个 token 运行 Qwen4。Unsloth 表示，与其他供应商的量化版本相比，新版本推理过程减少 10% 至 20%，准确率更高，并能直接在 llama.cpp 中运行；每个量化版本在每项基准上至少运行 3 次。这些都是 Unsloth 自己的测试结果。
+文档中的 Terminal Bench 4.1 测试使用 100 万 token 上下文，最多 500 步。约一半运行需要超过 150 步或超过 512K 上下文。Unsloth 还发现，较小的量化模型有时能保持准确率，但推理长度最多达到 FP8 原模型的 1.5 倍。按照 Terminal Bench 2.1 原有时限回放，FP8 模型在每秒 50 个 token 时得分为 30.6%，每秒 200 个 token 时为 49.4%，不限时为 83.53%；UD-Q4_K_XL 对应得分为 24.3%、44.7% 和 80.52%。UD-Q5_K_S、UD-Q5_K_M 和 UD-Q6_K_XL 暂未更新，官方表示之后会更新。</p><p>推断：本地模型能否承担长时 Agent 任务，除了看模型文件大小和单轮准确率，还要看长上下文占用的内存、完成任务所需的总 token 数和耗时。大桌面的本地模型管理可以针对 16GB 内存的机型单独测试长上下文办公任务，并在推荐模型时同时标出内存需求、生成速度和适合的任务长度。Unsloth 发现部分较小的量化模型会生成更长的推理，这意味着更省内存的模型未必更快完成任务。</p><ul class="links"><li><a href="https://x.com/UnslothAI/status/2137572385423606208" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs" rel="noopener noreferrer" target="_blank">unsloth.ai</a></li><li><a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" rel="noopener noreferrer" target="_blank">huggingface.co</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">FastAPI 0.169.0 内置 MCP 支持，文档提醒原有接口的鉴权不会自动用于 MCP 工具</span>
+                </span>
+                <span class="item-sum">FastAPI 0.169.0 新增基于 FastMCP 的 app.mcp()，可把现有函数复用为 MCP 工具；原有 HTTP 接口通过依赖项实现的鉴权不适用于这些工具，需要单独配置身份验证</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i4"><p>事实：Python Web 框架 FastAPI 在北京时间 12 月 27 日 20:53 发布 0.169.0，新增基于 FastMCP 的 app.mcp()。FastAPI 官方账号当晚发帖称：「In simple cases, you can even reuse your existing path operation functions as MCP tools.」此前各期日报未覆盖这条动态。
+按官方文档，开发者安装带 MCP 扩展的 FastAPI 后，可通过 app.mcp() 在默认的 /mcp 路径创建服务，客户端使用 Streamable HTTP 连接。工具的说明和参数来自 Python 函数的文档字符串和类型标注；不使用依赖项的简单函数，可以同时作为普通 HTTP 接口和 MCP 工具。
+文档同时警告：「By default, anyone who can reach the MCP server can call its tools.」FastAPI 的依赖项，包括全局依赖项，不适用于 MCP 工具。即使某个 HTTP 接口通过依赖项要求身份验证，对应的 MCP 工具仍可能开放给调用者。只用 FastAPI Depends() 声明的参数，还可能被暴露成 MCP 客户端可自行传入的参数。开发者需要在创建 MCP 服务时单独配置 FastMCP 的身份验证。</p><p>推断：Web 框架开始内置 MCP，办公软件和内部系统把现有接口开放给 Agent 会越来越容易，原接口的权限却可能没有一并带过去。大桌面发现本机或企业内的 MCP 服务时，应把每个工具当作独立的访问入口做授权，不能因为同一应用的普通接口已有鉴权就默认放行。鸿蒙应用向系统 Agent 开放意图时，应用审核也可以检查这些 Agent 入口是否执行了原有的权限校验。</p><ul class="links"><li><a href="https://github.com/fastapi/fastapi/releases/tag/0.169.0" rel="noopener noreferrer" target="_blank">github.com</a></li><li><a href="https://x.com/FastAPI/status/2137178581319229911" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://fastapi.tiangolo.com/tutorial/mcp/" rel="noopener noreferrer" target="_blank">fastapi.tiangolo.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">面向 Agent 的腾讯网盘开始发放内测名额，可为多个 Agent 提供共享存储</span>
+                </span>
+                <span class="item-sum">面向 Agent 的腾讯网盘 12 月 27 日开始发放内测名额，免费空间 5GB，可为 WorkBuddy、DeepSeek Harness、OpenClaw 等提供共享存储</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i5"><p>事实：IT之家 12 月 27 日 16:13 报道，腾讯网盘当天开始发放内测名额，消息来自网友反馈。免费用户有 5GB 空间，升级 Buddy One 会员后为 1024GB。腾讯在 10 月 29 日发布该产品并开放内测申请，此次是开始向用户发放名额，此前各期日报未覆盖。
+官方介绍称，腾讯网盘面向 Agent 使用，作为 WorkBuddy 套件统一的存储基座，「致力于将用户散落在不同设备、应用与生态间的上下文统一归集、整理并供 WorkBuddy 丝滑消费，沉淀高价值成果。」产品页面提供 WorkBuddy 资料库和腾讯文档的连接，支持 WorkBuddy 桌面版、DeepSeek Harness、OpenClaw 等 Agent，也支持通过 MCP 接入更多工具和添加自定义连接器。
+腾讯网盘官网的产品介绍为「连接多个 AI 应用 共享存储，聚合上下文」。官网还称，该产品内置与 WorkBuddy 相同的 AI 能力，提前归类资料和提炼要点，Agent「按设定的权限取用」文件。IT168 在 12 月 28 日 02:15 的报道中称，Buddy One 的定价和腾讯网盘正式开放时间尚未披露。各报道均未给出具体版本号。</p><p>推断：AI 厂商正在把多个 Agent 共用的资料库做成独立产品，以此承接跨应用、跨设备的任务接力。大桌面已有本地文件和跨设备协同能力，可以为不同 Agent 提供统一的任务资料空间，保存输入资料和生成结果。多个 Agent 共用资料时，需要按 Agent、文件夹和读写类型分别授权，并记录是哪个 Agent 生成或修改了文件；用户删除其中一个应用的数据时，也要说明共享副本和由这些数据生成的记忆是否一并删除。</p><ul class="links"><li><a href="https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqpxf0667483.shtml" rel="noopener noreferrer" target="_blank">finance.sina.com.cn</a></li><li><a href="https://drive.tencent.com" rel="noopener noreferrer" target="_blank">drive.tencent.com</a></li><li><a href="https://software.it168.com/a2026/1228/6969/000006969084.shtml" rel="noopener noreferrer" target="_blank">software.it168.com</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-7" aria-labelledby="tab-7">
+        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-29）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t7-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">HeyPuter/everything 第 1</span>
@@ -1725,11 +1950,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i0"><p>Puter 团队从头重写常用商业软件的开源合集，包含办公、协作、设计等应用，JavaScript。前一期也在榜上。 本期榜首涨幅 +2,780，第 50 名 +84；共 23 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/HeyPuter/everything" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i0"><p>Puter 团队从头重写常用商业软件的开源合集，包含办公、协作、设计等应用，JavaScript。前一期也在榜上。 本期榜首涨幅 +2,780，第 50 名 +84；共 23 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/HeyPuter/everything" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i1">
+          <article class="item is-open" id="t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">Panniantong/Agent-Reach 第 2</span>
@@ -1740,11 +1965,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i1"><p>让 AI 智能体读取和搜索整个互联网的命令行工具，覆盖 Twitter、Reddit、YouTube、GitHub、B 站、小红书，不用付 API 费用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i1"><p>让 AI 智能体读取和搜索整个互联网的命令行工具，覆盖 Twitter、Reddit、YouTube、GitHub、B 站、小红书，不用付 API 费用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i2">
+          <article class="item is-open" id="t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">Thysrael/Horizon 第 3</span>
@@ -1755,11 +1980,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i2"><p>用 AI 生成中英文每日简报的个人新闻雷达，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Thysrael/Horizon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i2"><p>用 AI 生成中英文每日简报的个人新闻雷达，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Thysrael/Horizon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i3">
+          <article class="item is-open" id="t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">BitterSecurity/Decepticon 第 4</span>
@@ -1770,11 +1995,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i3"><p>面向红队的自主黑客智能体，Python。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i3"><p>面向红队的自主黑客智能体，Python。相对上一期榜单是新进榜。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i4">
+          <article class="item is-open" id="t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">0x0funky/agent-sprite-forge 第 5</span>
@@ -1785,7 +2010,7 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i4"><p>按需求生成 2D 游戏美术的智能体技能，可做角色、动作、地图和能在浏览器里玩的小游戏，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/0x0funky/agent-sprite-forge" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i4"><p>按需求生成 2D 游戏美术的智能体技能，可做角色、动作、地图和能在浏览器里玩的小游戏，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/0x0funky/agent-sprite-forge" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
         </div>
       </section>
