@@ -1,5 +1,100 @@
 [
  {
+  "date": "2026-12-29",
+  "topics": [
+   "AI 行业简报",
+   "科技高管观点",
+   "PC 行业动向",
+   "Apple 洞察",
+   "X 热门新点子",
+   "AI 大拿言论",
+   "GitHub 涨星"
+  ],
+  "summary": "Claude Desktop 中未公开的设备检查工具被曝光后，Anthropic 已将其停用，桌面 AI 应用的数据采集引发争议。华硕将在 CES 2027 展示跨应用、跨设备的 Zenni Agents，高通和周鸿祎也谈到了本地模型及个人智能体。OpenAI Codex Cloud 上线 iOS 应用预览，Perplexity 自报其编程工具 10 天用量超过 3 万亿 token。美国将禁止 Nvidia 向中国销售 Blackwell 芯片，并把长鑫存储移出中国军事企业清单。GitHub 当日涨星第一是 Puter 团队的开源软件合集 HeyPuter/everything，新增 2,780 星。",
+  "closing": "今天最受关注的争议是 Claude Desktop 未公开的设备检查：Anthropic 停用了 Umber Finch，公司员工和几家竞争对手的高管都公开批评这项测试，另一项新基准也显示，研究智能体还不能可靠地执行用户的取消指令。与此同时，华硕预告 CES 2027 将展示跨应用、跨设备协调任务的 Zenni Agents，高通 CEO 强调本地模型和智能体之间的协作，周鸿祎预测个人和家庭的主权 AI 会增多，PC 厂商和芯片厂商都在争取智能体的使用入口。开发工具方面，OpenAI Codex Cloud 让用户在浏览器里预览 iOS 应用，Perplexity 称其桌面端和命令行编程工具 10 天用量超过 3 万亿 token，Kimi 也上线了面向编程和智能体任务的低价模型 K3.2 Flash。硬件政策上，美国将禁止 Nvidia 向中国销售 Blackwell 芯片，同时把长鑫存储移出中国军事企业清单，PC 厂商因此多了一个内存供应来源。GitHub 涨星榜上，Puter 团队重写常用商业软件的开源合集排在第一，其中包括办公、协作和设计应用。对 PC 操作系统和 AI 桌面来说，接下来要让不同厂商的智能体跨应用协作，在系统层面公开并控制它们读取设备信息的范围，并确保用户取消任务后智能体确实停止。",
+  "reports": [
+   {
+    "name": "AI 行业简报",
+    "href": "reports/2026-12-29/brief.html"
+   },
+   {
+    "name": "科技高管观点",
+    "href": "reports/2026-12-29/exec.html"
+   },
+   {
+    "name": "PC 行业动向",
+    "href": "reports/2026-12-29/pc.html"
+   },
+   {
+    "name": "Apple 洞察",
+    "href": "reports/2026-12-29/apple.html"
+   },
+   {
+    "name": "X 热门新点子",
+    "href": "reports/2026-12-29/x-ideas.html"
+   },
+   {
+    "name": "AI 大拿言论",
+    "href": "reports/2026-12-29/ai-leaders.html"
+   },
+   {
+    "name": "GitHub 涨星",
+    "href": "github-trend/index.html"
+   }
+  ],
+  "lines": [
+   {
+    "topic": "AI 行业简报",
+    "text": "美国禁止 Nvidia 向中国销售 Blackwell 芯片的法案将生效；AI 安全实验室 Irregular 完成 2 亿美元 B 轮融资。",
+    "image": "",
+    "image_src": "",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/nvidias-130-billion-forecast-already-144728366.html"
+   },
+   {
+    "topic": "科技高管观点",
+    "text": "Anthropic 员工 Addy Osmani 承认 Claude Desktop 的设备检测收集过度，OpenAI 和 Replit 高管也批评此事。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/addyosmani/status/2137628884996886744"
+   },
+   {
+    "topic": "PC 行业动向",
+    "text": "华硕将在 CES 2027 展示 Zenni Agents，定位为理解用户意图、跨应用跨设备协调任务的智能层。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.neowin.net/news/asus-teases-new-zenbook-duo-dual-screen-laptop-ahead-of-ces-2027/"
+   },
+   {
+    "topic": "Apple 洞察",
+    "text": "OpenAI Codex Cloud 可在浏览器中实时预览 iPhone 和 iPad 应用，构建、签名和安装到设备仍需 Mac 与 Xcode。",
+    "image": "",
+    "image_src": "",
+    "link": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+   },
+   {
+    "topic": "X 热门新点子",
+    "text": "Perplexity CEO 自报其编程工具上线 10 天用量超过 3 万亿 token，覆盖 Mac、Windows 和命令行。",
+    "image": "",
+    "image_src": "",
+    "link": "https://x.com/AravSrinivas/status/2137596350699278678"
+   },
+   {
+    "topic": "AI 大拿言论",
+    "text": "周鸿祎预测 2027 年是主权 AI 之年；高通 CEO 强调本地模型和智能体协作，Kimi K3.2 Flash 上线 API。",
+    "image": "",
+    "image_src": "",
+    "link": "https://www.sina.cn/news/detail/5381078039661858.html"
+   },
+   {
+    "topic": "GitHub 涨星",
+    "text": "HeyPuter/everything 当日新增 2,780 星登顶，这是 Puter 团队重写常用商业软件的开源合集。",
+    "image": "",
+    "image_src": "",
+    "link": "https://github.com/HeyPuter/everything"
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "topics": [
    "AI 行业简报",
