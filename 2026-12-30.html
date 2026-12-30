@@ -527,7 +527,8 @@
         <button type="button" class="tab" role="tab" id="tab-3" data-topic="3" aria-selected="false" aria-controls="topic-3" tabindex="-1">Apple 洞察</button>
         <button type="button" class="tab" role="tab" id="tab-4" data-topic="4" aria-selected="false" aria-controls="topic-4" tabindex="-1">X 热门新点子</button>
         <button type="button" class="tab" role="tab" id="tab-5" data-topic="5" aria-selected="false" aria-controls="topic-5" tabindex="-1">AI 大拿言论</button>
-        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">GitHub 涨星</button>
+        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">洞察专家</button>
+        <button type="button" class="tab" role="tab" id="tab-7" data-topic="7" aria-selected="false" aria-controls="topic-7" tabindex="-1">GitHub 涨星</button>
       </div>
       <div class="tab-panels">
       <section class="tab-panel is-active" role="tabpanel" id="panel-all" aria-labelledby="tab-all">
@@ -1153,6 +1154,118 @@
             <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-6">
               <span class="dot" aria-hidden="true"></span>
               <span class="topic-copy">
+                <span class="topic-name">洞察专家</span>
+                <span class="topic-meta">大桌面 AI 洞察 · 6 条</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="report" href="reports/2026-12-30/insight.html">查看日报</a></div>
+          </div>
+          <div class="items" id="all-items-6">
+          <article class="item is-open" id="all-t6-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">deepin 发布 deepin 27 前瞻，计划用隔离空间运行 Agent，并向第三方 Agent 开放系统上下文</span>
+                </span>
+                <span class="item-sum">deepin 12 月 28 日发布 deepin 27 前瞻，计划让 Agent 在隔离空间运行，并向经用户授权的第三方 Agent 开放系统上下文；Agent 的修改需经用户确认才写入文件</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i0"><p>事实：deepin 于 12 月 28 日在深度科技社区发布「deepin 27 前瞻：把操作系统，做成所有 Agent 的安全底座」，IT之家 12 月 29 日 16:20（北京时间）作了报道。这是一份规划，deepin 写道：「模型负责“聪明”，系统才负责“可控”。」方案把控制面和执行面分开：控制面确认行动者身份、发放授权并记录过程，执行面在沙箱里处理文件、进程、网络和模型调用。每次任务单独授权，授权限定可执行的操作、可访问的目录和失效时间，默认拒绝未授权操作。</p><p>事实：用户可在自己的空间继续工作，小U同学则在独立的「智行空间」里并行操作浏览器和桌面软件，官方称之为「双子空间」。这一设计要求「不抢鼠标键盘」，用户可通过侧边小窗查看进度并随时接管。Agent 产生的修改先留在隔离层，系统生成变更清单，用户确认后才写入真实文件。主动预办默认只读，系统会根据用户当前焦点、静默时段和提醒频率决定何时提示；对外发送、修改日程等操作默认需要确认，高风险操作无人响应时自动拒绝并留痕。
+系统记忆分事件、摘要、偏好和派生四层，默认只保存在本机，跨端共享需要明确授权，删除原始记录时派生内容一并消失。同类操作做满 3 次，系统会主动提议将其固化为自动任务或个人 Skill。经用户授权，ChatGPT、Claude、WorkBuddy、QwenWork 等第三方 Agent 可通过标准 Skill / MCP 接口使用同一套上下文、记忆和安全能力。官方尚未给出这些功能的具体上线日期，路线从统一身份和授权开始，再到可重复验证的隔离机制，最后扩展生态。</p><p>推断：deepin 把自有助手和第三方 Agent 放在同一套系统权限下管理，大桌面也需要同时支持小艺和第三方办公 Agent。大桌面可以先定义统一的任务授权，按任务限定目录、操作和时长，再让用户在一个变更清单里审核文件修改。只读预演适合文件整理和会议准备；浏览器中的提交、发送等操作难以放进隔离层，仍要在执行前确认。</p><ul class="links"><li><a href="https://www.deepin.org/zh/deepin-27-preview-agent-os/" rel="noopener noreferrer" target="_blank">deepin.org</a></li><li><a href="https://www.ithome.com/1/049/223.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">鸿蒙电脑端千问上线工作助理千问GO，可在本地电脑查找和整理文件</span>
+                </span>
+                <span class="item-sum">鸿蒙电脑端千问近期上线工作助理千问GO，可在本地电脑查找和整理文件，手机与电脑碰一碰可把照片或文件传入千问对话框</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i1"><p>事实：投资界 12 月 29 日 13:18（北京时间）更新了一篇关于鸿蒙电脑端千问的报道，驱动中国上也有内容相同的文章。文章称，鸿蒙电脑端千问近期上线工作助理千问GO，首次支持接入本地电脑办公，未说明具体上线日期和客户端版本。用户可以说「把上周改过的方案整理成一个文件夹」，由千问GO在本地电脑中查找文件并整理。它也可以把耗时较长的任务交给云端电脑执行。
+文章列出 150 余项技能，涵盖 Office 办公、内容创作和数据分析，另有 18 项连接，用于把常用应用和服务接进对话。定时任务可用于每天早上整理待办或定时汇报进度。千问还接入了鸿蒙的「碰一碰」，手机与电脑一碰，照片或文件就直接进入千问对话框，用户随后可以让它把图中的表格整理成 Excel。用户可在鸿蒙电脑华为应用市场下载或更新千问。报道没有说明本地文件的授权范围。</p><p>推断：第三方 AI 应用已经能直接使用鸿蒙电脑上的本地文件，以及手机与电脑之间的传输能力。大桌面可以向第三方 Agent 提供统一的文件查找和跨设备传输入口，让用户看到每次操作读取和改动了哪些文件。如果千问把任务转到云端电脑执行，系统还应提示哪些本地文件会被上传。</p><ul class="links"><li><a href="https://news.pedaily.cn/20261229/146662.shtml" rel="noopener noreferrer" target="_blank">news.pedaily.cn</a></li><li><a href="https://www.qudong.com/article/532665.html" rel="noopener noreferrer" target="_blank">qudong.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">三星电子在设备体验部门部署自研办公 Agent SPICA，包含桌面应用和浏览器扩展</span>
+                </span>
+                <span class="item-sum">三星电子已向设备体验部门员工部署自研办公 Agent SPICA，桌面应用处理本地文件和电脑任务，浏览器扩展在员工使用网站时提供帮助</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i2"><p>事实：12 月 29 日，首尔经济日报援引业内消息报道，三星电子此前通过内部网络宣布引入办公 AI 智能体 SPICA，现已全面部署给设备体验（DX）部门员工。该部门负责智能手机、电视和家电等产品。这是三星电子首次部署此类办公 Agent。《每日经济》同日报道，SPICA 由三星自研，12 月 1 日起已向 DX 部门员工发放，员工可自行下载并安装到工作电脑上。
+SPICA 有两种形态：桌面应用处理 PC 上的本地文件和电脑任务，浏览器扩展在员工使用网站时提供帮助。IT之家援引韩国《电子新闻》报道，员工用自然语言下达指令，SPICA 可完成资料收集和分析等重复工作。三星将根据情况决定是否扩展到半导体业务所在的 DS 部门。今年 6 月起，三星已向员工开放 Google Gemini、Anthropic Claude 和 OpenAI ChatGPT 等外部生成式 AI。报道未披露部署人数和使用数据。</p><p>推断：企业办公 Agent 需要同时覆盖本地文件和网页业务系统，三星目前用两个组件分别处理这两类任务。大桌面进入企业客户时，需要给 IT 管理员提供统一的分发、授权和审计功能，并能记录一个任务先后访问了哪些本地文件和网页。由系统本身管理这两类资源的权限，可以减少企业为每个 Agent 分别配置的工作。</p><ul class="links"><li><a href="https://en.sedaily.com/business/2026/12/29/samsung-electronics-rolls-out-first-workplace-ai-agent" rel="noopener noreferrer" target="_blank">en.sedaily.com</a></li><li><a href="https://www.mk.co.kr/en/business/12245132" rel="noopener noreferrer" target="_blank">mk.co.kr</a></li><li><a href="https://www.ithome.com/1/049/099.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">Google Antigravity 更新桌面端与网页端，支持预览远程文件、分叉并行会话和同步插件</span>
+                </span>
+                <span class="item-sum">北京时间 12 月 30 日，Google Antigravity 宣布桌面端与网页端更新，支持预览远程文件、把远程会话复制到新沙箱并行工作，以及同步插件</span>
+                <span class="badges"><span class="badge">5 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i3"><p>事实：北京时间 12 月 30 日 04:14，Google Antigravity 在 X 上宣布四项面向网页端和桌面端的更新：「It is easier to inspect files, test ideas in parallel, and keep your tools synced.」桌面应用新增远程 Agent 文件的侧栏预览，支持 HTML、图表、表格、Markdown、笔记本、图片和 SVG，此前这类预览已在网页端提供。
+网页端新增「Fork in New Sandbox」，可把正在运行的远程会话复制到一个新沙箱，保留当前代码和文件，让两个 Agent 并行工作。远程网页聊天及其侧栏现在可以直接显示交互式 MCP 应用，例如仪表盘、预览和工具界面。插件市场中的插件安装并登录一次后，会在桌面应用和网页端远程 Agent 之间同步；带有钩子（hooks）的同步插件在桌面端激活前会暂停，等待用户在本地审核。
+四项更新已向个人 Google 账号开放，使用最新版 Antigravity 应用或网页端即可。Workspace 和 Enterprise 套餐的桌面应用也已获得新的文件预览功能，官方没有说明这两类套餐何时能用上其余三项。</p><p>推断：Agent 在云端执行任务后，桌面应用需要提供查看结果、分出并行任务和同步工具的界面。大桌面可以把这类独立沙箱中的任务分叉做成系统能力，记录两个任务各自从哪个状态分出，以及最终采用了哪一份结果。插件从云端同步到本地时再做一次审核，也能防止远程配置直接在用户电脑上执行代码。</p><ul class="links"><li><a href="https://x.com/antigravity/status/2138005673271075090" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://x.com/antigravity/status/2138005702023004354" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://x.com/antigravity/status/2138005729738993972" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://x.com/antigravity/status/2138005733710938573" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://x.com/antigravity/status/2138005739515846728" rel="noopener noreferrer" target="_blank">x.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">华为 MatePad Pro 13.2 2023 等平板获得 AI 快捷栏，小艺帮记支持与鸿蒙电脑同步</span>
+                </span>
+                <span class="item-sum">华为 MatePad Pro 13.2 2023 等平板开始升级 HarmonyOS 7.0.0.130 SP6，新增桌面 AI 快捷栏，小艺帮记的内容可与鸿蒙电脑同步</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i4"><p>事实：IT之家 12 月 29 日 23:59（北京时间）报道，华为 MatePad Pro 13.2 2023 等旧款平板已开始升级 HarmonyOS 7.0.0.130 SP6。更新说明显示，桌面新增 AI 快捷栏，「按住 AI 圆环可直接说话，点击可探索更多 AI 服务」，设置路径为「设置 &gt; 桌面和个性化 &gt; 桌面设置 &gt; AI 快捷栏」。从桌面上方区域下滑可进入小艺搜索，左下方和右下方分别对应通知中心和控制中心。
+小艺帮记新增跨端同步，「内容收藏及智能合集」可在手机、平板和鸿蒙电脑之间同步。文件管理新增文件标签，选中文件或文件夹后可通过右键添加标签。在同时连接键盘和鼠标的情况下，平板与手机可以共享键鼠，并互相拖拽文本、图片或文档。</p><p>推断：华为平板在桌面上增加了固定的 AI 入口，点击圆环可浏览 AI 服务，按住圆环可直接说话。大桌面可以沿用这一交互，并让鸿蒙电脑上的小艺继续处理用户在手机或平板上收藏的内容。文件标签也可以作为 Agent 查找资料的依据，前提是用户能看到哪些标签由 AI 添加。</p><ul class="links"><li><a href="https://www.ithome.com/1/049/437.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">摩尔线程发布 MUSA 6，GPU 计算套件扩展到 Windows 和 WSL，配套 96GB 显存的 MTT S180</span>
+                </span>
+                <span class="item-sum">摩尔线程 12 月 29 日发布 MUSA 6，GPU 计算套件扩展到 Windows 和 WSL；同场发布的个人 GPU MTT S180 配备 96GB 显存</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i5"><p>事实：12 月 29 日，摩尔线程在北京举行 MUSA 开发者大会 2026，发布 MUSA 6。摩尔线程称，这是「国内首个支持 Windows 和 WSL 的 GPU 计算套件」，可连接 Windows、Linux、Android 等生态。MUSA 6 支持跨框架虚拟指令集 MTX 以及 Triton、TileLang 等算子工具，支持超过 1 万个模型。华尔街见闻报道，MUSA 6 将智能体开发纳入工具链，提供 1000 多个技能库和 3000 多个知识库，并推出 MUSA Kernel Agent 等组件。
+同场发布的第四代 GPU MTT S180 面向个人用户，配备 96GB 显存，显存带宽 920GB/s，官方标称稠密 AI 算力 920 TFLOPS、渲染算力 57.6 TFLOPS。基于 S180 的桌面工作站 MTT Token Studio 采用一体水冷，官方称可在本地部署千亿级模型。摩尔线程的原生智能体操作系统 MTT AIOS 1.7.0 计划于 2027 年 1 月底推送至 MTT AIBOOK 算力本和 MTT AICUBE 家庭 AI 中枢。上述报道未披露 S180 和工作站的售价。</p><p>推断：国产 GPU 厂商开始把个人桌面作为本地 AI 的运行环境，并优先补齐 Windows 支持。大桌面如果要接入不同厂商的本地算力，需要统一的本地模型和 Agent 运行接口，屏蔽各家计算套件的差异。S180 的实际推理速度和价格还有待确认，暂时无法判断它适合哪类办公设备。</p><ul class="links"><li><a href="https://www.ithome.com/1/048/967.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li><li><a href="https://www.ithome.com/1/048/941.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li><li><a href="https://wallstreetcn.com/articles/3789102" rel="noopener noreferrer" target="_blank">wallstreetcn.com</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        <section class="topic is-open" id="all-topic-7" style="--branch:#b45309">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-7">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
                 <span class="topic-name">GitHub 涨星</span>
                 <span class="topic-meta">GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-30）</span>
               </span>
@@ -1160,10 +1273,10 @@
             </button>
             <div class="topic-links"><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div>
           </div>
-          <div class="items" id="all-items-6">
-          <article class="item is-open" id="all-t6-i0">
+          <div class="items" id="all-items-7">
+          <article class="item is-open" id="all-t7-i0">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">BitterSecurity/Decepticon 第 1</span>
@@ -1174,11 +1287,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i0"><p>面向红队的自主黑客智能体，Python。前一期也在榜上。 本期榜首涨幅 +2,514，第 50 名 +122；共 26 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i0"><p>面向红队的自主黑客智能体，Python。前一期也在榜上。 本期榜首涨幅 +2,514，第 50 名 +122；共 26 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i1">
+          <article class="item is-open" id="all-t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">0x0funky/agent-sprite-forge 第 2</span>
@@ -1189,11 +1302,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i1"><p>按需求生成 2D 游戏美术的智能体技能，可做角色、动作、地图和能在浏览器里玩的小游戏，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/0x0funky/agent-sprite-forge" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i1"><p>按需求生成 2D 游戏美术的智能体技能，可做角色、动作、地图和能在浏览器里玩的小游戏，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/0x0funky/agent-sprite-forge" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i2">
+          <article class="item is-open" id="all-t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">thisnick/agent-wechat 第 3</span>
@@ -1204,11 +1317,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i2"><p>开源微信客户端，有桌面端、命令行和 HTTP API，可接入 AI 智能体，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/thisnick/agent-wechat" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i2"><p>开源微信客户端，有桌面端、命令行和 HTTP API，可接入 AI 智能体，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/thisnick/agent-wechat" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i3">
+          <article class="item is-open" id="all-t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">Panniantong/Agent-Reach 第 4</span>
@@ -1219,11 +1332,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i3"><p>让 AI 智能体读取和搜索整个互联网的命令行工具，覆盖 Twitter、Reddit、YouTube、GitHub、B 站、小红书，不用付 API 费用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i3"><p>让 AI 智能体读取和搜索整个互联网的命令行工具，覆盖 Twitter、Reddit、YouTube、GitHub、B 站、小红书，不用付 API 费用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i4">
+          <article class="item is-open" id="all-t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">BaaRai/ARTEX 第 5</span>
@@ -1234,14 +1347,14 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i4"><p>AI 自主渗透测试系统，可自托管，不绑定模型，结论附证据；是 Autumn-27/ARTEX 的社区延续版本，AGPL-3.0，Go。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/BaaRai/ARTEX" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i4"><p>AI 自主渗透测试系统，可自托管，不绑定模型，结论附证据；是 Autumn-27/ARTEX 的社区延续版本，AGPL-3.0，Go。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/BaaRai/ARTEX" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
           </div>
         </section>
         </div>
         <article class="closing-card" id="closing-summary">
           <h2>今日总结</h2>
-          <p>今天最值得注意的是 AI 进入桌面后的成本和信任问题。OpenAI 的 Tibo 说比较模型要看完成一个任务的总成本，TechCrunch 也指出 token 消耗增长 89% 而总支出持平，X 上用户继续抱怨订阅额度，低价模型承接了大量调用。同一时间，金山毒霸、Mira Live 和开源的 MiniCPM-o 5.5 都在做能看屏幕、听语音、可中途打断的桌面助手，Claude 手机应用也被发现带有设备检查代码，谷歌披露 Gemini 代码被盗。硬件上，联想 ThinkBook 6-in-1、GEEKOM 192GB 迷你主机和摩尔线程 96GB 显存显卡，卖点分别是多屏形态和本地跑大模型。对 PC OS 和 AI 桌面来说，系统层需要给语音和屏幕操控类助手提供统一的打断、权限和数据透明机制，并在双屏等形态下自动编排窗口，本地模型的内存调度也要跟上。</p>
+          <p>今天最值得注意的是 AI 进入桌面后的成本和信任问题。OpenAI 的 Tibo 说比较模型要看完成一个任务的总成本，TechCrunch 也指出 token 消耗增长 89% 而总支出持平，X 上用户继续抱怨订阅额度，低价模型承接了大量调用。同一时间，金山毒霸、Mira Live 和开源的 MiniCPM-o 5.5 都在做能看屏幕、听语音、可中途打断的桌面助手，Claude 手机应用也被发现带有设备检查代码，谷歌披露 Gemini 代码被盗。第三方 Agent 也开始处理本地电脑上的工作：鸿蒙电脑端千问上线千问GO，可查找和整理本地文件，三星电子向设备体验部门部署了办公 Agent SPICA，Google Antigravity 让用户在桌面端预览远程 Agent 的文件。deepin 发布 deepin 27 前瞻，计划让自有和第三方 Agent 在隔离空间中工作，文件修改经用户确认后再写入。华为 MatePad Pro 13.2 2023 等平板新增桌面 AI 快捷栏，小艺帮记支持与鸿蒙电脑同步。硬件上，联想 ThinkBook 6-in-1、GEEKOM 192GB 迷你主机和摩尔线程 96GB 显存显卡，卖点分别是多屏形态和本地跑大模型；摩尔线程同时发布的 MUSA 6 支持 Windows 和 WSL。对 PC OS 和 AI 桌面来说，系统层需要给语音和屏幕操控类助手以及第三方 Agent 提供统一的打断、权限和数据透明机制，让用户审核 Agent 对文件的修改，并在双屏等形态下自动编排窗口，本地模型的内存调度也要跟上。</p>
         </article>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-0" aria-labelledby="tab-0">
@@ -1800,11 +1913,113 @@
         </div>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-6" aria-labelledby="tab-6">
-        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-30）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="panel-meta"><p>大桌面 AI 洞察 · 6 条</p><div><a href="reports/2026-12-30/insight.html">查看日报</a></div></div>
         <div class="items">
           <article class="item is-open" id="t6-i0">
             <div class="item-head">
               <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">deepin 发布 deepin 27 前瞻，计划用隔离空间运行 Agent，并向第三方 Agent 开放系统上下文</span>
+                </span>
+                <span class="item-sum">deepin 12 月 28 日发布 deepin 27 前瞻，计划让 Agent 在隔离空间运行，并向经用户授权的第三方 Agent 开放系统上下文；Agent 的修改需经用户确认才写入文件</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i0"><p>事实：deepin 于 12 月 28 日在深度科技社区发布「deepin 27 前瞻：把操作系统，做成所有 Agent 的安全底座」，IT之家 12 月 29 日 16:20（北京时间）作了报道。这是一份规划，deepin 写道：「模型负责“聪明”，系统才负责“可控”。」方案把控制面和执行面分开：控制面确认行动者身份、发放授权并记录过程，执行面在沙箱里处理文件、进程、网络和模型调用。每次任务单独授权，授权限定可执行的操作、可访问的目录和失效时间，默认拒绝未授权操作。</p><p>事实：用户可在自己的空间继续工作，小U同学则在独立的「智行空间」里并行操作浏览器和桌面软件，官方称之为「双子空间」。这一设计要求「不抢鼠标键盘」，用户可通过侧边小窗查看进度并随时接管。Agent 产生的修改先留在隔离层，系统生成变更清单，用户确认后才写入真实文件。主动预办默认只读，系统会根据用户当前焦点、静默时段和提醒频率决定何时提示；对外发送、修改日程等操作默认需要确认，高风险操作无人响应时自动拒绝并留痕。
+系统记忆分事件、摘要、偏好和派生四层，默认只保存在本机，跨端共享需要明确授权，删除原始记录时派生内容一并消失。同类操作做满 3 次，系统会主动提议将其固化为自动任务或个人 Skill。经用户授权，ChatGPT、Claude、WorkBuddy、QwenWork 等第三方 Agent 可通过标准 Skill / MCP 接口使用同一套上下文、记忆和安全能力。官方尚未给出这些功能的具体上线日期，路线从统一身份和授权开始，再到可重复验证的隔离机制，最后扩展生态。</p><p>推断：deepin 把自有助手和第三方 Agent 放在同一套系统权限下管理，大桌面也需要同时支持小艺和第三方办公 Agent。大桌面可以先定义统一的任务授权，按任务限定目录、操作和时长，再让用户在一个变更清单里审核文件修改。只读预演适合文件整理和会议准备；浏览器中的提交、发送等操作难以放进隔离层，仍要在执行前确认。</p><ul class="links"><li><a href="https://www.deepin.org/zh/deepin-27-preview-agent-os/" rel="noopener noreferrer" target="_blank">deepin.org</a></li><li><a href="https://www.ithome.com/1/049/223.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">鸿蒙电脑端千问上线工作助理千问GO，可在本地电脑查找和整理文件</span>
+                </span>
+                <span class="item-sum">鸿蒙电脑端千问近期上线工作助理千问GO，可在本地电脑查找和整理文件，手机与电脑碰一碰可把照片或文件传入千问对话框</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i1"><p>事实：投资界 12 月 29 日 13:18（北京时间）更新了一篇关于鸿蒙电脑端千问的报道，驱动中国上也有内容相同的文章。文章称，鸿蒙电脑端千问近期上线工作助理千问GO，首次支持接入本地电脑办公，未说明具体上线日期和客户端版本。用户可以说「把上周改过的方案整理成一个文件夹」，由千问GO在本地电脑中查找文件并整理。它也可以把耗时较长的任务交给云端电脑执行。
+文章列出 150 余项技能，涵盖 Office 办公、内容创作和数据分析，另有 18 项连接，用于把常用应用和服务接进对话。定时任务可用于每天早上整理待办或定时汇报进度。千问还接入了鸿蒙的「碰一碰」，手机与电脑一碰，照片或文件就直接进入千问对话框，用户随后可以让它把图中的表格整理成 Excel。用户可在鸿蒙电脑华为应用市场下载或更新千问。报道没有说明本地文件的授权范围。</p><p>推断：第三方 AI 应用已经能直接使用鸿蒙电脑上的本地文件，以及手机与电脑之间的传输能力。大桌面可以向第三方 Agent 提供统一的文件查找和跨设备传输入口，让用户看到每次操作读取和改动了哪些文件。如果千问把任务转到云端电脑执行，系统还应提示哪些本地文件会被上传。</p><ul class="links"><li><a href="https://news.pedaily.cn/20261229/146662.shtml" rel="noopener noreferrer" target="_blank">news.pedaily.cn</a></li><li><a href="https://www.qudong.com/article/532665.html" rel="noopener noreferrer" target="_blank">qudong.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">三星电子在设备体验部门部署自研办公 Agent SPICA，包含桌面应用和浏览器扩展</span>
+                </span>
+                <span class="item-sum">三星电子已向设备体验部门员工部署自研办公 Agent SPICA，桌面应用处理本地文件和电脑任务，浏览器扩展在员工使用网站时提供帮助</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i2"><p>事实：12 月 29 日，首尔经济日报援引业内消息报道，三星电子此前通过内部网络宣布引入办公 AI 智能体 SPICA，现已全面部署给设备体验（DX）部门员工。该部门负责智能手机、电视和家电等产品。这是三星电子首次部署此类办公 Agent。《每日经济》同日报道，SPICA 由三星自研，12 月 1 日起已向 DX 部门员工发放，员工可自行下载并安装到工作电脑上。
+SPICA 有两种形态：桌面应用处理 PC 上的本地文件和电脑任务，浏览器扩展在员工使用网站时提供帮助。IT之家援引韩国《电子新闻》报道，员工用自然语言下达指令，SPICA 可完成资料收集和分析等重复工作。三星将根据情况决定是否扩展到半导体业务所在的 DS 部门。今年 6 月起，三星已向员工开放 Google Gemini、Anthropic Claude 和 OpenAI ChatGPT 等外部生成式 AI。报道未披露部署人数和使用数据。</p><p>推断：企业办公 Agent 需要同时覆盖本地文件和网页业务系统，三星目前用两个组件分别处理这两类任务。大桌面进入企业客户时，需要给 IT 管理员提供统一的分发、授权和审计功能，并能记录一个任务先后访问了哪些本地文件和网页。由系统本身管理这两类资源的权限，可以减少企业为每个 Agent 分别配置的工作。</p><ul class="links"><li><a href="https://en.sedaily.com/business/2026/12/29/samsung-electronics-rolls-out-first-workplace-ai-agent" rel="noopener noreferrer" target="_blank">en.sedaily.com</a></li><li><a href="https://www.mk.co.kr/en/business/12245132" rel="noopener noreferrer" target="_blank">mk.co.kr</a></li><li><a href="https://www.ithome.com/1/049/099.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">Google Antigravity 更新桌面端与网页端，支持预览远程文件、分叉并行会话和同步插件</span>
+                </span>
+                <span class="item-sum">北京时间 12 月 30 日，Google Antigravity 宣布桌面端与网页端更新，支持预览远程文件、把远程会话复制到新沙箱并行工作，以及同步插件</span>
+                <span class="badges"><span class="badge">5 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i3"><p>事实：北京时间 12 月 30 日 04:14，Google Antigravity 在 X 上宣布四项面向网页端和桌面端的更新：「It is easier to inspect files, test ideas in parallel, and keep your tools synced.」桌面应用新增远程 Agent 文件的侧栏预览，支持 HTML、图表、表格、Markdown、笔记本、图片和 SVG，此前这类预览已在网页端提供。
+网页端新增「Fork in New Sandbox」，可把正在运行的远程会话复制到一个新沙箱，保留当前代码和文件，让两个 Agent 并行工作。远程网页聊天及其侧栏现在可以直接显示交互式 MCP 应用，例如仪表盘、预览和工具界面。插件市场中的插件安装并登录一次后，会在桌面应用和网页端远程 Agent 之间同步；带有钩子（hooks）的同步插件在桌面端激活前会暂停，等待用户在本地审核。
+四项更新已向个人 Google 账号开放，使用最新版 Antigravity 应用或网页端即可。Workspace 和 Enterprise 套餐的桌面应用也已获得新的文件预览功能，官方没有说明这两类套餐何时能用上其余三项。</p><p>推断：Agent 在云端执行任务后，桌面应用需要提供查看结果、分出并行任务和同步工具的界面。大桌面可以把这类独立沙箱中的任务分叉做成系统能力，记录两个任务各自从哪个状态分出，以及最终采用了哪一份结果。插件从云端同步到本地时再做一次审核，也能防止远程配置直接在用户电脑上执行代码。</p><ul class="links"><li><a href="https://x.com/antigravity/status/2138005673271075090" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://x.com/antigravity/status/2138005702023004354" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://x.com/antigravity/status/2138005729738993972" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://x.com/antigravity/status/2138005733710938573" rel="noopener noreferrer" target="_blank">x.com</a></li><li><a href="https://x.com/antigravity/status/2138005739515846728" rel="noopener noreferrer" target="_blank">x.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">华为 MatePad Pro 13.2 2023 等平板获得 AI 快捷栏，小艺帮记支持与鸿蒙电脑同步</span>
+                </span>
+                <span class="item-sum">华为 MatePad Pro 13.2 2023 等平板开始升级 HarmonyOS 7.0.0.130 SP6，新增桌面 AI 快捷栏，小艺帮记的内容可与鸿蒙电脑同步</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i4"><p>事实：IT之家 12 月 29 日 23:59（北京时间）报道，华为 MatePad Pro 13.2 2023 等旧款平板已开始升级 HarmonyOS 7.0.0.130 SP6。更新说明显示，桌面新增 AI 快捷栏，「按住 AI 圆环可直接说话，点击可探索更多 AI 服务」，设置路径为「设置 &gt; 桌面和个性化 &gt; 桌面设置 &gt; AI 快捷栏」。从桌面上方区域下滑可进入小艺搜索，左下方和右下方分别对应通知中心和控制中心。
+小艺帮记新增跨端同步，「内容收藏及智能合集」可在手机、平板和鸿蒙电脑之间同步。文件管理新增文件标签，选中文件或文件夹后可通过右键添加标签。在同时连接键盘和鼠标的情况下，平板与手机可以共享键鼠，并互相拖拽文本、图片或文档。</p><p>推断：华为平板在桌面上增加了固定的 AI 入口，点击圆环可浏览 AI 服务，按住圆环可直接说话。大桌面可以沿用这一交互，并让鸿蒙电脑上的小艺继续处理用户在手机或平板上收藏的内容。文件标签也可以作为 Agent 查找资料的依据，前提是用户能看到哪些标签由 AI 添加。</p><ul class="links"><li><a href="https://www.ithome.com/1/049/437.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">摩尔线程发布 MUSA 6，GPU 计算套件扩展到 Windows 和 WSL，配套 96GB 显存的 MTT S180</span>
+                </span>
+                <span class="item-sum">摩尔线程 12 月 29 日发布 MUSA 6，GPU 计算套件扩展到 Windows 和 WSL；同场发布的个人 GPU MTT S180 配备 96GB 显存</span>
+                <span class="badges"><span class="badge">3 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i5"><p>事实：12 月 29 日，摩尔线程在北京举行 MUSA 开发者大会 2026，发布 MUSA 6。摩尔线程称，这是「国内首个支持 Windows 和 WSL 的 GPU 计算套件」，可连接 Windows、Linux、Android 等生态。MUSA 6 支持跨框架虚拟指令集 MTX 以及 Triton、TileLang 等算子工具，支持超过 1 万个模型。华尔街见闻报道，MUSA 6 将智能体开发纳入工具链，提供 1000 多个技能库和 3000 多个知识库，并推出 MUSA Kernel Agent 等组件。
+同场发布的第四代 GPU MTT S180 面向个人用户，配备 96GB 显存，显存带宽 920GB/s，官方标称稠密 AI 算力 920 TFLOPS、渲染算力 57.6 TFLOPS。基于 S180 的桌面工作站 MTT Token Studio 采用一体水冷，官方称可在本地部署千亿级模型。摩尔线程的原生智能体操作系统 MTT AIOS 1.7.0 计划于 2027 年 1 月底推送至 MTT AIBOOK 算力本和 MTT AICUBE 家庭 AI 中枢。上述报道未披露 S180 和工作站的售价。</p><p>推断：国产 GPU 厂商开始把个人桌面作为本地 AI 的运行环境，并优先补齐 Windows 支持。大桌面如果要接入不同厂商的本地算力，需要统一的本地模型和 Agent 运行接口，屏蔽各家计算套件的差异。S180 的实际推理速度和价格还有待确认，暂时无法判断它适合哪类办公设备。</p><ul class="links"><li><a href="https://www.ithome.com/1/048/967.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li><li><a href="https://www.ithome.com/1/048/941.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li><li><a href="https://wallstreetcn.com/articles/3789102" rel="noopener noreferrer" target="_blank">wallstreetcn.com</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-7" aria-labelledby="tab-7">
+        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2026-12-30）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t7-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">BitterSecurity/Decepticon 第 1</span>
@@ -1815,11 +2030,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i0"><p>面向红队的自主黑客智能体，Python。前一期也在榜上。 本期榜首涨幅 +2,514，第 50 名 +122；共 26 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i0"><p>面向红队的自主黑客智能体，Python。前一期也在榜上。 本期榜首涨幅 +2,514，第 50 名 +122；共 26 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i1">
+          <article class="item is-open" id="t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">0x0funky/agent-sprite-forge 第 2</span>
@@ -1830,11 +2045,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i1"><p>按需求生成 2D 游戏美术的智能体技能，可做角色、动作、地图和能在浏览器里玩的小游戏，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/0x0funky/agent-sprite-forge" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i1"><p>按需求生成 2D 游戏美术的智能体技能，可做角色、动作、地图和能在浏览器里玩的小游戏，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/0x0funky/agent-sprite-forge" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i2">
+          <article class="item is-open" id="t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">thisnick/agent-wechat 第 3</span>
@@ -1845,11 +2060,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i2"><p>开源微信客户端，有桌面端、命令行和 HTTP API，可接入 AI 智能体，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/thisnick/agent-wechat" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i2"><p>开源微信客户端，有桌面端、命令行和 HTTP API，可接入 AI 智能体，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/thisnick/agent-wechat" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i3">
+          <article class="item is-open" id="t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">Panniantong/Agent-Reach 第 4</span>
@@ -1860,11 +2075,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i3"><p>让 AI 智能体读取和搜索整个互联网的命令行工具，覆盖 Twitter、Reddit、YouTube、GitHub、B 站、小红书，不用付 API 费用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i3"><p>让 AI 智能体读取和搜索整个互联网的命令行工具，覆盖 Twitter、Reddit、YouTube、GitHub、B 站、小红书，不用付 API 费用，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/Panniantong/Agent-Reach" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i4">
+          <article class="item is-open" id="t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">BaaRai/ARTEX 第 5</span>
@@ -1875,7 +2090,7 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i4"><p>AI 自主渗透测试系统，可自托管，不绑定模型，结论附证据；是 Autumn-27/ARTEX 的社区延续版本，AGPL-3.0，Go。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/BaaRai/ARTEX" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i4"><p>AI 自主渗透测试系统，可自托管，不绑定模型，结论附证据；是 Autumn-27/ARTEX 的社区延续版本，AGPL-3.0，Go。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/BaaRai/ARTEX" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
         </div>
       </section>

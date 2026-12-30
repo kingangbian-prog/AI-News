@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/wangcai-dog.png">
+<title>洞察专家 · 2026-12-30</title>
+<style>
+  :root{color-scheme:light;--ink:#1a1a1a;--muted:#5c5c5c;--line:#ece8e1;--bg:#f4f1ea;--bg-top:#fbf8f2;--soft:#f8f3ea;--card:#fffaf4;--shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 16px rgba(40,30,10,.05)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,#fbf8f2 0%,#f4f1ea 42%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+  a{color:#0b57d0} a:hover{color:#0842a0}
+  .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:28px 0 80px}
+  .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 18px}
+  .date{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  h1{margin:0 0 10px;font-size:clamp(26px,4.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+  .meta{margin:0 0 24px;color:var(--muted);font-size:14px}
+  article h2{margin:32px 0 10px;font-size:20px;padding-top:14px;border-top:1px solid var(--line)}
+  article h3{margin:24px 0 8px;font-size:17px}
+  article p,article li{color:#2c2c2c}
+  article ul,article ol{padding-left:1.4em} article li{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:14px;margin-top:-4px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="../../2026-12-30.html">← 返回当天详情</a><a href="../../index.html">全部日期</a></nav>
+    <header>
+      <p class="date">2026-12-30</p>
+      <h1>洞察专家 · 2026-12-30</h1>
+      <p class="meta">大桌面 AI 洞察 2026-12-30（周三）　原文照录，仅整理排版。</p>
+    </header>
+    <article>
+<p>deepin 于 12 月 28 日发布 deepin 27 前瞻，计划让 Agent 在隔离空间中与用户桌面并行工作，并向第三方 Agent 开放系统上下文，IT之家次日作了报道。鸿蒙电脑端千问开始支持在本地电脑上查找和整理文件。三星电子已在设备体验部门部署自研办公 Agent，Google Antigravity 打通了桌面端与网页端的部分远程 Agent 功能。华为旧款平板获得 AI 快捷栏，摩尔线程发布了支持 Windows 和 WSL 的 MUSA 6。</p>
+<h3>1. deepin 发布 deepin 27 前瞻，计划用隔离空间运行 Agent，并向第三方 Agent 开放系统上下文</h3>
+<p>【事实】deepin 于 12 月 28 日在深度科技社区发布「deepin 27 前瞻：把操作系统，做成所有 Agent 的安全底座」，IT之家 12 月 29 日 16:20（北京时间）作了报道。这是一份规划，deepin 写道：「模型负责“聪明”，系统才负责“可控”。」方案把控制面和执行面分开：控制面确认行动者身份、发放授权并记录过程，执行面在沙箱里处理文件、进程、网络和模型调用。每次任务单独授权，授权限定可执行的操作、可访问的目录和失效时间，默认拒绝未授权操作。</p>
+<p>【事实】用户可在自己的空间继续工作，小U同学则在独立的「智行空间」里并行操作浏览器和桌面软件，官方称之为「双子空间」。这一设计要求「不抢鼠标键盘」，用户可通过侧边小窗查看进度并随时接管。Agent 产生的修改先留在隔离层，系统生成变更清单，用户确认后才写入真实文件。主动预办默认只读，系统会根据用户当前焦点、静默时段和提醒频率决定何时提示；对外发送、修改日程等操作默认需要确认，高风险操作无人响应时自动拒绝并留痕。</p>
+<p>系统记忆分事件、摘要、偏好和派生四层，默认只保存在本机，跨端共享需要明确授权，删除原始记录时派生内容一并消失。同类操作做满 3 次，系统会主动提议将其固化为自动任务或个人 Skill。经用户授权，ChatGPT、Claude、WorkBuddy、QwenWork 等第三方 Agent 可通过标准 Skill / MCP 接口使用同一套上下文、记忆和安全能力。官方尚未给出这些功能的具体上线日期，路线从统一身份和授权开始，再到可重复验证的隔离机制，最后扩展生态。</p>
+<p>来源：<a href="https://www.deepin.org/zh/deepin-27-preview-agent-os/" target="_blank" rel="noopener noreferrer">https://www.deepin.org/zh/deepin-27-preview-agent-os/</a> ；<a href="https://www.ithome.com/1/049/223.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/049/223.htm</a></p>
+<p>【推断】deepin 把自有助手和第三方 Agent 放在同一套系统权限下管理，大桌面也需要同时支持小艺和第三方办公 Agent。大桌面可以先定义统一的任务授权，按任务限定目录、操作和时长，再让用户在一个变更清单里审核文件修改。只读预演适合文件整理和会议准备；浏览器中的提交、发送等操作难以放进隔离层，仍要在执行前确认。</p>
+<h3>2. 鸿蒙电脑端千问上线工作助理千问GO，可在本地电脑查找和整理文件</h3>
+<p>【事实】投资界 12 月 29 日 13:18（北京时间）更新了一篇关于鸿蒙电脑端千问的报道，驱动中国上也有内容相同的文章。文章称，鸿蒙电脑端千问近期上线工作助理千问GO，首次支持接入本地电脑办公，未说明具体上线日期和客户端版本。用户可以说「把上周改过的方案整理成一个文件夹」，由千问GO在本地电脑中查找文件并整理。它也可以把耗时较长的任务交给云端电脑执行。</p>
+<p>文章列出 150 余项技能，涵盖 Office 办公、内容创作和数据分析，另有 18 项连接，用于把常用应用和服务接进对话。定时任务可用于每天早上整理待办或定时汇报进度。千问还接入了鸿蒙的「碰一碰」，手机与电脑一碰，照片或文件就直接进入千问对话框，用户随后可以让它把图中的表格整理成 Excel。用户可在鸿蒙电脑华为应用市场下载或更新千问。报道没有说明本地文件的授权范围。</p>
+<p>来源：<a href="https://news.pedaily.cn/20261229/146662.shtml" target="_blank" rel="noopener noreferrer">https://news.pedaily.cn/20261229/146662.shtml</a> ；<a href="https://www.qudong.com/article/532665.html" target="_blank" rel="noopener noreferrer">https://www.qudong.com/article/532665.html</a></p>
+<p>【推断】第三方 AI 应用已经能直接使用鸿蒙电脑上的本地文件，以及手机与电脑之间的传输能力。大桌面可以向第三方 Agent 提供统一的文件查找和跨设备传输入口，让用户看到每次操作读取和改动了哪些文件。如果千问把任务转到云端电脑执行，系统还应提示哪些本地文件会被上传。</p>
+<h3>3. 三星电子在设备体验部门部署自研办公 Agent SPICA，包含桌面应用和浏览器扩展</h3>
+<p>【事实】12 月 29 日，首尔经济日报援引业内消息报道，三星电子此前通过内部网络宣布引入办公 AI 智能体 SPICA，现已全面部署给设备体验（DX）部门员工。该部门负责智能手机、电视和家电等产品。这是三星电子首次部署此类办公 Agent。《每日经济》同日报道，SPICA 由三星自研，12 月 1 日起已向 DX 部门员工发放，员工可自行下载并安装到工作电脑上。</p>
+<p>SPICA 有两种形态：桌面应用处理 PC 上的本地文件和电脑任务，浏览器扩展在员工使用网站时提供帮助。IT之家援引韩国《电子新闻》报道，员工用自然语言下达指令，SPICA 可完成资料收集和分析等重复工作。三星将根据情况决定是否扩展到半导体业务所在的 DS 部门。今年 6 月起，三星已向员工开放 Google Gemini、Anthropic Claude 和 OpenAI ChatGPT 等外部生成式 AI。报道未披露部署人数和使用数据。</p>
+<p>来源：<a href="https://en.sedaily.com/business/2026/12/29/samsung-electronics-rolls-out-first-workplace-ai-agent" target="_blank" rel="noopener noreferrer">https://en.sedaily.com/business/2026/12/29/samsung-electronics-rolls-out-first-workplace-ai-agent</a> ；<a href="https://www.mk.co.kr/en/business/12245132" target="_blank" rel="noopener noreferrer">https://www.mk.co.kr/en/business/12245132</a> ；<a href="https://www.ithome.com/1/049/099.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/049/099.htm</a></p>
+<p>【推断】企业办公 Agent 需要同时覆盖本地文件和网页业务系统，三星目前用两个组件分别处理这两类任务。大桌面进入企业客户时，需要给 IT 管理员提供统一的分发、授权和审计功能，并能记录一个任务先后访问了哪些本地文件和网页。由系统本身管理这两类资源的权限，可以减少企业为每个 Agent 分别配置的工作。</p>
+<h3>4. Google Antigravity 更新桌面端与网页端，支持预览远程文件、分叉并行会话和同步插件</h3>
+<p>【事实】北京时间 12 月 30 日 04:14，Google Antigravity 在 X 上宣布四项面向网页端和桌面端的更新：「It is easier to inspect files, test ideas in parallel, and keep your tools synced.」桌面应用新增远程 Agent 文件的侧栏预览，支持 HTML、图表、表格、Markdown、笔记本、图片和 SVG，此前这类预览已在网页端提供。</p>
+<p>网页端新增「Fork in New Sandbox」，可把正在运行的远程会话复制到一个新沙箱，保留当前代码和文件，让两个 Agent 并行工作。远程网页聊天及其侧栏现在可以直接显示交互式 MCP 应用，例如仪表盘、预览和工具界面。插件市场中的插件安装并登录一次后，会在桌面应用和网页端远程 Agent 之间同步；带有钩子（hooks）的同步插件在桌面端激活前会暂停，等待用户在本地审核。</p>
+<p>四项更新已向个人 Google 账号开放，使用最新版 Antigravity 应用或网页端即可。Workspace 和 Enterprise 套餐的桌面应用也已获得新的文件预览功能，官方没有说明这两类套餐何时能用上其余三项。</p>
+<p>来源：<a href="https://x.com/antigravity/status/2138005673271075090" target="_blank" rel="noopener noreferrer">https://x.com/antigravity/status/2138005673271075090</a> ；<a href="https://x.com/antigravity/status/2138005702023004354" target="_blank" rel="noopener noreferrer">https://x.com/antigravity/status/2138005702023004354</a> ；<a href="https://x.com/antigravity/status/2138005729738993972" target="_blank" rel="noopener noreferrer">https://x.com/antigravity/status/2138005729738993972</a> ；<a href="https://x.com/antigravity/status/2138005733710938573" target="_blank" rel="noopener noreferrer">https://x.com/antigravity/status/2138005733710938573</a> ；<a href="https://x.com/antigravity/status/2138005739515846728" target="_blank" rel="noopener noreferrer">https://x.com/antigravity/status/2138005739515846728</a></p>
+<p>【推断】Agent 在云端执行任务后，桌面应用需要提供查看结果、分出并行任务和同步工具的界面。大桌面可以把这类独立沙箱中的任务分叉做成系统能力，记录两个任务各自从哪个状态分出，以及最终采用了哪一份结果。插件从云端同步到本地时再做一次审核，也能防止远程配置直接在用户电脑上执行代码。</p>
+<h3>5. 华为 MatePad Pro 13.2 2023 等平板获得 AI 快捷栏，小艺帮记支持与鸿蒙电脑同步</h3>
+<p>【事实】IT之家 12 月 29 日 23:59（北京时间）报道，华为 MatePad Pro 13.2 2023 等旧款平板已开始升级 HarmonyOS 7.0.0.130 SP6。更新说明显示，桌面新增 AI 快捷栏，「按住 AI 圆环可直接说话，点击可探索更多 AI 服务」，设置路径为「设置 &gt; 桌面和个性化 &gt; 桌面设置 &gt; AI 快捷栏」。从桌面上方区域下滑可进入小艺搜索，左下方和右下方分别对应通知中心和控制中心。</p>
+<p>小艺帮记新增跨端同步，「内容收藏及智能合集」可在手机、平板和鸿蒙电脑之间同步。文件管理新增文件标签，选中文件或文件夹后可通过右键添加标签。在同时连接键盘和鼠标的情况下，平板与手机可以共享键鼠，并互相拖拽文本、图片或文档。</p>
+<p>来源：<a href="https://www.ithome.com/1/049/437.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/049/437.htm</a></p>
+<p>【推断】华为平板在桌面上增加了固定的 AI 入口，点击圆环可浏览 AI 服务，按住圆环可直接说话。大桌面可以沿用这一交互，并让鸿蒙电脑上的小艺继续处理用户在手机或平板上收藏的内容。文件标签也可以作为 Agent 查找资料的依据，前提是用户能看到哪些标签由 AI 添加。</p>
+<h3>6. 摩尔线程发布 MUSA 6，GPU 计算套件扩展到 Windows 和 WSL，配套 96GB 显存的 MTT S180</h3>
+<p>【事实】12 月 29 日，摩尔线程在北京举行 MUSA 开发者大会 2026，发布 MUSA 6。摩尔线程称，这是「国内首个支持 Windows 和 WSL 的 GPU 计算套件」，可连接 Windows、Linux、Android 等生态。MUSA 6 支持跨框架虚拟指令集 MTX 以及 Triton、TileLang 等算子工具，支持超过 1 万个模型。华尔街见闻报道，MUSA 6 将智能体开发纳入工具链，提供 1000 多个技能库和 3000 多个知识库，并推出 MUSA Kernel Agent 等组件。</p>
+<p>同场发布的第四代 GPU MTT S180 面向个人用户，配备 96GB 显存，显存带宽 920GB/s，官方标称稠密 AI 算力 920 TFLOPS、渲染算力 57.6 TFLOPS。基于 S180 的桌面工作站 MTT Token Studio 采用一体水冷，官方称可在本地部署千亿级模型。摩尔线程的原生智能体操作系统 MTT AIOS 1.7.0 计划于 2027 年 1 月底推送至 MTT AIBOOK 算力本和 MTT AICUBE 家庭 AI 中枢。上述报道未披露 S180 和工作站的售价。</p>
+<p>来源：<a href="https://www.ithome.com/1/048/967.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/048/967.htm</a> ；<a href="https://www.ithome.com/1/048/941.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/048/941.htm</a> ；<a href="https://wallstreetcn.com/articles/3789102" target="_blank" rel="noopener noreferrer">https://wallstreetcn.com/articles/3789102</a></p>
+<p>【推断】国产 GPU 厂商开始把个人桌面作为本地 AI 的运行环境，并优先补齐 Windows 支持。大桌面如果要接入不同厂商的本地算力，需要统一的本地模型和 Agent 运行接口，屏蔽各家计算套件的差异。S180 的实际推理速度和价格还有待确认，暂时无法判断它适合哪类办公设备。</p>
+<h3>今天最值得大桌面关注的一点</h3>
+<p>第三方 Agent 正在进入操作系统提供的本地文件、桌面上下文和跨设备传输流程。鸿蒙电脑上的千问GO已经能整理本地文件，三星员工可以在工作电脑上自行安装办公 Agent，deepin 则计划让不同厂商的 Agent 共用一套授权、隔离和记忆机制。大桌面可以参照 deepin 的方案，先统一第三方 Agent 的任务级授权和操作记录，再把文件修改的预审与撤回扩展到自有和第三方 Agent。</p>
+    </article>
+    <footer><a href="../../2026-12-30.html">返回 2026-12-30 详情</a> · <a href="../../index.html">全部日期</a></footer>
+  </div>
+</body>
+</html>
