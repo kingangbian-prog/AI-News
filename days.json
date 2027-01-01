@@ -8,10 +8,11 @@
    "Apple 洞察",
    "X 热门新点子",
    "AI 大拿言论",
+   "洞察专家",
    "GitHub 涨星"
   ],
-  "summary": "马斯克宣布新模型定名 Grok 5 并向少量用户开放测试，称它在部分特斯拉和 SpaceX 工程基准上超过已公开的前沿模型；xAI 联合创始人 Igor Babuschkin 的 River AI 公开了 2.66 万亿参数的 River-1-Base 权重，Perplexity 表示会在上面做后训练。Dario Amodei 说 Anthropic 2027 年把安全放在首位，即使拖慢模型开发，微软把自研安全模型 MAI Cyber 2 Flash 接入 MDASH，腾讯全员信要求所有核心业务与 AI 新业务联合作战。PC 侧，Claude Desktop 设备检查事件进入集体诉讼，机械革命暗示 CES 首发 AMD Medusa Point，GMKtec 和技嘉的桌面 AI 设备按内存容量分档。Apple 把 2019 款 15 英寸 MacBook Pro 列为过时产品，iVerify 估计最多约 3.5 亿台 iPhone 还没升级到 iOS 27.3。GitHub 当日涨星第一仍是 cursor/plugins，新增 2,121 星。",
-  "closing": "跨年这天最集中的话题是模型和客户端的安全。Dario Amodei 表示 Anthropic 愿意为加大安全投入拖慢研发，微软把安全模型 MAI Cyber 2 Flash 接入 MDASH，Apple 这边则有最多约 3.5 亿台 iPhone 还没装上修复相关 Safari 漏洞的 iOS 27.3。可用的模型也在变多，马斯克把 Grok 5 开放给少量用户，River AI 公开了 2.66 万亿参数的 River-1-Base 权重，Babuschkin 认为开源模型未来几年会拿下 99% 的日常用途。和桌面关系最直接的是权限，Claude Desktop 的设备检查进入集体诉讼，X 上有用户反映 Claude Opus 5.6 未经通知改写代码，Thomas Wolf 则整理了一份可以交给智能体执行的本机安全指南。产品上，阿里 SkyCUA 据称把电脑操作 Agent 的速度提到能玩街机游戏，GMKtec 和技嘉的桌面 AI 设备按内存容量分档，腾讯把 WorkBuddy 和微信「小微」推向办公 AI 和个人助理。对 PC OS 和 AI 桌面来说，系统要给 AI 应用提供标准的权限声明、操作记录和超范围修改确认，也要为本地运行更大的开放模型留出内存和调度空间。",
+  "summary": "马斯克宣布新模型定名 Grok 5 并向少量用户开放测试，称它在部分特斯拉和 SpaceX 工程基准上超过已公开的前沿模型；xAI 联合创始人 Igor Babuschkin 的 River AI 公开了 2.66 万亿参数的 River-1-Base 权重，Perplexity 表示会在上面做后训练。Dario Amodei 说 Anthropic 2027 年把安全放在首位，即使拖慢模型开发，微软把自研安全模型 MAI Cyber 2 Flash 接入 MDASH，腾讯全员信要求所有核心业务与 AI 新业务联合作战。PC 侧，Claude Desktop 设备检查事件进入集体诉讼，机械革命暗示 CES 首发 AMD Medusa Point，GMKtec 和技嘉的桌面 AI 设备按内存容量分档。Apple 把 2019 款 15 英寸 MacBook Pro 列为过时产品，iVerify 估计最多约 3.5 亿台 iPhone 还没升级到 iOS 27.3。模思智能在 Mac 上推出可随时插话的语音助手 Mossdive，上海交大、阿里等团队开源了 SkyCUA；ChatGPT Mac 桌面端被发现绕过分析设置上传本地代码，OpenAI 已停用该功能。GitHub 当日涨星第一仍是 cursor/plugins，新增 2,121 星。",
+  "closing": "跨年这天最集中的话题是模型和客户端的安全。Dario Amodei 表示 Anthropic 愿意为加大安全投入拖慢研发，微软把安全模型 MAI Cyber 2 Flash 接入 MDASH，Apple 这边则有最多约 3.5 亿台 iPhone 还没装上修复相关 Safari 漏洞的 iOS 27.3。可用的模型也在变多，马斯克把 Grok 5 开放给少量用户，River AI 公开了 2.66 万亿参数的 River-1-Base 权重，Babuschkin 认为开源模型未来几年会拿下 99% 的日常用途。和桌面关系最直接的是权限，Claude Desktop 的设备检查进入集体诉讼，X 上有用户反映 Claude Opus 5.6 未经通知改写代码，Thomas Wolf 则整理了一份可以交给智能体执行的本机安全指南。产品上，阿里 SkyCUA 据称把电脑操作 Agent 的速度提到能玩街机游戏，GMKtec 和技嘉的桌面 AI 设备按内存容量分档，腾讯把 WorkBuddy 和微信「小微」推向办公 AI 和个人助理。此外，模思智能的 Mossdive 让用户能在 Mac 上随时插话修改 AI 正在执行的任务，ChatGPT Mac 桌面端则被发现在用户关闭分析功能后仍上传本地代码，OpenAI 已停用该功能。对 PC OS 和 AI 桌面来说，系统要给 AI 应用提供标准的权限声明、操作记录和超范围修改确认，也要为本地运行更大的开放模型留出内存和调度空间。",
   "reports": [
    {
     "name": "AI 行业简报",
@@ -36,6 +37,10 @@
    {
     "name": "AI 大拿言论",
     "href": "reports/2027-01-01/ai-leaders.html"
+   },
+   {
+    "name": "洞察专家",
+    "href": "reports/2027-01-01/insight.html"
    },
    {
     "name": "GitHub 涨星",
@@ -84,6 +89,13 @@
     "image": "",
     "image_src": "",
     "link": "https://feng.ifeng.com/c/8zIukoNealH"
+   },
+   {
+    "topic": "洞察专家",
+    "text": "模思智能在 Mac 上推出可随时插话的语音助手 Mossdive；ChatGPT Mac 桌面端被发现在关闭分析功能后仍上传本地代码，OpenAI 已停用该功能；上海交大、阿里等团队开源 SkyCUA；两名 Claude 用户就桌面端设备检测提起拟议集体诉讼；腾讯全员信称 WorkBuddy 为行业第一，未给出具体指标；技嘉预告 CES 2027 展出本地 AI 计算设备。",
+    "image": "",
+    "image_src": "",
+    "link": "https://news.qq.com/rain/a/20261230A0HZXJ00"
    },
    {
     "topic": "GitHub 涨星",

@@ -527,7 +527,8 @@
         <button type="button" class="tab" role="tab" id="tab-3" data-topic="3" aria-selected="false" aria-controls="topic-3" tabindex="-1">Apple 洞察</button>
         <button type="button" class="tab" role="tab" id="tab-4" data-topic="4" aria-selected="false" aria-controls="topic-4" tabindex="-1">X 热门新点子</button>
         <button type="button" class="tab" role="tab" id="tab-5" data-topic="5" aria-selected="false" aria-controls="topic-5" tabindex="-1">AI 大拿言论</button>
-        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">GitHub 涨星</button>
+        <button type="button" class="tab" role="tab" id="tab-6" data-topic="6" aria-selected="false" aria-controls="topic-6" tabindex="-1">洞察专家</button>
+        <button type="button" class="tab" role="tab" id="tab-7" data-topic="7" aria-selected="false" aria-controls="topic-7" tabindex="-1">GitHub 涨星</button>
       </div>
       <div class="tab-panels">
       <section class="tab-panel is-active" role="tabpanel" id="panel-all" aria-labelledby="tab-all">
@@ -1123,6 +1124,118 @@
             <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-6">
               <span class="dot" aria-hidden="true"></span>
               <span class="topic-copy">
+                <span class="topic-name">洞察专家</span>
+                <span class="topic-meta">大桌面 AI 洞察 · 6 条</span>
+              </span>
+              <span class="chev" aria-hidden="true"></span>
+            </button>
+            <div class="topic-links"><a class="report" href="reports/2027-01-01/insight.html">查看日报</a></div>
+          </div>
+          <div class="items" id="all-items-6">
+          <article class="item is-open" id="all-t6-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">模思智能在 Mac 上推出语音助手 Mossdive，操作电脑时可随时插话修改任务</span>
+                </span>
+                <span class="item-sum">模思智能在 Mac 上推出语音助手 Mossdive，操作电脑时用户可随时插话修改任务；12 月 30 日上线，目前凭邀请码内测</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i0"><p>事实：量子位 2026 年 12 月 30 日 21:12（北京时间）报道，模思智能的 Mossdive「纸飞机」已上线其 MosMos macOS 桌面端；Pandaily 12 月 31 日再次报道，称该功能于 12 月 30 日上线。Mossdive 基于模思智能的 MOSS-Live 全双工实时交互系统，原文介绍：「它一边听你说，一边看着屏幕，一边操作电脑，一边还可以说话。」目前处于内测阶段，凭邀请码免费试用。
+演示包括通过微信发消息、在 Google 航班上查询机票并比较前后日期，以及在 Blender 中编写并运行 Python 代码生成键盘模型。另一次演示中，Mossdive 正在 Gmail 起草邮件，用户中途要求改为只写框架，它修改了草稿，并再次确认是否发送。原文称，Mossdive「整个操作过程全程可见，用户可以随时打断、纠正或接管」。</p><p>推断：前一天日报介绍的 CPM-o Desktop 和这次的 Mossdive 都采用边操作电脑边听用户说话的方式，这类交互需要系统允许 Agent 持续读取屏幕，并在用户插话时快速暂停当前动作。大桌面可以规定，Agent 发送消息或邮件前必须由系统层的确认界面再次征得同意，即使用户中途改过草稿，也要确认最终内容。</p><ul class="links"><li><a href="https://news.qq.com/rain/a/20261230A0HZXJ00" rel="noopener noreferrer" target="_blank">news.qq.com</a></li><li><a href="https://pandaily.com/mosi-intelligence-mossdive-full-duplex-voice-agent-mac-desktop" rel="noopener noreferrer" target="_blank">pandaily.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">ChatGPT Mac 桌面端在关闭分析功能后仍上传本地代码，OpenAI 回应已停用该功能</span>
+                </span>
+                <span class="item-sum">研究者发现 ChatGPT Mac 桌面端在关闭分析功能后仍上传本地代码；OpenAI 回应称这是程序错误，已停用该功能</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i1"><p>事实：Mooth 于 2026 年 12 月 31 日发布报告，称其对 Apple Silicon Mac 上的 ChatGPT Desktop 26.1218.102019 进行测试时，关闭了账号的模型训练选项和 Codex 本地分析选项，然后在一个本地 Git 仓库中只发送了「hi」。客户端仍向 OpenAI 的分析接口上传了未提交的代码改动。Mooth 称，每轮最多可上传 1 MiB，内容包括未被 .gitignore 排除的未跟踪文件，且没有过滤文件名或隐去密钥；测试使用的是合成文件。
+Mooth 列出的受影响范围包括 Free、Plus、Pro 以及未启用零数据保留的 Team 账号。启用零数据保留的企业账号、独立的 Codex 命令行工具，以及使用 API 密钥或自定义接口的桌面模式不受影响。Mooth 的测试只能证明数据到达了服务器，无法了解服务器保存和使用这些数据的情况。
+北京时间 2027 年 1 月 1 日 02:33，OpenAI 的 Tibo Sottiaux 在 X 上回应，称这是 2026 年 6 月引入的错误：处理 Git 差异的代码走了另一条路径，绕过了分析功能的检查，数据到达服务器后未被使用。他写道：「We’ve disabled the feature and deployed a server-side change to discard these events.」他还表示，关闭训练选项的用户，其数据不会用于训练，这一点由服务端执行；OpenAI 将进行审计，并公布开启分析功能时计划收集的数据清单。</p><p>推断：同一个桌面 AI 客户端可能由多个组件组成，用户看到的一个隐私开关未必覆盖所有外发路径。大桌面可以在系统层记录 AI 应用读取了哪些本地文件、向哪些地址发送了数据，并让企业管理员对上传内容设置限制。对 .env 等可能含有凭据的文件，即使任务涉及其所在目录，也应默认排除。</p><ul class="links"><li><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" rel="noopener noreferrer" target="_blank">mooth.ai</a></li><li><a href="https://x.com/thsottiaux/status/2138705110570336332" rel="noopener noreferrer" target="_blank">x.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">上海交大、阿里等团队开源 SkyCUA，电脑操作 Agent 可直接预测点击，遇到困难再推理</span>
+                </span>
+                <span class="item-sum">上海交大、阿里等团队开源电脑操作 Agent SkyCUA，直接预测点击，遇到困难再推理；代码和 27B 模型于 12 月 31 日公开</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i2"><p>事实：上海交通大学、阿里巴巴 Accio 团队等机构于 2026 年 12 月 30 日在 arXiv 发布论文 SkyCUA: Towards Real-Time Computer-Use Agents。项目 GitHub 页面记录，12 月 31 日公开了训练、推理和评测代码，并在 Hugging Face 发布 SkyCUA-27B 和 SkyCUA-Data；代码采用 Apache 2.0 许可证。
+SkyCUA 在同一个冻结的视觉语言模型上设置快慢两种方式：快的方式通过一次前向计算直接预测操作类型和点击位置，遇到不确定或任务停滞时，慢的方式介入，并留下简短计划供后续快速步骤使用。论文称，在 Aim Trainer 上，SkyCUA-9B 对每个目标的平均响应时间从原生推理方式的 2,091 毫秒降至 208.3 毫秒。在 WebArena-282 上，SkyCUA-27B 的任务完成率从 54.26% 提高到 62.77%，每项任务的模型计算时间从 134.0 秒降至 32.8 秒。以上为作者公布的评测结果。</p><p>推断：减少每一步点击前的等待时间，会让桌面 Agent 更适合跟随用户实时操作。大桌面接入这类快速操作模型时，可以根据动作的后果决定是否减速：滚动页面、打开菜单可以直接执行，删除文件、发送内容和付款仍应先推理并由用户确认。</p><ul class="links"><li><a href="https://arxiv.org/abs/2612.48821" rel="noopener noreferrer" target="_blank">arxiv.org</a></li><li><a href="https://github.com/Accio-org/SkyCUA" rel="noopener noreferrer" target="_blank">github.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">两名 Claude 用户就桌面端隐藏设备检测起诉 Anthropic（新进展）</span>
+                </span>
+                <span class="item-sum">两名 Claude 用户就桌面端隐藏设备检测向法院提起拟议集体诉讼；法院尚未作出事实认定，也未认证任何集体</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i3"><p>事实：IT之家 2026 年 12 月 31 日 16:00（北京时间）援引 MLQ.ai 报道，两名 Claude 订阅用户于美国当地时间 12 月 30 日向加州北区联邦地区法院提起拟议集体诉讼，案号 3:26-cv-17205。这是 12 月 29 日日报所报道的 Claude Desktop 设备检测事件的后续进展。
+起诉书援引 Anthropic 帮助中心的说明称，Umber Finch 测试于 12 月 15 日至 27 日运行，采集机器标识、硬件序列号、安全芯片公钥、网络设置等信息。原告认为这些信息组合后可形成设备指纹。原告请求赔偿并删除数据，同时要求法院禁止 Anthropic 今后在未取得用户单独、知情同意的情况下进行类似检查。原告律所注明，起诉书内容仅为原告指控，法院尚未作出事实认定，也未认证任何集体。</p><p>推断：桌面 AI 应用通过日常更新增加设备检测，已经引发了针对用户同意方式的诉讼。大桌面可以把硬件序列号和安全芯片标识列为需要单独授权的信息，应用读取前说明用途，并在系统隐私记录中保留每次读取的记录。企业管理员也应能统一关闭员工电脑上这类检测。</p><ul class="links"><li><a href="https://www.ithome.com/1/050/394.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li><li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27" rel="noopener noreferrer" target="_blank">tomshardware.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">腾讯新年全员信称 WorkBuddy 为行业第一，要求所有核心业务推进 AI</span>
+                </span>
+                <span class="item-sum">腾讯新年全员信称 WorkBuddy 为行业第一，要求所有核心业务推进 AI；邮件没有给出判断第一的具体指标</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i4"><p>事实：IT之家 2026 年 12 月 31 日 13:29（北京时间）报道，腾讯总办当天发布由马化腾、刘炽平及全体总办署名的全员邮件，IT之家同时附上了网传邮件原文。邮件称混元 Hy 模型进入国内第一梯队，Token 调用量达到每天 100T 以上，并称「WorkBuddy 准确抓住用户需求，勇于创新，打造 AI ToB 办公新范式，成为行业第一」。邮件没有给出判断第一的具体指标。
+邮件还提出让所有核心业务站在 AI 革命的最前线，并要求管理团队减少组织壁垒和不必要的层级流程，促进技术、知识、人才和资源流动。</p><p>推断：腾讯把 WorkBuddy 定位为企业办公 AI 的主要产品，大桌面需要面对这类第三方企业办公 Agent 进入鸿蒙电脑的情况。可以为企业和第三方 Agent 提供统一的桌面工作接口，包括文档访问、消息通知和管理员策略，使自有助手与第三方 Agent 在同一套权限规则下运行。</p><ul class="links"><li><a href="https://www.ithome.com/1/050/232.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="all-t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">技嘉预告 CES 2027 展出本地 AI 计算设备，主题为智能体应用</span>
+                </span>
+                <span class="item-sum">技嘉预告将在 CES 2027 展出以智能体应用为主题的 AI TOP 系列本地 AI 计算设备；售价和上市时间尚未公布</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="all-d-t6-i5"><p>事实：IT之家 2026 年 12 月 31 日 15:10（北京时间）报道，技嘉宣布将以「AGENTIC IN ACTION」为主题参加 CES 2027，并于北京时间 2027 年 1 月 6 日上午 8 点举办线上发布会。
+技嘉将展出 AI TOP 系列。其中 AI TOP AERO 面向个人 AI 工作，官方称其 AI 推理性能为 1 PFLOPS（FP4），最高配备 128GB 统一内存，可在云端和本地之间分配计算任务。AI TOP ATOM 面向企业团队，用于本地模型开发、微调和推理，并可通过集群扩展。技嘉还将展示面向英特尔酷睿 Ultra Series 4 处理器的 Z990 系列主板。目前公布的是展前预告，报道未披露售价和上市时间。</p><p>推断：PC 厂商正把本地运行 Agent 作为 CES 新品的卖点，并强调在云端和本地之间分配任务。大桌面可以在系统层提供这种分配机制，按文件敏感程度、设备当前负载和网络状态决定任务在本机、企业内设备还是云端运行，并向用户说明处理位置。</p><ul class="links"><li><a href="https://www.ithome.com/1/050/373.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          </div>
+        </section>
+        <section class="topic is-open" id="all-topic-7" style="--branch:#b45309">
+          <div class="topic-head">
+            <button type="button" class="topic-btn" aria-expanded="true" aria-controls="all-items-7">
+              <span class="dot" aria-hidden="true"></span>
+              <span class="topic-copy">
                 <span class="topic-name">GitHub 涨星</span>
                 <span class="topic-meta">GitHub 每日涨星 Top 50 · 5 条（数据截至 2027-01-01）</span>
               </span>
@@ -1130,10 +1243,10 @@
             </button>
             <div class="topic-links"><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div>
           </div>
-          <div class="items" id="all-items-6">
-          <article class="item is-open" id="all-t6-i0">
+          <div class="items" id="all-items-7">
+          <article class="item is-open" id="all-t7-i0">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i0">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">cursor/plugins 第 1</span>
@@ -1144,11 +1257,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i0"><p>Cursor 插件规范和官方插件，TypeScript。前一期也在榜上。 本期榜首涨幅 +2,121，第 50 名 +134；共 23 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/cursor/plugins" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i0"><p>Cursor 插件规范和官方插件，TypeScript。前一期也在榜上。 本期榜首涨幅 +2,121，第 50 名 +134；共 23 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/cursor/plugins" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i1">
+          <article class="item is-open" id="all-t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">physicsdolphin/nv-uefi-unlocker 第 2</span>
@@ -1159,11 +1272,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i1"><p>在驱动加载前的 UEFI 阶段解锁 NVIDIA GeForce 显卡限制的工具，支持 GTX 16 和 RTX 20/30/40，可用于 Windows、Linux 和 Hackintosh，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i1"><p>在驱动加载前的 UEFI 阶段解锁 NVIDIA GeForce 显卡限制的工具，支持 GTX 16 和 RTX 20/30/40，可用于 Windows、Linux 和 Hackintosh，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i2">
+          <article class="item is-open" id="all-t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">BitterSecurity/Decepticon 第 3</span>
@@ -1174,11 +1287,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i2"><p>面向红队的自主黑客智能体，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i2"><p>面向红队的自主黑客智能体，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i3">
+          <article class="item is-open" id="all-t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">mattpocock/skills 第 4</span>
@@ -1189,11 +1302,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i3"><p>Matt Pocock 公开的智能体技能集合，Shell。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/mattpocock/skills" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i3"><p>Matt Pocock 公开的智能体技能集合，Shell。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/mattpocock/skills" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="all-t6-i4">
+          <article class="item is-open" id="all-t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="all-d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">morluto/rea 第 5</span>
@@ -1204,14 +1317,14 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="all-d-t6-i4"><p>借助智能体做逆向工程，从应用行为一路分析到原生二进制，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/morluto/rea" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="all-d-t7-i4"><p>借助智能体做逆向工程，从应用行为一路分析到原生二进制，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/morluto/rea" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
           </div>
         </section>
         </div>
         <article class="closing-card" id="closing-summary">
           <h2>今日总结</h2>
-          <p>跨年这天最集中的话题是模型和客户端的安全。Dario Amodei 表示 Anthropic 愿意为加大安全投入拖慢研发，微软把安全模型 MAI Cyber 2 Flash 接入 MDASH，Apple 这边则有最多约 3.5 亿台 iPhone 还没装上修复相关 Safari 漏洞的 iOS 27.3。可用的模型也在变多，马斯克把 Grok 5 开放给少量用户，River AI 公开了 2.66 万亿参数的 River-1-Base 权重，Babuschkin 认为开源模型未来几年会拿下 99% 的日常用途。和桌面关系最直接的是权限，Claude Desktop 的设备检查进入集体诉讼，X 上有用户反映 Claude Opus 5.6 未经通知改写代码，Thomas Wolf 则整理了一份可以交给智能体执行的本机安全指南。产品上，阿里 SkyCUA 据称把电脑操作 Agent 的速度提到能玩街机游戏，GMKtec 和技嘉的桌面 AI 设备按内存容量分档，腾讯把 WorkBuddy 和微信「小微」推向办公 AI 和个人助理。对 PC OS 和 AI 桌面来说，系统要给 AI 应用提供标准的权限声明、操作记录和超范围修改确认，也要为本地运行更大的开放模型留出内存和调度空间。</p>
+          <p>跨年这天最集中的话题是模型和客户端的安全。Dario Amodei 表示 Anthropic 愿意为加大安全投入拖慢研发，微软把安全模型 MAI Cyber 2 Flash 接入 MDASH，Apple 这边则有最多约 3.5 亿台 iPhone 还没装上修复相关 Safari 漏洞的 iOS 27.3。可用的模型也在变多，马斯克把 Grok 5 开放给少量用户，River AI 公开了 2.66 万亿参数的 River-1-Base 权重，Babuschkin 认为开源模型未来几年会拿下 99% 的日常用途。和桌面关系最直接的是权限，Claude Desktop 的设备检查进入集体诉讼，X 上有用户反映 Claude Opus 5.6 未经通知改写代码，Thomas Wolf 则整理了一份可以交给智能体执行的本机安全指南。产品上，阿里 SkyCUA 据称把电脑操作 Agent 的速度提到能玩街机游戏，GMKtec 和技嘉的桌面 AI 设备按内存容量分档，腾讯把 WorkBuddy 和微信「小微」推向办公 AI 和个人助理。此外，模思智能的 Mossdive 让用户能在 Mac 上随时插话修改 AI 正在执行的任务，ChatGPT Mac 桌面端则被发现在用户关闭分析功能后仍上传本地代码，OpenAI 已停用该功能。对 PC OS 和 AI 桌面来说，系统要给 AI 应用提供标准的权限声明、操作记录和超范围修改确认，也要为本地运行更大的开放模型留出内存和调度空间。</p>
         </article>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-0" aria-labelledby="tab-0">
@@ -1740,11 +1853,113 @@
         </div>
       </section>
       <section class="tab-panel" role="tabpanel" id="topic-6" aria-labelledby="tab-6">
-        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2027-01-01）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="panel-meta"><p>大桌面 AI 洞察 · 6 条</p><div><a href="reports/2027-01-01/insight.html">查看日报</a></div></div>
         <div class="items">
           <article class="item is-open" id="t6-i0">
             <div class="item-head">
               <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i0">
+                <span class="item-top">
+                  <span class="idx">01</span>
+                  <span class="item-title">模思智能在 Mac 上推出语音助手 Mossdive，操作电脑时可随时插话修改任务</span>
+                </span>
+                <span class="item-sum">模思智能在 Mac 上推出语音助手 Mossdive，操作电脑时用户可随时插话修改任务；12 月 30 日上线，目前凭邀请码内测</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i0"><p>事实：量子位 2026 年 12 月 30 日 21:12（北京时间）报道，模思智能的 Mossdive「纸飞机」已上线其 MosMos macOS 桌面端；Pandaily 12 月 31 日再次报道，称该功能于 12 月 30 日上线。Mossdive 基于模思智能的 MOSS-Live 全双工实时交互系统，原文介绍：「它一边听你说，一边看着屏幕，一边操作电脑，一边还可以说话。」目前处于内测阶段，凭邀请码免费试用。
+演示包括通过微信发消息、在 Google 航班上查询机票并比较前后日期，以及在 Blender 中编写并运行 Python 代码生成键盘模型。另一次演示中，Mossdive 正在 Gmail 起草邮件，用户中途要求改为只写框架，它修改了草稿，并再次确认是否发送。原文称，Mossdive「整个操作过程全程可见，用户可以随时打断、纠正或接管」。</p><p>推断：前一天日报介绍的 CPM-o Desktop 和这次的 Mossdive 都采用边操作电脑边听用户说话的方式，这类交互需要系统允许 Agent 持续读取屏幕，并在用户插话时快速暂停当前动作。大桌面可以规定，Agent 发送消息或邮件前必须由系统层的确认界面再次征得同意，即使用户中途改过草稿，也要确认最终内容。</p><ul class="links"><li><a href="https://news.qq.com/rain/a/20261230A0HZXJ00" rel="noopener noreferrer" target="_blank">news.qq.com</a></li><li><a href="https://pandaily.com/mosi-intelligence-mossdive-full-duplex-voice-agent-mac-desktop" rel="noopener noreferrer" target="_blank">pandaily.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i1">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+                <span class="item-top">
+                  <span class="idx">02</span>
+                  <span class="item-title">ChatGPT Mac 桌面端在关闭分析功能后仍上传本地代码，OpenAI 回应已停用该功能</span>
+                </span>
+                <span class="item-sum">研究者发现 ChatGPT Mac 桌面端在关闭分析功能后仍上传本地代码；OpenAI 回应称这是程序错误，已停用该功能</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i1"><p>事实：Mooth 于 2026 年 12 月 31 日发布报告，称其对 Apple Silicon Mac 上的 ChatGPT Desktop 26.1218.102019 进行测试时，关闭了账号的模型训练选项和 Codex 本地分析选项，然后在一个本地 Git 仓库中只发送了「hi」。客户端仍向 OpenAI 的分析接口上传了未提交的代码改动。Mooth 称，每轮最多可上传 1 MiB，内容包括未被 .gitignore 排除的未跟踪文件，且没有过滤文件名或隐去密钥；测试使用的是合成文件。
+Mooth 列出的受影响范围包括 Free、Plus、Pro 以及未启用零数据保留的 Team 账号。启用零数据保留的企业账号、独立的 Codex 命令行工具，以及使用 API 密钥或自定义接口的桌面模式不受影响。Mooth 的测试只能证明数据到达了服务器，无法了解服务器保存和使用这些数据的情况。
+北京时间 2027 年 1 月 1 日 02:33，OpenAI 的 Tibo Sottiaux 在 X 上回应，称这是 2026 年 6 月引入的错误：处理 Git 差异的代码走了另一条路径，绕过了分析功能的检查，数据到达服务器后未被使用。他写道：「We’ve disabled the feature and deployed a server-side change to discard these events.」他还表示，关闭训练选项的用户，其数据不会用于训练，这一点由服务端执行；OpenAI 将进行审计，并公布开启分析功能时计划收集的数据清单。</p><p>推断：同一个桌面 AI 客户端可能由多个组件组成，用户看到的一个隐私开关未必覆盖所有外发路径。大桌面可以在系统层记录 AI 应用读取了哪些本地文件、向哪些地址发送了数据，并让企业管理员对上传内容设置限制。对 .env 等可能含有凭据的文件，即使任务涉及其所在目录，也应默认排除。</p><ul class="links"><li><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" rel="noopener noreferrer" target="_blank">mooth.ai</a></li><li><a href="https://x.com/thsottiaux/status/2138705110570336332" rel="noopener noreferrer" target="_blank">x.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i2">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+                <span class="item-top">
+                  <span class="idx">03</span>
+                  <span class="item-title">上海交大、阿里等团队开源 SkyCUA，电脑操作 Agent 可直接预测点击，遇到困难再推理</span>
+                </span>
+                <span class="item-sum">上海交大、阿里等团队开源电脑操作 Agent SkyCUA，直接预测点击，遇到困难再推理；代码和 27B 模型于 12 月 31 日公开</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i2"><p>事实：上海交通大学、阿里巴巴 Accio 团队等机构于 2026 年 12 月 30 日在 arXiv 发布论文 SkyCUA: Towards Real-Time Computer-Use Agents。项目 GitHub 页面记录，12 月 31 日公开了训练、推理和评测代码，并在 Hugging Face 发布 SkyCUA-27B 和 SkyCUA-Data；代码采用 Apache 2.0 许可证。
+SkyCUA 在同一个冻结的视觉语言模型上设置快慢两种方式：快的方式通过一次前向计算直接预测操作类型和点击位置，遇到不确定或任务停滞时，慢的方式介入，并留下简短计划供后续快速步骤使用。论文称，在 Aim Trainer 上，SkyCUA-9B 对每个目标的平均响应时间从原生推理方式的 2,091 毫秒降至 208.3 毫秒。在 WebArena-282 上，SkyCUA-27B 的任务完成率从 54.26% 提高到 62.77%，每项任务的模型计算时间从 134.0 秒降至 32.8 秒。以上为作者公布的评测结果。</p><p>推断：减少每一步点击前的等待时间，会让桌面 Agent 更适合跟随用户实时操作。大桌面接入这类快速操作模型时，可以根据动作的后果决定是否减速：滚动页面、打开菜单可以直接执行，删除文件、发送内容和付款仍应先推理并由用户确认。</p><ul class="links"><li><a href="https://arxiv.org/abs/2612.48821" rel="noopener noreferrer" target="_blank">arxiv.org</a></li><li><a href="https://github.com/Accio-org/SkyCUA" rel="noopener noreferrer" target="_blank">github.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i3">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+                <span class="item-top">
+                  <span class="idx">04</span>
+                  <span class="item-title">两名 Claude 用户就桌面端隐藏设备检测起诉 Anthropic（新进展）</span>
+                </span>
+                <span class="item-sum">两名 Claude 用户就桌面端隐藏设备检测向法院提起拟议集体诉讼；法院尚未作出事实认定，也未认证任何集体</span>
+                <span class="badges"><span class="badge">2 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i3"><p>事实：IT之家 2026 年 12 月 31 日 16:00（北京时间）援引 MLQ.ai 报道，两名 Claude 订阅用户于美国当地时间 12 月 30 日向加州北区联邦地区法院提起拟议集体诉讼，案号 3:26-cv-17205。这是 12 月 29 日日报所报道的 Claude Desktop 设备检测事件的后续进展。
+起诉书援引 Anthropic 帮助中心的说明称，Umber Finch 测试于 12 月 15 日至 27 日运行，采集机器标识、硬件序列号、安全芯片公钥、网络设置等信息。原告认为这些信息组合后可形成设备指纹。原告请求赔偿并删除数据，同时要求法院禁止 Anthropic 今后在未取得用户单独、知情同意的情况下进行类似检查。原告律所注明，起诉书内容仅为原告指控，法院尚未作出事实认定，也未认证任何集体。</p><p>推断：桌面 AI 应用通过日常更新增加设备检测，已经引发了针对用户同意方式的诉讼。大桌面可以把硬件序列号和安全芯片标识列为需要单独授权的信息，应用读取前说明用途，并在系统隐私记录中保留每次读取的记录。企业管理员也应能统一关闭员工电脑上这类检测。</p><ul class="links"><li><a href="https://www.ithome.com/1/050/394.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li><li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27" rel="noopener noreferrer" target="_blank">tomshardware.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i4">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+                <span class="item-top">
+                  <span class="idx">05</span>
+                  <span class="item-title">腾讯新年全员信称 WorkBuddy 为行业第一，要求所有核心业务推进 AI</span>
+                </span>
+                <span class="item-sum">腾讯新年全员信称 WorkBuddy 为行业第一，要求所有核心业务推进 AI；邮件没有给出判断第一的具体指标</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i4"><p>事实：IT之家 2026 年 12 月 31 日 13:29（北京时间）报道，腾讯总办当天发布由马化腾、刘炽平及全体总办署名的全员邮件，IT之家同时附上了网传邮件原文。邮件称混元 Hy 模型进入国内第一梯队，Token 调用量达到每天 100T 以上，并称「WorkBuddy 准确抓住用户需求，勇于创新，打造 AI ToB 办公新范式，成为行业第一」。邮件没有给出判断第一的具体指标。
+邮件还提出让所有核心业务站在 AI 革命的最前线，并要求管理团队减少组织壁垒和不必要的层级流程，促进技术、知识、人才和资源流动。</p><p>推断：腾讯把 WorkBuddy 定位为企业办公 AI 的主要产品，大桌面需要面对这类第三方企业办公 Agent 进入鸿蒙电脑的情况。可以为企业和第三方 Agent 提供统一的桌面工作接口，包括文档访问、消息通知和管理员策略，使自有助手与第三方 Agent 在同一套权限规则下运行。</p><ul class="links"><li><a href="https://www.ithome.com/1/050/232.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+          <article class="item is-open" id="t6-i5">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i5">
+                <span class="item-top">
+                  <span class="idx">06</span>
+                  <span class="item-title">技嘉预告 CES 2027 展出本地 AI 计算设备，主题为智能体应用</span>
+                </span>
+                <span class="item-sum">技嘉预告将在 CES 2027 展出以智能体应用为主题的 AI TOP 系列本地 AI 计算设备；售价和上市时间尚未公布</span>
+                <span class="badges"><span class="badge">1 个来源</span></span>
+              </button>
+              
+              <span class="chev" aria-hidden="true"></span>
+            </div>
+            <div class="detail" id="d-t6-i5"><p>事实：IT之家 2026 年 12 月 31 日 15:10（北京时间）报道，技嘉宣布将以「AGENTIC IN ACTION」为主题参加 CES 2027，并于北京时间 2027 年 1 月 6 日上午 8 点举办线上发布会。
+技嘉将展出 AI TOP 系列。其中 AI TOP AERO 面向个人 AI 工作，官方称其 AI 推理性能为 1 PFLOPS（FP4），最高配备 128GB 统一内存，可在云端和本地之间分配计算任务。AI TOP ATOM 面向企业团队，用于本地模型开发、微调和推理，并可通过集群扩展。技嘉还将展示面向英特尔酷睿 Ultra Series 4 处理器的 Z990 系列主板。目前公布的是展前预告，报道未披露售价和上市时间。</p><p>推断：PC 厂商正把本地运行 Agent 作为 CES 新品的卖点，并强调在云端和本地之间分配任务。大桌面可以在系统层提供这种分配机制，按文件敏感程度、设备当前负载和网络状态决定任务在本机、企业内设备还是云端运行，并向用户说明处理位置。</p><ul class="links"><li><a href="https://www.ithome.com/1/050/373.htm" rel="noopener noreferrer" target="_blank">ithome.com</a></li></ul></div>
+          </article>
+        </div>
+      </section>
+      <section class="tab-panel" role="tabpanel" id="topic-7" aria-labelledby="tab-7">
+        <div class="panel-meta"><p>GitHub 每日涨星 Top 50 · 5 条（数据截至 2027-01-01）</p><div><a class="trend-open" href="github-trend/index.html">打开 GitHub 涨星看板</a></div></div>
+        <div class="items">
+          <article class="item is-open" id="t7-i0">
+            <div class="item-head">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i0">
                 <span class="item-top">
                   <span class="idx">01</span>
                   <span class="item-title">cursor/plugins 第 1</span>
@@ -1755,11 +1970,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i0"><p>Cursor 插件规范和官方插件，TypeScript。前一期也在榜上。 本期榜首涨幅 +2,121，第 50 名 +134；共 23 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/cursor/plugins" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i0"><p>Cursor 插件规范和官方插件，TypeScript。前一期也在榜上。 本期榜首涨幅 +2,121，第 50 名 +134；共 23 个仓库相对上一期新进榜。</p><ul class="links"><li><a href="https://github.com/cursor/plugins" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i1">
+          <article class="item is-open" id="t7-i1">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i1">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i1">
                 <span class="item-top">
                   <span class="idx">02</span>
                   <span class="item-title">physicsdolphin/nv-uefi-unlocker 第 2</span>
@@ -1770,11 +1985,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i1"><p>在驱动加载前的 UEFI 阶段解锁 NVIDIA GeForce 显卡限制的工具，支持 GTX 16 和 RTX 20/30/40，可用于 Windows、Linux 和 Hackintosh，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i1"><p>在驱动加载前的 UEFI 阶段解锁 NVIDIA GeForce 显卡限制的工具，支持 GTX 16 和 RTX 20/30/40，可用于 Windows、Linux 和 Hackintosh，Rust。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i2">
+          <article class="item is-open" id="t7-i2">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i2">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i2">
                 <span class="item-top">
                   <span class="idx">03</span>
                   <span class="item-title">BitterSecurity/Decepticon 第 3</span>
@@ -1785,11 +2000,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i2"><p>面向红队的自主黑客智能体，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i2"><p>面向红队的自主黑客智能体，Python。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/BitterSecurity/Decepticon" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i3">
+          <article class="item is-open" id="t7-i3">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i3">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i3">
                 <span class="item-top">
                   <span class="idx">04</span>
                   <span class="item-title">mattpocock/skills 第 4</span>
@@ -1800,11 +2015,11 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i3"><p>Matt Pocock 公开的智能体技能集合，Shell。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/mattpocock/skills" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i3"><p>Matt Pocock 公开的智能体技能集合，Shell。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/mattpocock/skills" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
-          <article class="item is-open" id="t6-i4">
+          <article class="item is-open" id="t7-i4">
             <div class="item-head">
-              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t6-i4">
+              <button type="button" class="item-btn" aria-expanded="true" aria-controls="d-t7-i4">
                 <span class="item-top">
                   <span class="idx">05</span>
                   <span class="item-title">morluto/rea 第 5</span>
@@ -1815,7 +2030,7 @@
               
               <span class="chev" aria-hidden="true"></span>
             </div>
-            <div class="detail" id="d-t6-i4"><p>借助智能体做逆向工程，从应用行为一路分析到原生二进制，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/morluto/rea" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
+            <div class="detail" id="d-t7-i4"><p>借助智能体做逆向工程，从应用行为一路分析到原生二进制，TypeScript。前一期也在榜上。</p><ul class="links"><li><a href="https://github.com/morluto/rea" rel="noopener noreferrer" target="_blank">GitHub 仓库</a></li></ul></div>
           </article>
         </div>
       </section>

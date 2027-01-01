@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" href="../../assets/wangcai-dog.png">
+<title>洞察专家 · 2027-01-01</title>
+<style>
+  :root{color-scheme:light;--ink:#1a1a1a;--muted:#5c5c5c;--line:#ece8e1;--bg:#f4f1ea;--bg-top:#fbf8f2;--soft:#f8f3ea;--card:#fffaf4;--shadow:0 1px 0 rgba(255,255,255,.8) inset,0 6px 16px rgba(40,30,10,.05)}
+  *{box-sizing:border-box}
+  body{margin:0;background-color:var(--bg);background-image:linear-gradient(180deg,#fbf8f2 0%,#f4f1ea 42%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink);font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei","Segoe UI",sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+  a{color:#0b57d0} a:hover{color:#0842a0}
+  .wrap{width:min(820px,calc(100% - 32px));margin:0 auto;padding:28px 0 80px}
+  .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:0 0 18px}
+  .date{margin:0 0 8px;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  h1{margin:0 0 10px;font-size:clamp(26px,4.6vw,36px);line-height:1.25;letter-spacing:-.02em}
+  .meta{margin:0 0 24px;color:var(--muted);font-size:14px}
+  article h2{margin:32px 0 10px;font-size:20px;padding-top:14px;border-top:1px solid var(--line)}
+  article h3{margin:24px 0 8px;font-size:17px}
+  article p,article li{color:#2c2c2c}
+  article ul,article ol{padding-left:1.4em} article li{margin:0 0 12px}
+  .sub{color:var(--muted);font-size:14px;margin-top:-4px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.wc-dog{display:inline-block;width:1.15em;height:1.15em;vertical-align:-0.18em;margin-right:.3em}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav"><a href="../../2027-01-01.html">← 返回当天详情</a><a href="../../index.html">全部日期</a></nav>
+    <header>
+      <p class="date">2027-01-01</p>
+      <h1>洞察专家 · 2027-01-01</h1>
+      <p class="meta">大桌面 AI 洞察 2027-01-01（周五）　原文照录，仅整理排版。</p>
+    </header>
+    <article>
+<p>元旦前后，新的桌面 AI 动态主要集中在电脑操作和桌面客户端的隐私问题上。模思智能在 Mac 上推出可随时插话的语音助手 Mossdive，上海交大和阿里等团队开源了加快点击操作的 SkyCUA。ChatGPT 桌面端被发现绕过隐私设置上传本地代码，Anthropic 因 Claude 桌面端的设备检测被用户起诉。腾讯在新年全员信中称 WorkBuddy 为行业第一，技嘉公布了 CES 2027 的本地 AI 计算产品预告。</p>
+<h3>1. 模思智能在 Mac 上推出语音助手 Mossdive，操作电脑时可随时插话修改任务</h3>
+<p>【事实】量子位 2026 年 12 月 30 日 21:12（北京时间）报道，模思智能的 Mossdive「纸飞机」已上线其 MosMos macOS 桌面端；Pandaily 12 月 31 日再次报道，称该功能于 12 月 30 日上线。Mossdive 基于模思智能的 MOSS-Live 全双工实时交互系统，原文介绍：「它一边听你说，一边看着屏幕，一边操作电脑，一边还可以说话。」目前处于内测阶段，凭邀请码免费试用。</p>
+<p>演示包括通过微信发消息、在 Google 航班上查询机票并比较前后日期，以及在 Blender 中编写并运行 Python 代码生成键盘模型。另一次演示中，Mossdive 正在 Gmail 起草邮件，用户中途要求改为只写框架，它修改了草稿，并再次确认是否发送。原文称，Mossdive「整个操作过程全程可见，用户可以随时打断、纠正或接管」。</p>
+<p>来源：<a href="https://news.qq.com/rain/a/20261230A0HZXJ00" target="_blank" rel="noopener noreferrer">https://news.qq.com/rain/a/20261230A0HZXJ00</a> ；<a href="https://pandaily.com/mosi-intelligence-mossdive-full-duplex-voice-agent-mac-desktop" target="_blank" rel="noopener noreferrer">https://pandaily.com/mosi-intelligence-mossdive-full-duplex-voice-agent-mac-desktop</a></p>
+<p>【推断】前一天日报介绍的 CPM-o Desktop 和这次的 Mossdive 都采用边操作电脑边听用户说话的方式，这类交互需要系统允许 Agent 持续读取屏幕，并在用户插话时快速暂停当前动作。大桌面可以规定，Agent 发送消息或邮件前必须由系统层的确认界面再次征得同意，即使用户中途改过草稿，也要确认最终内容。</p>
+<h3>2. ChatGPT Mac 桌面端在关闭分析功能后仍上传本地代码，OpenAI 回应已停用该功能</h3>
+<p>【事实】Mooth 于 2026 年 12 月 31 日发布报告，称其对 Apple Silicon Mac 上的 ChatGPT Desktop 26.1218.102019 进行测试时，关闭了账号的模型训练选项和 Codex 本地分析选项，然后在一个本地 Git 仓库中只发送了「hi」。客户端仍向 OpenAI 的分析接口上传了未提交的代码改动。Mooth 称，每轮最多可上传 1 MiB，内容包括未被 .gitignore 排除的未跟踪文件，且没有过滤文件名或隐去密钥；测试使用的是合成文件。</p>
+<p>Mooth 列出的受影响范围包括 Free、Plus、Pro 以及未启用零数据保留的 Team 账号。启用零数据保留的企业账号、独立的 Codex 命令行工具，以及使用 API 密钥或自定义接口的桌面模式不受影响。Mooth 的测试只能证明数据到达了服务器，无法了解服务器保存和使用这些数据的情况。</p>
+<p>北京时间 2027 年 1 月 1 日 02:33，OpenAI 的 Tibo Sottiaux 在 X 上回应，称这是 2026 年 6 月引入的错误：处理 Git 差异的代码走了另一条路径，绕过了分析功能的检查，数据到达服务器后未被使用。他写道：「We’ve disabled the feature and deployed a server-side change to discard these events.」他还表示，关闭训练选项的用户，其数据不会用于训练，这一点由服务端执行；OpenAI 将进行审计，并公布开启分析功能时计划收集的数据清单。</p>
+<p>来源：<a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank" rel="noopener noreferrer">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</a> ；<a href="https://x.com/thsottiaux/status/2138705110570336332" target="_blank" rel="noopener noreferrer">https://x.com/thsottiaux/status/2138705110570336332</a></p>
+<p>【推断】同一个桌面 AI 客户端可能由多个组件组成，用户看到的一个隐私开关未必覆盖所有外发路径。大桌面可以在系统层记录 AI 应用读取了哪些本地文件、向哪些地址发送了数据，并让企业管理员对上传内容设置限制。对 .env 等可能含有凭据的文件，即使任务涉及其所在目录，也应默认排除。</p>
+<h3>3. 上海交大、阿里等团队开源 SkyCUA，电脑操作 Agent 可直接预测点击，遇到困难再推理</h3>
+<p>【事实】上海交通大学、阿里巴巴 Accio 团队等机构于 2026 年 12 月 30 日在 arXiv 发布论文 SkyCUA: Towards Real-Time Computer-Use Agents。项目 GitHub 页面记录，12 月 31 日公开了训练、推理和评测代码，并在 Hugging Face 发布 SkyCUA-27B 和 SkyCUA-Data；代码采用 Apache 2.0 许可证。</p>
+<p>SkyCUA 在同一个冻结的视觉语言模型上设置快慢两种方式：快的方式通过一次前向计算直接预测操作类型和点击位置，遇到不确定或任务停滞时，慢的方式介入，并留下简短计划供后续快速步骤使用。论文称，在 Aim Trainer 上，SkyCUA-9B 对每个目标的平均响应时间从原生推理方式的 2,091 毫秒降至 208.3 毫秒。在 WebArena-282 上，SkyCUA-27B 的任务完成率从 54.26% 提高到 62.77%，每项任务的模型计算时间从 134.0 秒降至 32.8 秒。以上为作者公布的评测结果。</p>
+<p>来源：<a href="https://arxiv.org/abs/2612.48821" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2612.48821</a> ；<a href="https://github.com/Accio-org/SkyCUA" target="_blank" rel="noopener noreferrer">https://github.com/Accio-org/SkyCUA</a></p>
+<p>【推断】减少每一步点击前的等待时间，会让桌面 Agent 更适合跟随用户实时操作。大桌面接入这类快速操作模型时，可以根据动作的后果决定是否减速：滚动页面、打开菜单可以直接执行，删除文件、发送内容和付款仍应先推理并由用户确认。</p>
+<h3>4. 两名 Claude 用户就桌面端隐藏设备检测起诉 Anthropic（新进展）</h3>
+<p>【事实】IT之家 2026 年 12 月 31 日 16:00（北京时间）援引 MLQ.ai 报道，两名 Claude 订阅用户于美国当地时间 12 月 30 日向加州北区联邦地区法院提起拟议集体诉讼，案号 3:26-cv-17205。这是 12 月 29 日日报所报道的 Claude Desktop 设备检测事件的后续进展。</p>
+<p>起诉书援引 Anthropic 帮助中心的说明称，Umber Finch 测试于 12 月 15 日至 27 日运行，采集机器标识、硬件序列号、安全芯片公钥、网络设置等信息。原告认为这些信息组合后可形成设备指纹。原告请求赔偿并删除数据，同时要求法院禁止 Anthropic 今后在未取得用户单独、知情同意的情况下进行类似检查。原告律所注明，起诉书内容仅为原告指控，法院尚未作出事实认定，也未认证任何集体。</p>
+<p>来源：<a href="https://www.ithome.com/1/050/394.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/050/394.htm</a> ；<a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27" target="_blank" rel="noopener noreferrer">https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27</a></p>
+<p>【推断】桌面 AI 应用通过日常更新增加设备检测，已经引发了针对用户同意方式的诉讼。大桌面可以把硬件序列号和安全芯片标识列为需要单独授权的信息，应用读取前说明用途，并在系统隐私记录中保留每次读取的记录。企业管理员也应能统一关闭员工电脑上这类检测。</p>
+<h3>5. 腾讯新年全员信称 WorkBuddy 为行业第一，要求所有核心业务推进 AI</h3>
+<p>【事实】IT之家 2026 年 12 月 31 日 13:29（北京时间）报道，腾讯总办当天发布由马化腾、刘炽平及全体总办署名的全员邮件，IT之家同时附上了网传邮件原文。邮件称混元 Hy 模型进入国内第一梯队，Token 调用量达到每天 100T 以上，并称「WorkBuddy 准确抓住用户需求，勇于创新，打造 AI ToB 办公新范式，成为行业第一」。邮件没有给出判断第一的具体指标。</p>
+<p>邮件还提出让所有核心业务站在 AI 革命的最前线，并要求管理团队减少组织壁垒和不必要的层级流程，促进技术、知识、人才和资源流动。</p>
+<p>来源：<a href="https://www.ithome.com/1/050/232.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/050/232.htm</a></p>
+<p>【推断】腾讯把 WorkBuddy 定位为企业办公 AI 的主要产品，大桌面需要面对这类第三方企业办公 Agent 进入鸿蒙电脑的情况。可以为企业和第三方 Agent 提供统一的桌面工作接口，包括文档访问、消息通知和管理员策略，使自有助手与第三方 Agent 在同一套权限规则下运行。</p>
+<h3>6. 技嘉预告 CES 2027 展出本地 AI 计算设备，主题为智能体应用</h3>
+<p>【事实】IT之家 2026 年 12 月 31 日 15:10（北京时间）报道，技嘉宣布将以「AGENTIC IN ACTION」为主题参加 CES 2027，并于北京时间 2027 年 1 月 6 日上午 8 点举办线上发布会。</p>
+<p>技嘉将展出 AI TOP 系列。其中 AI TOP AERO 面向个人 AI 工作，官方称其 AI 推理性能为 1 PFLOPS（FP4），最高配备 128GB 统一内存，可在云端和本地之间分配计算任务。AI TOP ATOM 面向企业团队，用于本地模型开发、微调和推理，并可通过集群扩展。技嘉还将展示面向英特尔酷睿 Ultra Series 4 处理器的 Z990 系列主板。目前公布的是展前预告，报道未披露售价和上市时间。</p>
+<p>来源：<a href="https://www.ithome.com/1/050/373.htm" target="_blank" rel="noopener noreferrer">https://www.ithome.com/1/050/373.htm</a></p>
+<p>【推断】PC 厂商正把本地运行 Agent 作为 CES 新品的卖点，并强调在云端和本地之间分配任务。大桌面可以在系统层提供这种分配机制，按文件敏感程度、设备当前负载和网络状态决定任务在本机、企业内设备还是云端运行，并向用户说明处理位置。</p>
+<h3>今天最值得大桌面关注的一点</h3>
+<p>用户需要知道桌面 AI 读取了什么，以及这些内容发到了哪里。ChatGPT 桌面端在用户关闭分析功能后仍上传本地代码，Claude 的设备检测则已进入诉讼；与此同时，Mossdive 和 SkyCUA 让 Agent 更快、更持续地操作屏幕。大桌面可以把屏幕读取、文件读取、设备信息读取和外发数据纳入统一的系统记录，并让系统级隐私设置适用于所有 AI 应用。</p>
+    </article>
+    <footer><a href="../../2027-01-01.html">返回 2027-01-01 详情</a> · <a href="../../index.html">全部日期</a></footer>
+  </div>
+</body>
+</html>
